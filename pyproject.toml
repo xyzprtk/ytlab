@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "ytlab"
-version = "0.1.0"
+version = "0.2.0"
 description = "Free YouTube research for agents, backed by yt-dlp."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -24,6 +24,12 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+vision = ["opencv-python-headless>=4.9"]
+trends = ["pytrends>=4.9"]
+full = [
+  "opencv-python-headless>=4.9",
+  "pytrends>=4.9",
+]
 dev = [
   "pytest>=8",
   "pytest-cov>=5",

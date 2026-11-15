@@ -777,6 +777,11 @@ class Ytlab:
                         "description": info.get("description") or "",
                         "tags": info.get("tags") or [],
                         "categories": info.get("categories") or [],
+                        "subtitleLanguages": sorted((info.get("subtitles") or {}).keys()),
+                        "automaticCaptionLanguages": sorted(
+                            (info.get("automatic_captions") or {}).keys()
+                        )[:40],
+                        "language": info.get("language"),
                         "url": video_url(video_id),
                     },
                     "statistics": {
@@ -784,6 +789,11 @@ class Ytlab:
                         "likeCount": info.get("like_count"),
                         "commentCount": info.get("comment_count"),
                         "channelSubscribers": info.get("channel_follower_count"),
+                        "maxHeight": info.get("height")
+                        or max(
+                            (fmt.get("height") or 0 for fmt in (info.get("formats") or [])),
+                            default=0,
+                        ),
                     },
                     "duration": info.get("duration"),
                     "chapters": [
