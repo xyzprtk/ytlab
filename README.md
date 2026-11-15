@@ -4,16 +4,18 @@ Free YouTube research for agents, backed by [yt-dlp](https://github.com/yt-dlp/y
 
 ytlab gives an agent the YouTube reads that most research workflows need: channel
 stats, recent uploads, Shorts, video details, transcripts, comments, channel search,
-outlier videos and recurring title patterns. It ships as:
+outlier videos, recurring title patterns, audience geography, faceless/quality
+signals and local scans. It ships as:
 
 - a **CLI** (`ytlab`) that any shell-capable agent can call;
 - a **local MCP server** (`ytlab-mcp`) with the same tool names as TubeLab's hosted
   YouTube MCP, over stdio or streamable HTTP.
 
-No API key, no account, no credits. The trade-off is that the things only TubeLab's
-own dataset can answer (revenue, RPM, AdSense, audience demographics, AI faceless and
-quality labels, multi-hour scans) are not available. ytlab says so in a `_limits`
-field instead of making numbers up.
+No API key, no account, no credits. The free core covers the YouTube facts and
+computes its own outlier scores. Revenue, RPM, AdSense, sponsorship and audience
+age/gender/income are still unavailable. Audience geography, faceless/quality
+signals and local scans exist as explicit estimates, not as TubeLab's proprietary
+dataset. The estimate tools say which method produced them and where the limits are.
 
 ## Install
 
@@ -23,15 +25,15 @@ From this checkout:
 python -m pip install .
 ```
 
-For the optional audience and thumbnail classifiers:
+For Google Trends geography and thumbnail or frame face detection:
 
 ```bash
 python -m pip install ".[full]"
 ```
 
-That adds OpenCV (thumbnail faces) and pytrends (Google Trends geography). Without
-them, the core tools still work and those two tools return an `available: false`
-reason instead of failing.
+That adds OpenCV (face detection) and pytrends (Google Trends). Without them, the
+core tools still work and those two tools return an `available: false` reason
+instead of failing.
 
 The PyPI name `ytlab` is unclaimed but not published yet. Once it is, `pip install
 ytlab` will work. Python 3.11 or newer.
@@ -63,11 +65,16 @@ ytlab search-trending-formats "indian mythology explained" --days 365
 ytlab search-channels "indian mythology documentary" --limit 10
 ytlab search-related-channels @DhruvRathee --limit 10
 ytlab get-video-comments dQw4w9WgXcQ --limit 50
+
+# audience and channel style
+ytlab audience --query "indian mythology explained"
+ytlab classify @DhruvRathee --deep
 ```
 
-Every command prints JSON. The command names work with hyphens or underscores, so
-`get-channel` and `get_channel` are the same command. Use `--compact` for one-line
-JSON and `--cache-dir` to isolate a project's cache.
+Every command prints JSON, except `get-video-transcript --text`. The command names
+work with hyphens or underscores, so `get-channel` and `get_channel` are the same
+command. Use `--compact` for one-line JSON and `--cache-dir` to isolate a project's
+cache.
 
 ## MCP setup
 
@@ -142,7 +149,7 @@ a reverse proxy with authentication before exposing it. See
 | `get_video_comments` | Top comments, likes, pin state |
 | `get_credits_balance` | Always unlimited, for compatibility |
 | `estimate_audience` | Google Trends geography, comment language mix, caption languages |
-| `classify_channel` | Faceless likelihood from thumbnails, plus a quality heuristic |
+| `classify_channel` | Faceless signal from thumbnails and optional video frames, plus a quality heuristic |
 | `start_scan`, `get_scan`, `scan_results`, `list_scans`, `cancel_scan` | Local, persistent scans over hundreds of channels |
 
 Full argument and output reference: [docs/tools.md](docs/tools.md).
@@ -221,11 +228,15 @@ seconds, and is bounded by YouTube's patience.
 |---|---|
 | `YTLAB_CACHE_DIR` | Cache directory. Default: `~/.cache/ytlab` (Linux), `~/Library/Caches/ytlab` (macOS), `%LOCALAPPDATA%\ytlab\cache` (Windows) |
 | `YTLAB_COOKIES` | Path to a Netscape `cookies.txt` for age-restricted or login-required videos |
-| `YTLAB_PYTHON` | Python used for the comment subprocess. Default: the running interpreter |
-| `YTLAB_WORKERS` | Not read directly; pass `--workers` or `workers=` |
+| `YTLAB_PYTHON` | Python used for comment subprocesses, frame sampling and the scan worker. Default: the running interpreter |
+| `YTLAB_VISION_MODEL` | Ollama vision model for thumbnail style labels, for example `moondream` |
+| `YTLAB_OLLAMA_URL` | Ollama base URL. Default: `http://127.0.0.1:11434` |
+
+Pass `--workers` to control parallel channel requests when scoring outliers.
 
 The cache is JSON files with per-key TTLs. `ytlab cache info` shows size and
-location; `ytlab cache clear` empties it.
+location; `ytlab cache clear` empties it. Scans are stored separately in
+`<cache>/scans.db` and survive a cache clear.
 
 ## For agents
 
@@ -255,6 +266,14 @@ ytlab reads public YouTube pages and uses yt-dlp. It is not affiliated with YouT
 or TubeLab. YouTube can throttle bursts; the client retries and caches, but it is
 still slower than a hosted index. Use it for research at a human pace, respect
 YouTube's terms, and do not expose the HTTP server publicly without authentication.
+
+- **Audience age, gender and income are not available.** YouTube only exposes them
+  to the channel owner. Use YouTube Analytics for channels you own, or a paid
+  demographics panel for competitors. `estimate_audience` returns `null` for these.
+- **Faceless and quality are signals.** They are not TubeLab's AI labels. Name the
+  method and repeat the caveat when you use them.
+- **Local scans are bounded.** They crawl live YouTube, not a 5M-video index. A fast
+  scan is minutes, not seconds, and results depend on where the crawl started.
 
 ## License
 
