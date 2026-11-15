@@ -23,6 +23,9 @@ Otherwise run `ytlab <command>` and parse stdout as JSON.
 | `search_outliers` | Find videos that beat their channel's usual views |
 | `search_related_outliers` | Find videos beside a known video, scored |
 | `search_trending_formats` | Find reusable title structures |
+| `estimate_audience` | Google Trends geography, comment and caption language mix |
+| `classify_channel` | Faceless signal from thumbnails, quality heuristic |
+| `start_scan`, `get_scan`, `scan_results` | Local long scans over queries or channels |
 
 ## Workflows
 
@@ -42,15 +45,28 @@ two or three channels. Finish with `search_trending_formats`.
 **Video ideation:** `get_channel_videos` for the channel baseline, then
 `search_outliers` in the niche. Compare medians and absolute views, not ratios alone.
 
+**Audience:** `estimate_audience` for geography and language. Age, gender and income
+are null because YouTube does not publish them for other channels.
+
+**Channel style:** `classify_channel` for a faceless signal and a quality heuristic.
+Use `deep: true` on a channel that may be faceless but has faces in thumbnails. Read
+the component scores and the caveats, not just the label.
+
+**Long scan:** `start_scan` with one or two queries, report the id, and poll
+`get_scan` later. Do not block the conversation. When complete, `scan_results` with
+`minRatio: 2` and a day window.
+
 ## Rules
 
 - Report absolute views next to every outlier ratio.
 - A `null` ratio means the baseline was too small (fewer than five uploads), not zero.
 - Listing dates are exact for the latest 15 uploads and `null` for older rows.
 - Pull at most three transcripts per task.
-- Never state revenue, RPM, AdSense, sponsorship, audience demographics, or
-  faceless/quality labels. ytlab does not have them. Say so and use views and
-  engagement instead.
+- Never state revenue, RPM, AdSense or sponsorship. ytlab does not have them.
+- Audience age, gender and income are unavailable. `estimate_audience` gives
+  geography and language only, and they are directional.
+- Faceless and quality are local signals. Name the method and repeat the caveat.
+- Scans take minutes. Start one, return the id, and check later.
 - Read `_limits` and `_meta`. Quote the caveat when a filter was ignored.
 - Prefer one well-chosen query over many broad ones. Cold outlier searches take 15 to
   30 seconds; cached repeats are instant.

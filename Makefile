@@ -3,7 +3,7 @@ PYTHON ?= python3
 .PHONY: install test lint build doctor
 
 install:
-	$(PYTHON) -m pip install -e ".[dev]"
+	$(PYTHON) -m pip install -e ".[dev,full]"
 
 test:
 	PYTHONPATH=src $(PYTHON) -m pytest

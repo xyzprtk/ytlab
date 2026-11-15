@@ -73,6 +73,89 @@ subscriber count and the computed outlier ratio, or keep it for a TubeLab run.
 - **Extra fields.** ytlab adds `_meta`, `_limits`, `queries`, `appearances` and
   `videoSample`. They are safe to ignore, but reading them prevents overclaiming.
 
+## Missing features: workarounds
+
+### Audience geography
+
+TubeLab's `audienceRegion` filter is replaced by `estimate_audience`:
+
+- Google Trends country interest for the query or the channel's top titles.
+- Comment language mix from sampled videos.
+- Manual caption languages, which show where the creator localised.
+- Creator country from the channel About page.
+
+Long-tail phrases are noisy, so format words such as "explained" are stripped and
+the response reports the phrase that was measured in `trendQuery`.
+
+This is niche-level and directional. It is not the channel's actual viewer
+breakdown. Use it to choose a market, never to state "X% of this channel's viewers
+are from India".
+
+### Audience age, gender, income
+
+Still unavailable. YouTube only exposes these to the channel owner in YouTube
+Analytics. HypeAuditor, NoxInfluencer and similar services gate them behind paid
+accounts and their pages are not reliable to scrape. `estimate_audience` returns
+`null` with confidence `"none"` for these three fields.
+
+If a skill insists on them, rewrite that step around geography, language and the
+content itself. Do not fill the gap with a guess.
+
+### Faceless classification
+
+`classify_channel` samples recent thumbnails:
+
+- OpenCV YuNet detects real faces in thumbnails. A high face ratio suggests
+  on-camera or face-led; a low ratio suggests faceless or object-led.
+- `deep: true` samples real video frames. A presenter appears in frames; a
+  documentary channel that uses AI or statue faces only on the cover does not. That
+  produces the useful `likely faceless with face-led thumbnails` label.
+- If `YTLAB_VISION_MODEL` points at an Ollama vision model, the model labels each
+  thumbnail as presenter, animated, faceless or mixed. That handles animation
+  better and is preferred when available.
+
+This is a signal, not proof. Stock faces and cartoon faces are the known failure
+modes and are reported with the result.
+
+### Quality classification
+
+`classify_channel.quality` is a transparent 100-point heuristic:
+
+- title length, all-caps and clickbait words,
+- description length and chapters,
+- likes and comments per view,
+- upload consistency,
+- resolution and manual captions.
+
+It returns the five component scores so a skill can explain the label. It is not
+TubeLab's AI quality label, and the response says so.
+
+### Scans
+
+The local scan engine replaces `POST /scan` and `GET /scan/{id}`:
+
+- `start_scan` walks queries or channels, fetches recent uploads, scores every video
+  against its channel baseline and stores results in SQLite.
+- `fast` targets 100 channels and 1,000 outliers; `standard` targets 250 and 2,500.
+- `get_scan` shows progress; `scan_results` filters by ratio, days and kind.
+- It runs in the background and survives the agent session.
+- It is free but takes minutes and is bounded by YouTube's patience.
+
+TubeLab's scan is a hosted crawl with a much larger seed graph. The local scan is
+narrower but persistent and inspectable.
+
+### Other tools that help
+
+- **Google Trends** for topic geography and related queries.
+- **OpenCV YuNet** for face detection. The model is 230 KB and downloads on first use.
+- **Ollama** for a local vision model. No vision model is installed by default;
+  `qwen2.5-vl` or `moondream` work when you pull one.
+- **YouTube Data API v3** is optional and free within its quota. It does not add
+  competitor demographics, but it gives stable search with `regionCode` if you need
+  more market splits than Google Trends.
+- **Third-party audience panels** (HypeAuditor, NoxInfluencer) are paid and
+  Cloudflare-protected. They are not integrated.
+
 ## Migrating a skill: checklist
 
 1. Replace the MCP server URL or registration with `ytlab-mcp`. Keep the server name

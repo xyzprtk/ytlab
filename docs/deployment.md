@@ -95,7 +95,7 @@ in a virtualenv.
 FROM python:3.12-slim
 WORKDIR /app
 COPY . /app
-RUN pip install --no-cache-dir /app
+RUN pip install --no-cache-dir "/app[full]"
 ENV YTLAB_CACHE_DIR=/data
 VOLUME /data
 EXPOSE 8765

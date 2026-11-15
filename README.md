@@ -23,9 +23,18 @@ From this checkout:
 python -m pip install .
 ```
 
+For the optional audience and thumbnail classifiers:
+
+```bash
+python -m pip install ".[full]"
+```
+
+That adds OpenCV (thumbnail faces) and pytrends (Google Trends geography). Without
+them, the core tools still work and those two tools return an `available: false`
+reason instead of failing.
+
 The PyPI name `ytlab` is unclaimed but not published yet. Once it is, `pip install
-ytlab` will work. Python 3.11 or newer. yt-dlp and the MCP SDK are installed as
-dependencies.
+ytlab` will work. Python 3.11 or newer.
 
 Check it:
 
@@ -62,7 +71,7 @@ JSON and `--cache-dir` to isolate a project's cache.
 
 ## MCP setup
 
-The server exposes 12 tools:
+The server exposes TubeLab's 12 tool names:
 
 ```
 search_channels          get_channel
@@ -73,6 +82,9 @@ search_trending_formats  get_video_transcript
                          get_video_comments
                          get_credits_balance
 ```
+
+Plus seven local extras: `estimate_audience`, `classify_channel`, `start_scan`,
+`get_scan`, `scan_results`, `list_scans`, `cancel_scan`.
 
 ### Stdio, per project
 
@@ -129,6 +141,9 @@ a reverse proxy with authentication before exposing it. See
 | `get_video_transcript` | Manual or auto captions, with timings and plain text |
 | `get_video_comments` | Top comments, likes, pin state |
 | `get_credits_balance` | Always unlimited, for compatibility |
+| `estimate_audience` | Google Trends geography, comment language mix, caption languages |
+| `classify_channel` | Faceless likelihood from thumbnails, plus a quality heuristic |
+| `start_scan`, `get_scan`, `scan_results`, `list_scans`, `cancel_scan` | Local, persistent scans over hundreds of channels |
 
 Full argument and output reference: [docs/tools.md](docs/tools.md).
 
@@ -148,6 +163,57 @@ A baseline needs at least 5 videos, otherwise the ratio is `null`. The search po
 is three YouTube result pages for the query: relevance, newest, and most viewed.
 That is why a result can differ from TubeLab's number: TubeLab scores against its
 own tracked history, ytlab scores against the channel's current uploads.
+
+## Audience estimates
+
+`ytlab audience --channel @handle` or `--query "indian mythology"` returns:
+
+- country interest from Google Trends for the topic,
+- comment language mix from sampled videos,
+- manual caption languages offered by recent videos,
+- the creator country from the channel About page.
+
+It returns `age`, `gender` and `income` as `null` with confidence `"none"`. YouTube
+does not publish competitor audience demographics. TubeLab estimates them; a free
+tool that invents them would be lying.
+
+Long-tail queries are noisy in Google Trends, so `trendQuery` shows the phrase that
+was actually measured after format words like "explained" were stripped. Read the
+region list as a direction, not a census.
+
+## Faceless and quality labels
+
+`ytlab classify @handle` samples recent thumbnails and runs OpenCV's YuNet face
+detector. Add `--deep` to sample real frames from a few videos; that separates a
+presenter from a documentary channel that uses faces only in its thumbnails. A high
+frame face ratio points to on-camera, while face-led thumbnails with few frame faces
+point to a faceless channel with stock or AI faces on the cover.
+
+If you set `YTLAB_VISION_MODEL` to an Ollama vision model, it asks the model for a
+style label instead, which handles animation better.
+
+The quality label is a published heuristic over title length, clickbait words,
+description length, chapters, engagement ratios, upload consistency and production
+signals. It is not TubeLab's AI label and the output says so.
+
+## Scans
+
+A scan walks queries or channels, scores every recent upload against its channel
+baseline, and stores the results in SQLite. It runs in the background and can be
+queried while it works:
+
+```bash
+ytlab scan start --query "indian mythology explained" --mode fast
+ytlab scan status <id>
+ytlab scan results <id> --min-ratio 2 --days 90
+ytlab scan list
+ytlab scan cancel <id>
+```
+
+`fast` targets 100 channels and 1,000 outliers; `standard` targets 250 channels and
+2,500. Override with `--max-channels`, `--max-outliers`, `--video-limit`,
+`--expand-top` and `--threshold`. A local scan is free but takes minutes, not
+seconds, and is bounded by YouTube's patience.
 
 ## Configuration
 
@@ -172,7 +238,7 @@ location; `ytlab cache clear` empties it.
 ## Development
 
 ```bash
-python -m pip install -e ".[dev]"
+python -m pip install -e ".[dev,full]"
 pytest
 ruff check .
 ```

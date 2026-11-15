@@ -184,6 +184,93 @@ Groups titles by their structural words and returns reusable patterns:
 
 This is local pattern extraction, not TubeLab's curated formula index.
 
+## Audience
+
+### `estimate_audience`
+
+Arguments: `query` or `channel`, `geo` (Google Trends region, default world),
+`timeframe` (default `today 12-m`), `commentSamples`.
+
+Returns country interest from Google Trends, comment language mix, manual caption
+languages, video languages and the creator country. Age, gender and income are
+`null` with confidence `"none"`.
+
+```json
+{
+  "scope": "channel",
+  "query": "Dhruv Rathee",
+  "trendQuery": "Dhruv Rathee",
+  "geography": [
+    { "region": "India", "score": 100 },
+    { "region": "Nepal", "score": 58 }
+  ],
+  "commentLanguages": [
+    { "code": "en", "share": 0.85 },
+    { "code": "hi", "share": 0.15 }
+  ],
+  "captionLanguages": ["en"],
+  "videoLanguages": ["en"],
+  "age": null,
+  "gender": null,
+  "income": null
+}
+```
+
+Requires the `trends` extra. Without it the response has
+`geographySource.available: false` and a reason.
+
+## Faceless and quality
+
+### `classify_channel`
+
+Arguments: `channel`, `samples` (thumbnails, default 10), `qualitySamples`
+(default 8), `deep` (sample real video frames), `visionModel` (Ollama model name).
+
+Returns:
+
+- `faceless.label`: `likely on-camera`, `likely faceless`, `likely animated`,
+  `mixed` or `unclear`.
+- `faceless.thumbnailFaceRatio`, `averageFaceArea`, `frameFaceRatio` in deep
+  mode, and per-sample face counts. `method` is `thumbnail-faces`, `video-frames`
+  or `vision-model`.
+- `quality.score` (0 to 100), `quality.label` (`positive`, `neutral`, `negative`),
+  and the five component scores with evidence.
+
+Requires the `vision` extra for face detection. Without it the response has
+`faceless.available: false`. A configured Ollama vision model is used when present.
+
+## Scans
+
+Local scans are extra tools, not part of TubeLab's MCP. They persist in
+`<cache>/scans.db` and run in a background process.
+
+### `start_scan`
+
+Arguments: `query` or `channels`, `name`, `mode` (`fast` or `standard`),
+`maxChannels`, `maxOutliers`, `videoLimit`, `expandTop`, `threshold` (default 2.0).
+
+Returns the scan row with an `id` and `status: "Queued"`. The worker updates it to
+`Running`, then `Completed`, `Canceled` or `Failed`.
+
+### `get_scan`
+
+Arguments: `id`.
+
+Returns the scan row and progress: channels done, channels queued, videos seen,
+outliers found, current channel, last error.
+
+### `scan_results`
+
+Arguments: `id`, `minRatio` (default 1.5), `days`, `type`, `limit`.
+
+Returns scored videos from the scan, ordered by ratio, with channel title,
+subscribers and handle.
+
+### `list_scans` and `cancel_scan`
+
+`list_scans(limit)` returns recent scans. `cancel_scan(id)` marks the scan canceled;
+the worker stops at the next channel boundary.
+
 ## Compatibility
 
 ### `get_credits_balance`
