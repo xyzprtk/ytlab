@@ -19,6 +19,7 @@ Arguments:
 | `publishedAtFrom` | string | empty | Accepted for compatibility; not applied |
 | `language` | string or list | empty | Accepted for compatibility; not applied |
 | `sortBy` | string | empty | Accepted for compatibility; YouTube decides order |
+| `excludeNiche` | comma string or list | empty | Post-filter on channel title and description |
 
 Output:
 
@@ -49,9 +50,9 @@ Output:
 
 Arguments: `channel` (handle, channel id, or URL), or `id` / `channelId` through MCP.
 
-Output includes subscribers, total views, video count, joined date, country, and a
+Output includes subscribers, total views, video count, joined date, country, a
 50-video sample with average, median, standard deviation, variation coefficient and
-outlier count.
+outlier count, and the sampled videos themselves.
 
 ### `get_channel_videos`
 
@@ -119,7 +120,7 @@ Arguments:
 |---|---|---|---|
 | `query` | string or list | required | Niche or topic |
 | `size` / `limit` | int | 20 | Results |
-| `publishedAtFrom` | ISO date | empty | Converted to a day window |
+| `publishedAtFrom` | ISO date or token (`month`, `trimester`, `semester`, `year`) | empty | Converted to a day window |
 | `days` | int | 90 | Day window; 0 means all time |
 | `type` | `video` or `short` | `video` | Content kind |
 | `averageViewsRatioFrom` | float | 1.0 | Minimum views-to-channel-average ratio |

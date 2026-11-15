@@ -34,9 +34,20 @@ def _json(value) -> str:
     return json.dumps(value, ensure_ascii=False)
 
 
+RECENCY_TOKENS = {
+    "week": 7,
+    "month": 30,
+    "trimester": 90,
+    "semester": 180,
+    "year": 365,
+}
+
+
 def _days_since(value: str) -> int:
     if not value:
         return 0
+    if str(value).lower() in RECENCY_TOKENS:
+        return RECENCY_TOKENS[str(value).lower()]
     try:
         moment = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
     except ValueError:
@@ -102,6 +113,7 @@ def create_server(client: Ytlab | None = None) -> MCPServer:
         publishedAtFrom: str = "",
         language: str | list[str] = "",
         sortBy: str = "",
+        excludeNiche: str | list[str] = "",
     ) -> str:
         if not query:
             return _json({"error": "query is required"})
@@ -119,6 +131,21 @@ def create_server(client: Ytlab | None = None) -> MCPServer:
                 hit
                 for hit in hits
                 if (hit["statistics"].get("subscribers") or 0) <= subscribersTo
+            ]
+        excludes = [item.lower() for item in _text(excludeNiche).split(",") if item]
+        if excludes:
+            hits = [
+                hit
+                for hit in hits
+                if not any(
+                    item
+                    in (
+                        (hit["snippet"].get("title") or "")
+                        + " "
+                        + (hit["snippet"].get("description") or "")
+                    ).lower()
+                    for item in excludes
+                )
             ]
         data["hits"] = hits[:wanted]
         data["pagination"]["size"] = wanted

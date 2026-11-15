@@ -741,6 +741,7 @@ class Ytlab:
         videos = self.channel_videos(info["id"], limit=50)
         result = dict(info)
         result["statistics"] = videos["item"]["statistics"]
+        result["videos"] = videos["item"]["videos"]
         return result
 
     def get_channel_videos(self, channel: str, limit: int = 50) -> dict:
