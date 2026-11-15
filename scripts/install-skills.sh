@@ -4,6 +4,9 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DEST="${1:-$HOME/.agents/skills}"
+if [ "$DEST" = "--claude" ]; then
+  DEST="$HOME/.claude/skills"
+fi
 mkdir -p "$DEST"
 count=0
 for dir in "$ROOT"/skills/*/; do
