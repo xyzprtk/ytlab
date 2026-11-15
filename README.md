@@ -93,6 +93,14 @@ Use the server name `tubelab` if you want existing TubeLab tool references such 
 `mcp__tubelab__search_outliers` to resolve unchanged. The name is just a label; the
 tools are ytlab's.
 
+Print a ready config for your client:
+
+```bash
+ytlab mcp-config --client claude
+ytlab mcp-config --client opencode
+ytlab mcp-config --client opencode --url http://127.0.0.1:8765/mcp
+```
+
 ### Streamable HTTP, shared by several projects
 
 Run one server and point every agent at it:
