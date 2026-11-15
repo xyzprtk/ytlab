@@ -205,7 +205,7 @@ queried while it works:
 ```bash
 ytlab scan start --query "indian mythology explained" --mode fast
 ytlab scan status <id>
-ytlab scan results <id> --min-ratio 2 --days 90
+ytlab scan results <id> --min-ratio 2 --days 90 --contains "mythology"
 ytlab scan list
 ytlab scan cancel <id>
 ```

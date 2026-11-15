@@ -268,6 +268,7 @@ class ScanStore:
         days: int = 0,
         kind: str = "video",
         limit: int = 50,
+        contains: str = "",
     ) -> dict:
         scan = self.get(scan_id)
         if not scan:
@@ -282,6 +283,9 @@ class ScanStore:
             cutoff = iso(now() - timedelta(days=days))
             where.append("(v.published_at IS NULL OR v.published_at >= ?)")
             values.append(cutoff)
+        if contains:
+            where.append("v.title LIKE ?")
+            values.append(f"%{contains}%")
         values.append(limit)
         query = f"""
             SELECT v.*, c.title AS channel_title, c.handle AS channel_handle,

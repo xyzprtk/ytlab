@@ -168,6 +168,7 @@ def build_parser() -> argparse.ArgumentParser:
     scan_results.add_argument("--days", type=int, default=0)
     scan_results.add_argument("--type", dest="kind", choices=["video", "short"], default="video")
     scan_results.add_argument("--limit", type=int, default=50)
+    scan_results.add_argument("--contains", default="", help="filter titles by text")
     scan_list = scan_sub.add_parser("list", help="recent scans")
     scan_list.add_argument("--limit", type=int, default=20)
     scan_cancel = scan_sub.add_parser("cancel", help="cancel a scan")
@@ -316,6 +317,7 @@ def main(argv: list[str] | None = None) -> int:
                     days=args.days,
                     kind=args.kind,
                     limit=args.limit,
+                    contains=args.contains,
                 )
             elif args.scan_command == "list":
                 result = {"scans": store.list(args.limit)}

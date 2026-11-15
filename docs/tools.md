@@ -261,7 +261,8 @@ outliers found, current channel, last error.
 
 ### `scan_results`
 
-Arguments: `id`, `minRatio` (default 1.5), `days`, `type`, `limit`.
+Arguments: `id`, `minRatio` (default 1.5), `days`, `type`, `limit`, `contains`
+(title text filter).
 
 Returns scored videos from the scan, ordered by ratio, with channel title,
 subscribers and handle.

@@ -98,6 +98,8 @@ def test_run_scan_finds_outliers(tmp_path):
     results = store.results(scan["id"], min_ratio=1.5)
     assert [hit["id"] for hit in results["hits"]] == ["v1"]
     assert results["hits"][0]["statistics"]["averageViewsRatio"] == 1.82
+    contains = store.results(scan["id"], min_ratio=0, contains="normal")
+    assert [hit["id"] for hit in contains["hits"]] == ["v2"]
 
 
 def test_scan_results_filter_kind(tmp_path):

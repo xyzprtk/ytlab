@@ -84,7 +84,8 @@ sample, not a census.
 1. `start_scan` with one or two descriptive queries, `mode: "fast"` first.
 2. Return the scan id to the user. Do not block waiting for completion.
 3. Poll `get_scan` at human pace, not in a tight loop.
-4. When `Completed`, call `scan_results` with `minRatio: 2` and a day window.
+4. When `Completed`, call `scan_results` with `minRatio: 2`, a day window and
+   `contains` to keep only titles relevant to the niche.
 5. Scans can be resumed by reading `get_scan`; they are stored in SQLite.
 
 ## Rules

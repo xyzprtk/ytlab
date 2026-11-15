@@ -406,6 +406,7 @@ def create_server(client: Ytlab | None = None) -> MCPServer:
         days: int = 0,
         type: str = "video",
         limit: int = 50,
+        contains: str = "",
     ) -> str:
         reference = id or scanId
         if not reference:
@@ -417,6 +418,7 @@ def create_server(client: Ytlab | None = None) -> MCPServer:
                 days=days,
                 kind=type,
                 limit=limit,
+                contains=contains,
             )
         )
 
