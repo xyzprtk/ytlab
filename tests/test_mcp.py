@@ -74,7 +74,7 @@ def _initialize():
     }
 
 
-def test_mcp_lists_the_same_twelve_tools():
+def test_mcp_lists_tubelab_tools_and_extras():
     process, responses = _session(
         [
             _initialize(),
@@ -85,7 +85,7 @@ def test_mcp_lists_the_same_twelve_tools():
     assert "2" in responses or 2 in responses, process.stderr.read()
     response = responses.get(2)
     names = {tool["name"] for tool in response["result"]["tools"]}
-    assert names == {
+    assert {
         "search_channels",
         "search_related_channels",
         "search_outliers",
@@ -98,7 +98,16 @@ def test_mcp_lists_the_same_twelve_tools():
         "get_video_transcript",
         "get_video_comments",
         "get_credits_balance",
-    }
+    } <= names
+    assert {
+        "estimate_audience",
+        "classify_channel",
+        "start_scan",
+        "get_scan",
+        "scan_results",
+        "list_scans",
+        "cancel_scan",
+    } <= names
 
 
 def test_mcp_credits_tool_needs_no_network():
