@@ -1,0 +1,600 @@
+{
+ "contentImage": {
+  "thumbnailViewModel": {
+   "image": {
+    "sources": [
+     {
+      "url": "https://i.ytimg.com/vi/QsHQxRlBy6Y/hqdefault_custom_2.jpg?sqp=CMCI59cG-oaymwEbCKgBEF5IVfKriqkDDggBFQAAiEIYAXABwAEG&rs=AOn4CLDDuneabHRY62FcZOdp3eZraCdqDA",
+      "width": 168,
+      "height": 94
+     },
+     {
+      "url": "https://i.ytimg.com/vi/QsHQxRlBy6Y/hqdefault_custom_2.jpg?sqp=CMCI59cG-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAmHGD45nX0Xrp_JXjbA-NKk7gRSA",
+      "width": 336,
+      "height": 188
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "thumbnailBottomOverlayViewModel": {
+      "badges": [
+       {
+        "thumbnailBadgeViewModel": {
+         "text": "22:40",
+         "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+         "animationActivationTargetId": "QsHQxRlBy6Y",
+         "animationActivationEntityKey": "Eh8veW91dHViZS9hcHAvd2F0Y2gvcGxheWVyX3N0YXRlIMMCKAE%3D",
+         "lottieData": {
+          "url": "https://www.gstatic.com/youtube/img/lottie/audio_indicator/audio_indicator_v2.json",
+          "settings": {
+           "loop": true,
+           "autoplay": true
+          }
+         },
+         "animatedText": "Now playing",
+         "animationActivationEntitySelectorType": "THUMBNAIL_BADGE_ANIMATION_ENTITY_SELECTOR_TYPE_PLAYER_STATE",
+         "rendererContext": {
+          "accessibilityContext": {
+           "label": "22 minutes, 40 seconds"
+          }
+         }
+        }
+       }
+      ]
+     }
+    },
+    {
+     "animatedThumbnailOverlayViewModel": {
+      "thumbnail": {
+       "sources": [
+        {
+         "url": "https://i.ytimg.com/an_webp/QsHQxRlBy6Y/mqdefault_6s.webp?du=3000&sqp=CJLd5tcG&rs=AOn4CLD5L0Hsf34P5o0g87fooipxDLQA3w",
+         "width": 320,
+         "height": 180
+        }
+       ]
+      }
+     }
+    },
+    {
+     "thumbnailOverlayBadgeViewModel": {
+      "thumbnailBadges": [
+       {
+        "thumbnailBadgeViewModel": {
+         "text": "New",
+         "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_SPECIAL",
+         "rendererContext": {
+          "accessibilityContext": {
+           "label": "New"
+          }
+         }
+        }
+       }
+      ],
+      "position": "THUMBNAIL_OVERLAY_BADGE_POSITION_TOP_START"
+     }
+    }
+   ]
+  }
+ },
+ "metadata": {
+  "lockupMetadataViewModel": {
+   "title": {
+    "content": "What Happens Inside Bermuda Triangle of Space? | Dhruv Rathee"
+   },
+   "image": {
+    "decoratedAvatarViewModel": {
+     "avatar": {
+      "avatarViewModel": {
+       "image": {
+        "sources": [
+         {
+          "url": "https://yt3.ggpht.com/ATJuCH36wHPiFwumVBm423ouLVGQtq2pkPMOlSCclqqXErazOWyl4n07MRmbFnSJTL5P02Fq=s68-c-k-c0x00ffffff-no-rj",
+          "width": 68,
+          "height": 68
+         }
+        ]
+       },
+       "avatarImageSize": "AVATAR_SIZE_M"
+      }
+     },
+     "a11yLabel": "Go to channel Dhruv Rathee",
+     "rendererContext": {
+      "commandContext": {
+       "onTap": {
+        "innertubeCommand": {
+         "clickTrackingParams": "CMkBENTEDBgAIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+         "commandMetadata": {
+          "webCommandMetadata": {
+           "url": "/@dhruvrathee",
+           "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+           "rootVe": 3611,
+           "apiUrl": "/youtubei/v1/browse"
+          }
+         },
+         "browseEndpoint": {
+          "browseId": "UC-CSyyi47VX1lD9zyeABW3w",
+          "canonicalBaseUrl": "/@dhruvrathee"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "metadata": {
+    "contentMetadataViewModel": {
+     "metadataRows": [
+      {
+       "metadataParts": [
+        {
+         "text": {
+          "content": "Dhruv Rathee"
+         },
+         "icon": {
+          "name": "CHECK_CIRCLE_FILLED",
+          "height": 14,
+          "width": 14,
+          "accessibilityLabel": "Verified"
+         }
+        }
+       ]
+      },
+      {
+       "metadataParts": [
+        {
+         "text": {
+          "content": "10m"
+         },
+         "accessibilityLabel": "10 million views",
+         "leadingIcon": {
+          "name": "PLAY_ARROW_OUTLINED",
+          "height": 12,
+          "width": 12,
+          "marginEndToken": {
+           "spacing": 2
+          }
+         }
+        },
+        {
+         "text": {
+          "content": "2 days ago"
+         },
+         "accessibilityLabel": "2 days ago"
+        }
+       ]
+      }
+     ],
+     "delimiter": " "
+    }
+   },
+   "menuButton": {
+    "buttonViewModel": {
+     "iconName": "MORE_VERT",
+     "onTap": {
+      "innertubeCommand": {
+       "clickTrackingParams": "CMoBEPBbIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+       "showSheetCommand": {
+        "panelLoadingStrategy": {
+         "inlineContent": {
+          "sheetViewModel": {
+           "content": {
+            "listViewModel": {
+             "listItems": [
+              {
+               "listItemViewModel": {
+                "title": {
+                 "content": "Add to queue"
+                },
+                "leadingImage": {
+                 "sources": [
+                  {
+                   "clientResource": {
+                    "imageName": "ADD_TO_QUEUE_TAIL"
+                   }
+                  }
+                 ]
+                },
+                "rendererContext": {
+                 "loggingContext": {
+                  "loggingDirectives": {
+                   "trackingParams": "CM4BEP6YBBgAIhMI1ca9oJqKmAMVtgSDAx3GPREF",
+                   "visibility": {
+                    "types": "12"
+                   }
+                  }
+                 },
+                 "commandContext": {
+                  "onTap": {
+                   "innertubeCommand": {
+                    "clickTrackingParams": "CM4BEP6YBBgAIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+                    "commandMetadata": {
+                     "webCommandMetadata": {
+                      "sendPost": true
+                     }
+                    },
+                    "signalServiceEndpoint": {
+                     "signal": "CLIENT_SIGNAL",
+                     "actions": [
+                      {
+                       "clickTrackingParams": "CM4BEP6YBBgAIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+                       "addToPlaylistCommand": {
+                        "openMiniplayer": true,
+                        "videoId": "QsHQxRlBy6Y",
+                        "listType": "PLAYLIST_EDIT_LIST_TYPE_QUEUE",
+                        "onCreateListCommand": {
+                         "clickTrackingParams": "CM4BEP6YBBgAIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+                         "commandMetadata": {
+                          "webCommandMetadata": {
+                           "sendPost": true,
+                           "apiUrl": "/youtubei/v1/playlist/create"
+                          }
+                         },
+                         "createPlaylistServiceEndpoint": {
+                          "videoIds": [
+                           "QsHQxRlBy6Y"
+                          ],
+                          "params": "CAQ%3D"
+                         }
+                        },
+                        "videoIds": [
+                         "QsHQxRlBy6Y"
+                        ],
+                        "videoCommand": {
+                         "clickTrackingParams": "CM4BEP6YBBgAIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+                         "commandMetadata": {
+                          "webCommandMetadata": {
+                           "url": "/watch?v=QsHQxRlBy6Y",
+                           "webPageType": "WEB_PAGE_TYPE_WATCH",
+                           "rootVe": 3832
+                          }
+                         },
+                         "watchEndpoint": {
+                          "videoId": "QsHQxRlBy6Y",
+                          "watchEndpointSupportedOnesieConfig": {
+                           "html5PlaybackOnesieConfig": {
+                            "commonConfig": {
+                             "url": "https://rr1---sn-xmjpuxa-cags.googlevideo.com/initplayback?source=youtube&oeis=1&c=WEB&oad=3200&ovd=3200&oaad=11000&oavd=11000&ocs=700&oewis=1&oputc=1&epbp=1&msp=1&odepv=1&id=42c1d0c51941cba6&ip=205.254.185.233&initcwndbps=2442250&mt=1794753025&oweuc="
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     ]
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              },
+              {
+               "listItemViewModel": {
+                "title": {
+                 "content": "Save to playlist"
+                },
+                "leadingImage": {
+                 "sources": [
+                  {
+                   "clientResource": {
+                    "imageName": "BOOKMARK_BORDER"
+                   }
+                  }
+                 ]
+                },
+                "rendererContext": {
+                 "loggingContext": {
+                  "loggingDirectives": {
+                   "trackingParams": "CM0BEJSsCRgBIhMI1ca9oJqKmAMVtgSDAx3GPREF",
+                   "visibility": {
+                    "types": "12"
+                   }
+                  }
+                 },
+                 "commandContext": {
+                  "onTap": {
+                   "innertubeCommand": {
+                    "clickTrackingParams": "CM0BEJSsCRgBIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+                    "commandMetadata": {
+                     "webCommandMetadata": {
+                      "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den-GB&hl=en-GB",
+                      "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                      "rootVe": 83769
+                     }
+                    },
+                    "signInEndpoint": {
+                     "nextEndpoint": {
+                      "clickTrackingParams": "CM0BEJSsCRgBIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+                      "showSheetCommand": {
+                       "panelLoadingStrategy": {
+                        "requestTemplate": {
+                         "panelId": "PAadd_to_playlist",
+                         "params": "-gYNCgtRc0hReFJsQnk2WQ%3D%3D"
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              },
+              {
+               "downloadListItemViewModel": {
+                "rendererContext": {
+                 "loggingContext": {
+                  "loggingDirectives": {
+                   "trackingParams": "CMwBENGqBRgCIhMI1ca9oJqKmAMVtgSDAx3GPREF",
+                   "visibility": {
+                    "types": "12"
+                   }
+                  }
+                 },
+                 "commandContext": {
+                  "onTap": {
+                   "innertubeCommand": {
+                    "clickTrackingParams": "CMwBENGqBRgCIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+                    "offlineVideoEndpoint": {
+                     "videoId": "QsHQxRlBy6Y",
+                     "onAddCommand": {
+                      "clickTrackingParams": "CMwBENGqBRgCIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+                      "getDownloadActionCommand": {
+                       "videoId": "QsHQxRlBy6Y",
+                       "params": "CAIQAA%3D%3D",
+                       "isCrossDeviceDownload": false
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              },
+              {
+               "listItemViewModel": {
+                "title": {
+                 "content": "Share"
+                },
+                "leadingImage": {
+                 "sources": [
+                  {
+                   "clientResource": {
+                    "imageName": "SHARE"
+                   }
+                  }
+                 ]
+                },
+                "rendererContext": {
+                 "commandContext": {
+                  "onTap": {
+                   "innertubeCommand": {
+                    "clickTrackingParams": "CMoBEPBbIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+                    "commandMetadata": {
+                     "webCommandMetadata": {
+                      "sendPost": true,
+                      "apiUrl": "/youtubei/v1/share/get_share_panel"
+                     }
+                    },
+                    "shareEntityServiceEndpoint": {
+                     "serializedShareEntity": "CgtRc0hReFJsQnk2WQ%3D%3D",
+                     "commands": [
+                      {
+                       "clickTrackingParams": "CMoBEPBbIhMI1ca9oJqKmAMVtgSDAx3GPREFygEEB_pPOw==",
+                       "openPopupAction": {
+                        "popup": {
+                         "unifiedSharePanelRenderer": {
+                          "trackingParams": "CMsBEI5iIhMI1ca9oJqKmAMVtgSDAx3GPREF",
+                          "showLoadingSpinner": true
+                         }
+                        },
+                        "popupType": "DIALOG",
+                        "beReused": true
+                       }
+                      }
+                     ]
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             ]
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "accessibilityText": "More actions",
+     "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+     "trackingParams": "CMoBEPBbIhMI1ca9oJqKmAMVtgSDAx3GPREF",
+     "type": "BUTTON_VIEW_MODEL_TYPE_TEXT",
+     "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+     "state": "BUTTON_VIEW_MODEL_STATE_ACTIVE"
+    }
+   }
+  }
+ },
+ "contentId": "QsHQxRlBy6Y",
+ "contentType": "LOCKUP_CONTENT_TYPE_VIDEO",
+ "themedPalette": {
+  "lightThemePalette": {
+   "baseBackground": 4293983743,
+   "raisedBackground": 4293983743,
+   "additiveBackground": 558217417,
+   "textPrimary": 4278857782,
+   "textSecondary": 4282017646,
+   "outline": 857097291,
+   "keyLight": 4289517277,
+   "collectionStack": 4287347136,
+   "invertedBackground": 4279794570,
+   "textPrimaryInverse": 4293983743,
+   "textDisabled": 2132165707,
+   "dropShadow": 423999689,
+   "cardOutline": 172341449,
+   "overlayBackground": 3423219766,
+   "overlayTextPrimary": 4293983743,
+   "solidWash": 4279649355,
+   "solidRim": 4278857782,
+   "overlaySolidWash": 4292933626,
+   "overlaySolidRim": 4293983743,
+   "tonalWash": 2582707711,
+   "tonalRim": 201329935,
+   "overlayTonalWash": 435224063,
+   "overlayTonalRim": 435224063,
+   "outlineRim": 1276527691,
+   "overlayOutlineRim": 868936946,
+   "solidWashInverse": 4291489010,
+   "solidRimInverse": 2145449978,
+   "tonalWashInverse": 653327871,
+   "tonalRimInverse": 652277754,
+   "outlineRimInverse": 653327871,
+   "solidBackground": 4279649355,
+   "solidBackgroundInverse": 4287347136,
+   "tonalBackground": 864795072,
+   "tonalBackgroundInverse": 432729330,
+   "outlineInverse": 870381562,
+   "directionalLightStopPrimary": 4292933626,
+   "directionalLightStopSecondary": 4293983743,
+   "primary": 4278193423,
+   "filledStateLayer": 4278857782,
+   "tonalTouchLight": 4293983743,
+   "tonalHoverLight": 3437295610,
+   "tonalStateLayer": 419433743,
+   "overlayDisabledContainer": 868936946,
+   "overlayTonalTouchLight": 1289811962,
+   "overlayTonalHoverLight": 1289811962,
+   "overlayTonalStateLayer": 435224063,
+   "disabledContainer": 419433743,
+   "filledTouchLight": 4282017646,
+   "filledHoverLight": 4280833629,
+   "onOverlayDisabledContainer": 2582707711,
+   "overlayTonalContainer": 2581657594,
+   "overlayOutline": 871431679,
+   "onFilledContainer": 4293983743,
+   "filledContainer": 4278327580,
+   "tonalContainer": 638201910,
+   "overlayPrimary": 4293983743,
+   "onOverlayFilledContainer": 4278193423,
+   "overlayFilledTouchLight": 4293983743,
+   "overlayFilledHoverLight": 4292933626,
+   "overlayFilledStateLayer": 4289517277,
+   "overlayFilledContainer": 4291489010,
+   "onDisabledContainer": 1711279375,
+   "temporaryOutline": 857097291
+  },
+  "darkThemePalette": {
+   "baseBackground": 4278327580,
+   "raisedBackground": 4278857782,
+   "additiveBackground": 725989577,
+   "textPrimary": 4292933626,
+   "textSecondary": 4289517277,
+   "outline": 1070263538,
+   "keyLight": 4280833629,
+   "collectionStack": 4282017646,
+   "invertedBackground": 4286371555,
+   "textPrimaryInverse": 4278327580,
+   "textDisabled": 2144005362,
+   "dropShadow": 423999689,
+   "cardOutline": 172341449,
+   "overlayBackground": 3423219766,
+   "overlayTextPrimary": 4293983743,
+   "solidWash": 4292933626,
+   "solidRim": 4293983743,
+   "overlaySolidWash": 4292933626,
+   "overlaySolidRim": 4293983743,
+   "tonalWash": 214625522,
+   "tonalRim": 217120255,
+   "overlayTonalWash": 435224063,
+   "overlayTonalRim": 435224063,
+   "outlineRim": 868936946,
+   "overlayOutlineRim": 868936946,
+   "solidWashInverse": 4282017646,
+   "solidRimInverse": 868936946,
+   "tonalWashInverse": 871431679,
+   "tonalRimInverse": 866965213,
+   "outlineRimInverse": 1290862079,
+   "solidBackground": 4287347136,
+   "solidBackgroundInverse": 4279649355,
+   "tonalBackground": 432729330,
+   "tonalBackgroundInverse": 864795072,
+   "outlineInverse": 857097291,
+   "directionalLightStopPrimary": 4278857782,
+   "directionalLightStopSecondary": 4278327580,
+   "primary": 4293983743,
+   "filledStateLayer": 4289517277,
+   "tonalTouchLight": 1071708154,
+   "tonalHoverLight": 652277754,
+   "tonalStateLayer": 435224063,
+   "overlayDisabledContainer": 868936946,
+   "overlayTonalTouchLight": 1289811962,
+   "overlayTonalHoverLight": 1289811962,
+   "overlayTonalStateLayer": 435224063,
+   "disabledContainer": 435224063,
+   "filledTouchLight": 4293983743,
+   "filledHoverLight": 4292933626,
+   "onOverlayDisabledContainer": 2582707711,
+   "overlayTonalContainer": 2581657594,
+   "overlayOutline": 871431679,
+   "onFilledContainer": 4278193423,
+   "filledContainer": 4291489010,
+   "tonalContainer": 432729330,
+   "overlayPrimary": 4293983743,
+   "onOverlayFilledContainer": 4278193423,
+   "overlayFilledTouchLight": 4293983743,
+   "overlayFilledHoverLight": 4292933626,
+   "overlayFilledStateLayer": 4289517277,
+   "overlayFilledContainer": 4291489010,
+   "onDisabledContainer": 1727069695,
+   "temporaryOutline": 868936946
+  }
+ },
+ "rendererContext": {
+  "loggingContext": {
+   "loggingDirectives": {
+    "trackingParams": "CMkBENTEDBgAIhMI1ca9oJqKmAMVtgSDAx3GPREF",
+    "visibility": {
+     "types": "12"
+    }
+   }
+  },
+  "accessibilityContext": {
+   "label": "What Happens Inside Bermuda Triangle of Space? | Dhruv Rathee 22 minutes"
+  },
+  "commandContext": {
+   "onTap": {
+    "innertubeCommand": {
+     "clickTrackingParams": "CMkBENTEDBgAIhMI1ca9oJqKmAMVtgSDAx3GPREFMgdyZWxhdGVkSJimj9Hzi_izV5oBBQgBEPgdygEEB_pPOw==",
+     "commandMetadata": {
+      "webCommandMetadata": {
+       "url": "/watch?v=QsHQxRlBy6Y",
+       "webPageType": "WEB_PAGE_TYPE_WATCH",
+       "rootVe": 3832
+      }
+     },
+     "watchEndpoint": {
+      "videoId": "QsHQxRlBy6Y",
+      "params": "0gYaEhgaBgoCZW4QASIGCgJlbhABKgYKAmVuEAE%3D",
+      "nofollow": true,
+      "watchEndpointSupportedOnesieConfig": {
+       "html5PlaybackOnesieConfig": {
+        "commonConfig": {
+         "url": "https://rr1---sn-xmjpuxa-cags.googlevideo.com/initplayback?source=youtube&oeis=1&c=WEB&oad=3200&ovd=3200&oaad=11000&oavd=11000&ocs=700&oewis=1&oputc=1&epbp=1&msp=1&odepv=1&id=42c1d0c51941cba6&ip=205.254.185.233&initcwndbps=2442250&mt=1794753025&oweuc="
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

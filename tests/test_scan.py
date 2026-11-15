@@ -14,13 +14,53 @@ class FakeClient:
         self.cache = FakeCache(root)
         self.python = "python3"
 
-    def search_videos(self, query, sp="", limit=30):
+    def search_videos(self, query, sp="", limit=30, pages=1):
         if sp == "":
             return [
                 {"channelId": "UC1", "id": "v1", "title": "One", "viewCount": 100},
                 {"channelId": "UC2", "id": "v2", "title": "Two", "viewCount": 50},
             ]
         return []
+
+    def get_channel_shorts(self, channel, limit=30):
+        shorts = {
+            "UC1": [],
+            "UC2": [
+                {
+                    "id": "v3",
+                    "title": "Short",
+                    "viewCount": 5000,
+                    "duration": 30,
+                    "publishedAt": "2026-10-03T00:00:00Z",
+                },
+                *[
+                    {
+                        "id": f"s{index}",
+                        "title": f"Short {index}",
+                        "viewCount": 500,
+                        "duration": 30,
+                        "publishedAt": "2026-10-04T00:00:00Z",
+                    }
+                    for index in range(2, 7)
+                ],
+            ],
+        }[channel]
+        return {
+            "id": channel,
+            "item": {
+                "snippet": {"title": channel, "handle": "@" + channel.lower()},
+                "statistics": {
+                    "subscribers": 1000,
+                    "totalViews": 10000,
+                    "videoCount": 10,
+                    "averageViews": 2500,
+                    "medianViews": 2500,
+                    "stdevViews": 100,
+                    "count": len(shorts),
+                },
+                "shorts": shorts,
+            },
+        }
 
     def get_channel_videos(self, channel, limit=50):
         videos = {
@@ -31,7 +71,6 @@ class FakeClient:
                     "viewCount": 1000,
                     "duration": 600,
                     "publishedAt": "2026-10-01T00:00:00Z",
-                    "url": "https://www.youtube.com/watch?v=v1",
                 },
                 {
                     "id": "v2",
@@ -39,19 +78,19 @@ class FakeClient:
                     "viewCount": 100,
                     "duration": 600,
                     "publishedAt": "2026-10-02T00:00:00Z",
-                    "url": "https://www.youtube.com/watch?v=v2",
                 },
+                *[
+                    {
+                        "id": f"v{index}",
+                        "title": f"Video {index}",
+                        "viewCount": 100,
+                        "duration": 600,
+                        "publishedAt": "2026-10-03T00:00:00Z",
+                    }
+                    for index in range(4, 8)
+                ],
             ],
-            "UC2": [
-                {
-                    "id": "v3",
-                    "title": "Short",
-                    "viewCount": 5000,
-                    "duration": 30,
-                    "publishedAt": "2026-10-03T00:00:00Z",
-                    "url": "https://www.youtube.com/watch?v=v3",
-                }
-            ],
+            "UC2": [],
         }[channel]
         return {
             "id": channel,
@@ -97,7 +136,7 @@ def test_run_scan_finds_outliers(tmp_path):
     assert result["progress"]["outliersFound"] == 2
     results = store.results(scan["id"], min_ratio=1.5)
     assert [hit["id"] for hit in results["hits"]] == ["v1"]
-    assert results["hits"][0]["statistics"]["averageViewsRatio"] == 1.82
+    assert results["hits"][0]["statistics"]["averageViewsRatio"] == 10.0
     contains = store.results(scan["id"], min_ratio=0, contains="normal")
     assert [hit["id"] for hit in contains["hits"]] == ["v2"]
 
@@ -113,7 +152,7 @@ def test_scan_results_filter_kind(tmp_path):
         expand_top=0,
     )
     run_scan(scan["id"], client, store)
-    shorts = store.results(scan["id"], min_ratio=0, kind="short")
+    shorts = store.results(scan["id"], min_ratio=1.5, kind="short")
     assert [hit["id"] for hit in shorts["hits"]] == ["v3"]
     videos = store.results(scan["id"], min_ratio=0, kind="video")
     assert videos["hits"] == []
@@ -140,3 +179,42 @@ def test_start_scan_foreground(tmp_path):
     )
     assert result["status"] == "Completed"
     assert result["progress"]["channelsDone"] == 1
+
+
+def test_running_completed_scan_does_not_double_count(tmp_path):
+    client = FakeClient(tmp_path / "cache")
+    store = ScanStore(client.cache.root / "scans.db")
+    scan = store.create(
+        "test",
+        {"findBy": "query", "query": ["mythology"]},
+        max_channels=1,
+        video_limit=10,
+        expand_top=0,
+    )
+    first = run_scan(scan["id"], client, store)
+    second = run_scan(scan["id"], client, store)
+    assert first["status"] == "Completed"
+    assert second["status"] == "Completed"
+    assert second["progress"]["channelsDone"] == first["progress"]["channelsDone"]
+    assert store.counts(scan["id"]) == {
+        "channels": 1,
+        "videos": first["progress"]["videosSeen"],
+    }
+
+
+def test_cancel_does_not_overwrite_completed(tmp_path):
+    client = FakeClient(tmp_path / "cache")
+    store = ScanStore(client.cache.root / "scans.db")
+    scan = store.create("test", {"findBy": "query", "query": ["x"]})
+    store.update(scan["id"], status="Completed")
+    result = store.cancel(scan["id"])
+    assert result["status"] == "Completed"
+
+
+def test_dead_worker_is_marked_failed(tmp_path):
+    store = ScanStore(tmp_path / "scans.db")
+    scan = store.create("test", {"findBy": "query", "query": ["x"]})
+    store.update(scan["id"], status="Running", pid=99999999)
+    result = store.get(scan["id"])
+    assert result["status"] == "Failed"
+    assert "worker process exited" in result["error"]

@@ -189,6 +189,8 @@ class Classifier:
                 os.path.join(temp, "v.%(ext)s"),
                 video_url(video_id),
             ]
+            if self.client.cookies:
+                command[1:1] = ["--cookies", self.client.cookies]
             process = subprocess.run(
                 command, capture_output=True, text=True, timeout=150
             )
@@ -199,18 +201,15 @@ class Classifier:
                 and path.suffix.lower() in {".mp4", ".webm", ".mkv", ".m4a", ".flv"}
             ]
             if not files:
-                result = {
+                return {
                     "available": False,
                     "reason": (process.stderr.strip()[-300:] or "download failed"),
                 }
-                self.client.cache.set(key, result)
-                return result
             capture = cv2.VideoCapture(str(files[0]))
             total = int(capture.get(cv2.CAP_PROP_FRAME_COUNT) or 0)
             if total <= 0:
                 capture.release()
                 result = {"available": False, "reason": "no frames in downloaded clip"}
-                self.client.cache.set(key, result)
                 return result
             indexes = [int(total * fraction) for fraction in (0.15, 0.35, 0.55, 0.75, 0.9)]
             frames = []
@@ -249,7 +248,8 @@ class Classifier:
             if with_face
             else 0.0,
         }
-        self.client.cache.set(key, result)
+        if result.get("available"):
+            self.client.cache.set(key, result)
         return result
 
     # --------------------------------------------------------- faceless

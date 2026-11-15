@@ -38,5 +38,5 @@ def test_cache_file_contains_version(tmp_path):
     cache = Cache(tmp_path)
     cache.set("hello", 1)
     payload = json.loads(next(tmp_path.glob("*.json")).read_text())
-    assert payload["version"] == 1
+    assert payload["version"] == 2
     assert payload["key"] == "hello"

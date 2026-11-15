@@ -53,7 +53,7 @@ addopts = "-q"
 
 [tool.ruff]
 line-length = 100
-target-version = "py310"
+target-version = "py311"
 exclude = [".deps", ".installed", "dist", "build"]
 
 [tool.ruff.lint]

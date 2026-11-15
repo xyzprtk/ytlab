@@ -157,7 +157,8 @@ def trends_interest(
             "geo": geo or "world",
             "error": f"{type(exc).__name__}: {exc}",
         }
-    client.cache.set(key, result)
+    if result.get("available"):
+        client.cache.set(key, result)
     return result
 
 

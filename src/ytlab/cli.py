@@ -116,7 +116,8 @@ def build_parser() -> argparse.ArgumentParser:
         "get_video_transcript", "video transcript", ("get-video-transcript",)
     )
     item.add_argument("video")
-    item.add_argument("--lang", default="en")
+    item.add_argument("--lang", default=None, help="caption language (default: video language)")
+    item.add_argument("--events", action="store_true", help="include timed caption events")
     item.add_argument("--text", action="store_true", help="print plain text only")
 
     item = command("get_video_comments", "top comments", ("get-video-comments",))
@@ -180,6 +181,7 @@ def build_parser() -> argparse.ArgumentParser:
     cache_sub = cache.add_subparsers(dest="cache_command", required=True)
     cache_sub.add_parser("info", help="show cache size and location")
     cache_sub.add_parser("clear", help="delete every cached response")
+    cache_sub.add_parser("prune", help="delete old or oversized cached responses")
 
     doctor = sub.add_parser("doctor", help="check dependencies and network")
     doctor.add_argument("--skip-network", action="store_true")
@@ -249,6 +251,8 @@ def main(argv: list[str] | None = None) -> int:
         client = _client(args)
         if args.cache_command == "clear":
             _print({"cleared": client.cache.clear(), "cache": client.cache.info()}, compact)
+        elif args.cache_command == "prune":
+            _print(client.cache.prune(), compact)
         else:
             _print(client.cache.info(), compact)
         return 0
@@ -358,7 +362,9 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "get_video":
             result = client.get_video(args.video)
         elif args.command == "get_video_transcript":
-            result = client.get_video_transcript(args.video, lang=args.lang)
+            result = client.get_video_transcript(
+                args.video, lang=args.lang, include_events=args.events
+            )
             if args.text:
                 print(result["items"][0]["transcript"])
                 return 0
