@@ -6,7 +6,10 @@ import json
 import sys
 
 from . import __version__
+from .audience import audience_estimate
+from .classify import Classifier
 from .core import Ytlab, YtlabError
+from .scan import ScanStore, run_scan, start_scan
 
 
 def _client(args) -> Ytlab:
@@ -120,6 +123,58 @@ def build_parser() -> argparse.ArgumentParser:
     item.add_argument("video")
     item.add_argument("--limit", type=int, default=50)
 
+    item = command("audience", "estimate audience geography and language")
+    audience_group = item.add_mutually_exclusive_group(required=True)
+    audience_group.add_argument("--query")
+    audience_group.add_argument("--channel")
+    item.add_argument("--geo", default="", help="Google Trends region, e.g. IN")
+    item.add_argument("--timeframe", default="today 12-m")
+    item.add_argument("--comment-samples", type=int, default=100)
+
+    item = command("classify", "faceless and quality labels for a channel")
+    item.add_argument("channel")
+    item.add_argument("--samples", type=int, default=10)
+    item.add_argument("--quality-samples", type=int, default=8)
+    item.add_argument(
+        "--deep",
+        action="store_true",
+        help="sample real video frames to separate presenters from face-led thumbnails",
+    )
+    item.add_argument(
+        "--vision-model",
+        default="",
+        help="Ollama vision model name, e.g. moondream",
+    )
+
+    scan = sub.add_parser("scan", help="run and query local scans")
+    scan_sub = scan.add_subparsers(dest="scan_command", required=True)
+    scan_start = scan_sub.add_parser("start", help="queue a scan")
+    scan_start.add_argument("--query", action="append", default=[])
+    scan_start.add_argument("--channel", action="append", default=[])
+    scan_start.add_argument("--name", default="")
+    scan_start.add_argument("--mode", choices=["fast", "standard"], default="fast")
+    scan_start.add_argument("--max-channels", type=int)
+    scan_start.add_argument("--max-outliers", type=int)
+    scan_start.add_argument("--video-limit", type=int)
+    scan_start.add_argument("--expand-top", type=int)
+    scan_start.add_argument("--threshold", type=float, default=2.0)
+    scan_start.add_argument("--foreground", action="store_true")
+    _add_worker_option(scan_start)
+    scan_status = scan_sub.add_parser("status", help="scan status")
+    scan_status.add_argument("scan_id")
+    scan_results = scan_sub.add_parser("results", help="scan results")
+    scan_results.add_argument("scan_id")
+    scan_results.add_argument("--min-ratio", type=float, default=1.5)
+    scan_results.add_argument("--days", type=int, default=0)
+    scan_results.add_argument("--type", dest="kind", choices=["video", "short"], default="video")
+    scan_results.add_argument("--limit", type=int, default=50)
+    scan_list = scan_sub.add_parser("list", help="recent scans")
+    scan_list.add_argument("--limit", type=int, default=20)
+    scan_cancel = scan_sub.add_parser("cancel", help="cancel a scan")
+    scan_cancel.add_argument("scan_id")
+    scan_run = scan_sub.add_parser("run", help=argparse.SUPPRESS)
+    scan_run.add_argument("scan_id")
+
     cache = sub.add_parser("cache", help="inspect or clear the cache")
     cache_sub = cache.add_subparsers(dest="cache_command", required=True)
     cache_sub.add_parser("info", help="show cache size and location")
@@ -214,7 +269,63 @@ def main(argv: list[str] | None = None) -> int:
 
     client = _client(args)
     try:
-        if args.command == "search_channels":
+        if args.command == "audience":
+            result = audience_estimate(
+                client,
+                query=args.query,
+                channel=args.channel,
+                geo=args.geo,
+                timeframe=args.timeframe,
+                comment_samples=args.comment_samples,
+            )
+        elif args.command == "classify":
+            result = Classifier(client, vision_model=args.vision_model or None).classify(
+                args.channel,
+                samples=args.samples,
+                quality_samples=args.quality_samples,
+                deep=args.deep,
+            )
+        elif args.command == "scan":
+            store = ScanStore(client.cache.root / "scans.db")
+            if args.scan_command == "start":
+                if not args.query and not args.channel:
+                    raise YtlabError("pass --query or --channel")
+                result = start_scan(
+                    client,
+                    query=args.query or None,
+                    channels=args.channel or None,
+                    name=args.name,
+                    mode=args.mode,
+                    max_channels=args.max_channels,
+                    max_outliers=args.max_outliers,
+                    video_limit=args.video_limit,
+                    expand_top=args.expand_top,
+                    threshold=args.threshold,
+                    foreground=args.foreground,
+                )
+            elif args.scan_command == "run":
+                result = run_scan(args.scan_id, client, store)
+            elif args.scan_command == "status":
+                result = store.get(args.scan_id)
+                if not result:
+                    raise YtlabError(f"scan not found: {args.scan_id}")
+            elif args.scan_command == "results":
+                result = store.results(
+                    args.scan_id,
+                    min_ratio=args.min_ratio,
+                    days=args.days,
+                    kind=args.kind,
+                    limit=args.limit,
+                )
+            elif args.scan_command == "list":
+                result = {"scans": store.list(args.limit)}
+            elif args.scan_command == "cancel":
+                result = store.cancel(args.scan_id)
+                if not result:
+                    raise YtlabError(f"scan not found: {args.scan_id}")
+            else:  # pragma: no cover
+                raise YtlabError(f"unknown scan command: {args.scan_command}")
+        elif args.command == "search_channels":
             result = client.search_channels(args.query, limit=args.limit)
         elif args.command == "search_related_channels":
             result = client.search_related_channels(args.channel, limit=args.limit)
@@ -254,6 +365,9 @@ def main(argv: list[str] | None = None) -> int:
         else:  # pragma: no cover - argparse prevents this
             raise YtlabError(f"unknown command: {args.command}")
     except YtlabError as exc:
+        _print({"error": {"type": type(exc).__name__, "message": str(exc)}}, compact)
+        return 1
+    except Exception as exc:  # noqa: BLE001 - optional features fail cleanly
         _print({"error": {"type": type(exc).__name__, "message": str(exc)}}, compact)
         return 1
     except KeyboardInterrupt:

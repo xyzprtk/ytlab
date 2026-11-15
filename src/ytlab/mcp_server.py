@@ -8,7 +8,11 @@ import re
 from datetime import datetime, timezone
 
 from . import __version__
+from .audience import audience_estimate
+from .classify import Classifier
 from .core import Ytlab
+from .scan import ScanStore
+from .scan import start_scan as _start_scan
 
 try:
     from mcp.server.mcpserver import MCPServer
@@ -58,14 +62,16 @@ def _text(value) -> str:
 
 def create_server(client: Ytlab | None = None) -> MCPServer:
     client = client or Ytlab()
+    scan_store = ScanStore(client.cache.root / "scans.db")
     server = MCPServer(
         name="ytlab",
         version=__version__,
         instructions=(
             "Free YouTube research backed by yt-dlp. Same tool names as TubeLab's "
             "YouTube MCP. Outlier scores come from each channel's recent uploads. "
-            "Revenue, RPM, monetization, audience demographics and AI quality "
-            "labels are not available offline."
+            "Revenue, RPM, monetization and audience age/gender/income are not "
+            "available offline. Audience geography uses Google Trends. Faceless "
+            "and quality labels are local estimates. Scans run locally in SQLite."
         ),
     )
 
@@ -310,6 +316,123 @@ def create_server(client: Ytlab | None = None) -> MCPServer:
         return _json(
             client.get_video_comments(reference, limit=_limit(size, limit, 50))
         )
+
+    @tool("Estimate audience geography and language for a niche or channel.")
+    def estimate_audience(
+        query: str | list[str] = "",
+        channel: str = "",
+        geo: str = "",
+        timeframe: str = "today 12-m",
+        commentSamples: int = 100,
+    ) -> str:
+        if not query and not channel:
+            return _json({"error": "query or channel is required"})
+        query_text = _text(query) if query else None
+        return _json(
+            audience_estimate(
+                client,
+                query=query_text,
+                channel=channel or None,
+                geo=geo,
+                timeframe=timeframe,
+                comment_samples=commentSamples,
+            )
+        )
+
+    @tool("Faceless and quality heuristic labels for a channel.")
+    def classify_channel(
+        channel: str = "",
+        id: str = "",
+        samples: int = 10,
+        qualitySamples: int = 8,
+        deep: bool = False,
+        visionModel: str = "",
+    ) -> str:
+        reference = channel or id
+        if not reference:
+            return _json({"error": "channel or id is required"})
+        classifier = Classifier(client, vision_model=visionModel or None)
+        return _json(
+            classifier.classify(
+                _clean_channel(reference),
+                samples=samples,
+                quality_samples=qualitySamples,
+                deep=deep,
+            )
+        )
+
+    @tool("Start a local scan over queries or channels. Returns a scan id.")
+    def start_scan(
+        query: str | list[str] = "",
+        channels: str | list[str] = "",
+        name: str = "",
+        mode: str = "fast",
+        maxChannels: int = 0,
+        maxOutliers: int = 0,
+        videoLimit: int = 0,
+        expandTop: int = -1,
+        threshold: float = 2.0,
+    ) -> str:
+        return _json(
+            _start_scan(
+                client,
+                query=query or None,
+                channels=channels or None,
+                name=name,
+                mode=mode,
+                max_channels=maxChannels or None,
+                max_outliers=maxOutliers or None,
+                video_limit=videoLimit or None,
+                expand_top=None if expandTop < 0 else expandTop,
+                threshold=threshold,
+            )
+        )
+
+    @tool("Get one local scan's status and progress.")
+    def get_scan(id: str = "", scanId: str = "") -> str:
+        reference = id or scanId
+        if not reference:
+            return _json({"error": "id is required"})
+        scan = scan_store.get(reference)
+        if not scan:
+            return _json({"error": f"scan not found: {reference}"})
+        return _json(scan)
+
+    @tool("Query a local scan's scored videos.")
+    def scan_results(
+        id: str = "",
+        scanId: str = "",
+        minRatio: float = 1.5,
+        days: int = 0,
+        type: str = "video",
+        limit: int = 50,
+    ) -> str:
+        reference = id or scanId
+        if not reference:
+            return _json({"error": "id is required"})
+        return _json(
+            scan_store.results(
+                reference,
+                min_ratio=minRatio,
+                days=days,
+                kind=type,
+                limit=limit,
+            )
+        )
+
+    @tool("List recent local scans.")
+    def list_scans(limit: int = 20) -> str:
+        return _json({"scans": scan_store.list(limit)})
+
+    @tool("Cancel a local scan.")
+    def cancel_scan(id: str = "", scanId: str = "") -> str:
+        reference = id or scanId
+        if not reference:
+            return _json({"error": "id is required"})
+        scan = scan_store.cancel(reference)
+        if not scan:
+            return _json({"error": f"scan not found: {reference}"})
+        return _json(scan)
 
     @tool("TubeLab credit balance. Always unlimited here.")
     def get_credits_balance() -> str:
