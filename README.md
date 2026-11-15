@@ -242,9 +242,23 @@ location; `ytlab cache clear` empties it. Scans are stored separately in
 
 - [docs/agents.md](docs/agents.md): how to call the tools, output shapes, rate
   limits and example instructions.
-- [skills/ytlab/SKILL.md](skills/ytlab/SKILL.md): a ready skill file.
+- [skills/README.md](skills/README.md): the adapted TubeLab research pack, 18
+  skills, six agents and three playbooks.
+- [skills/ytlab/SKILL.md](skills/ytlab/SKILL.md): the short overview skill.
 - [docs/tubelab-compatibility.md](docs/tubelab-compatibility.md): what maps exactly,
   what is approximate, and what cannot be reproduced.
+
+The repository includes a local `.mcp.json`:
+
+```json
+{ "mcpServers": { "ytlab": { "command": "ytlab-mcp" } } }
+```
+
+Validate the skills with:
+
+```bash
+node scripts/validate-skills.mjs
+```
 
 ## Development
 

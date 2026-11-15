@@ -1,6 +1,6 @@
 ---
 name: ytlab
-description: Free YouTube research with yt-dlp. Use when a task needs channel stats, recent uploads, Shorts, video details, transcripts, comments, channel search, outlier videos or recurring title patterns. Drop-in MCP tool names match TubeLab's YouTube MCP, but revenue, RPM, monetization, audience demographics and AI classification are unavailable.
+description: Free YouTube research with yt-dlp. Use when a task needs channel stats, recent uploads, Shorts, video details, transcripts, comments, channel search, outlier videos, recurring title patterns, audience estimates, faceless/quality signals or local scans. Requires the ytlab MCP. Revenue, RPM, monetization and audience age/gender/income are unavailable.
 ---
 
 # ytlab
