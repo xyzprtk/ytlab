@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "tubelab": {
+      "command": "ytlab-mcp",
+      "env": {
+        "YTLAB_CACHE_DIR": "/home/prtk/.cache/ytlab"
+      }
+    }
+  }
+}

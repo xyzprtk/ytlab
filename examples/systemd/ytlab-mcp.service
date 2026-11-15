@@ -1,0 +1,12 @@
+[Unit]
+Description=ytlab MCP server
+After=network-online.target
+
+[Service]
+ExecStart=%h/.local/bin/ytlab-mcp --http --host 127.0.0.1 --port 8765
+Environment=YTLAB_CACHE_DIR=%h/.cache/ytlab
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
