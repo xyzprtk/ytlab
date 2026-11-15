@@ -270,7 +270,8 @@ outliers found, current channel, last error.
 ### `scan_results`
 
 Arguments: `id`, `minRatio` (default 1.5), `days`, `type`, `limit`, `contains`
-(title text filter).
+(title text filter). Use `minRatio: 0` to count every stored row, including normal
+videos; the default hides rows below 1.5x.
 
 Returns scored videos from the scan, ordered by ratio, with channel title,
 subscribers and handle. Scans now include both the long-form and Shorts tabs, and a

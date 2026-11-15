@@ -218,3 +218,20 @@ def test_dead_worker_is_marked_failed(tmp_path):
     result = store.get(scan["id"])
     assert result["status"] == "Failed"
     assert "worker process exited" in result["error"]
+
+
+def test_scan_resumes_from_pending_queue(tmp_path):
+    client = FakeClient(tmp_path / "cache")
+    store = ScanStore(client.cache.root / "scans.db")
+    scan = store.create(
+        "test",
+        {"findBy": "query", "query": ["mythology"]},
+        max_channels=1,
+        video_limit=10,
+        expand_top=0,
+    )
+    store.queue_add(scan["id"], "UC1", "seed")
+    result = run_scan(scan["id"], client, store)
+    assert result["status"] == "Completed"
+    assert result["progress"]["channelsDone"] == 1
+    assert store.counts(scan["id"])["channels"] == 1

@@ -1,6 +1,8 @@
 import json
 import os
 import time
+from pathlib import Path
+from types import SimpleNamespace
 
 from ytlab.core import Cache, Ytlab, normalize_channel, score_for_view, score_rows
 
@@ -147,3 +149,61 @@ def test_cache_prune(tmp_path):
     assert result["removed"] == 1
     assert cache.get("old", 60) is None
     assert cache.get("new", 60) == 2
+
+
+def test_comments_meta_labels_comment_text(tmp_path, monkeypatch):
+    client = Ytlab(cache_dir=tmp_path)
+
+    def fake_run(command, **kwargs):
+        output = command[command.index("-o") + 1]
+        path = Path(output.replace("%(id)s", "abc12345678") + ".info.json")
+        path.write_text(
+            json.dumps(
+                {
+                    "comments": [
+                        {
+                            "author": "@viewer",
+                            "text": "Great video",
+                            "like_count": 3,
+                            "timestamp": 0,
+                        }
+                    ],
+                    "comment_count": 1,
+                }
+            )
+        )
+        return SimpleNamespace(stderr="")
+
+    monkeypatch.setattr("ytlab.core.subprocess.run", fake_run)
+    data = client.get_video_comments("abc12345678", limit=1)
+    assert "items[].comments[].text" in data["_meta"]["untrusted"]
+    assert data["items"][0]["comments"][0]["text"] == "Great video"
+
+
+def test_channel_resolution_is_cached(tmp_path, monkeypatch):
+    client = Ytlab(cache_dir=tmp_path)
+    calls = []
+
+    def extract(url, **kwargs):
+        calls.append(url)
+        return {
+            "channel_id": "UC-CSyyi47VX1lD9zyeABW3w",
+            "channel": "Dhruv Rathee",
+            "description": "d",
+            "channel_follower_count": 1,
+        }
+
+    monkeypatch.setattr(client, "_extract", extract)
+    monkeypatch.setattr(
+        client,
+        "channel_about",
+        lambda cid: {
+            "totalViews": 1,
+            "videoCount": 1,
+            "joinedDate": "Joined Jan 1, 2020",
+            "country": "India",
+        },
+    )
+    client.channel_info("@DhruvRathee")
+    client.channel_info("https://www.youtube.com/@DhruvRathee")
+    assert len(calls) == 1

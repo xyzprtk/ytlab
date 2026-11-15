@@ -1239,7 +1239,12 @@ class Ytlab:
         result = {
             "ids": [video_id],
             "time": iso(now()),
-            "_meta": {"untrusted": ["title", "description", "tags", "chapters"]},
+            "_meta": {
+                "untrusted": [
+                    "items[].comments[].text",
+                    "items[].comments[].authorText",
+                ]
+            },
             "items": [
                 {
                     "id": video_id,
