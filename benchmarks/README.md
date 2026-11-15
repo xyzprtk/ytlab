@@ -28,22 +28,22 @@ the count metrics are from one run on 2026-11-15.
 | Metric | Baseline | Improved | Change |
 |---|---:|---:|---:|
 | Channel videos with a date | 12 / 49 (24.5%) | 49 / 49 (100%) | +75.5 pp |
-| `get_channel` payload | 18,079 B | 16,172 B | -10.5% |
+| `get_channel` payload | 18,079 B | 16,177 B | -10.5% |
 | Transcript payload | 12,618 B | 2,717 B | -78.5% |
 | Transcript events by default | yes (61) | no, opt-in | - |
-| Outlier search pool | 43 | 77 | +79% |
+| Outlier search pool | 43 | 75 | +74% |
 | Outlier hits (limit 20, 365 days) | 6 | 20 | +233% |
-| Outlier cold run | 23.0 s | 34.9 s | +52% (more work) |
+| Outlier cold run | 23.0 s | 30.9 s | +34% (more work) |
 | Outlier warm run | 0.32 s | 0.29 s | -9% |
-| Shorts search hits | 0 | 12 | from none |
+| Shorts search hits | 0 | 11 | from none |
 | Scan short-form rows | 0 | 8 | from none |
 | Scan long-form rows | 8 | 8 | unchanged |
-| Cache after the run | 2.35 MB | 141 KB | -94% |
+| Cache after the run | 2.35 MB | 145 KB | -94% |
 | Tests | 60 passed | 78 passed | +18 |
 | Ruff errors | 0 | 0 | unchanged |
 | Skill validator | 18 skills, 0 errors, 6 warnings | same | unchanged |
 
-The cold outlier search is slower because it now reads about 77 candidates and
+The cold outlier search is slower because it now reads about 75 candidates and
 scores more channel baselines. The warm cache is slightly faster because parsed
 search rows are cached instead of raw pages. For a strategy report, 41 seconds cold
 once per niche is a fair trade for 3.3x more hits and a larger pool.

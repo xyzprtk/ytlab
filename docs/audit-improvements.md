@@ -21,7 +21,7 @@ decision and credentials. They are not silently half-built.
 | Audit item | Status | Evidence |
 |---|---|---|
 | 3a. Dates missing from flat listings | Fixed | `get_channel` date coverage 24.5% to 100% on @DhruvRathee; yt-dlp `youtubetab:approximate_date` |
-| 3b. Search pool small and stale | Fixed | Pool 43 to 77; hits 6 to 20 at the same limit and window; upload-date filters plus continuation paging |
+| 3b. Search pool small and stale | Fixed | Pool 43 to 75; hits 6 to 20 at the same limit and window; upload-date filters plus continuation paging |
 | 3c. Mean baseline includes the scored video | Fixed | `averageViewsRatio` is median-based, scored video excluded; `percentile` and `logLift` added |
 | 3d. Rounded counts unlabelled | Fixed | `viewCountIsRounded` / `viewCountsRounded`; `get_video` keeps exact counts |
 | 5.1 Failures cached as results | Fixed | Failed baselines, About pages, RSS feeds, Trends calls and frame downloads are no longer cached |
@@ -91,11 +91,11 @@ numbers:
 
 - Dates: 12/49 to 49/49.
 - Search pool: 43 to 75; hits 6 to 20.
-- Shorts: 0 search hits and 0 scan rows, to 12 and 8.
+- Shorts: 0 search hits and 0 scan rows, to 11 and 8.
 - Transcript: 12,618 to 2,717 bytes.
 - Cache: 2.35 MB to 140 KB.
 - Tests: 60 to 78.
-- Cold outlier run: 23 s to 35 s because it reads more candidates; warm run 0.32 s
+- Cold outlier run: 23 s to 31 s because it reads more candidates; warm run 0.32 s
   to 0.29 s.
 
 ## How to reproduce
