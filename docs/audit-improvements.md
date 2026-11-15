@@ -6,6 +6,11 @@ This branch is `ft/audit-improvements`. The benchmark numbers are in
 [`benchmarks/baseline.json`](../benchmarks/baseline.json) and
 [`benchmarks/improved.json`](../benchmarks/improved.json).
 
+Independent verification is in
+[`verification/audit-improvements.md`](../verification/audit-improvements.md), with the
+rendered proof page at
+[`verification/assets/audit-evidence.png`](../verification/assets/audit-evidence.png).
+
 ## Verdict on the audit
 
 The audit is largely legitimate. The strongest findings were the missing dates, the
@@ -37,7 +42,7 @@ decision and credentials. They are not silently half-built.
 | 5.11 Importing library raises SystemExit | Fixed | Raises `ImportError` |
 | 5.12 Ruff target older than requires-python | Fixed | `target-version = "py311"`; `datetime.UTC` cleanup |
 | 5.13 Untrusted text handed to agents | Fixed | `_meta.untrusted` on video, transcript, comments, channel and search outputs; server instructions warn |
-| 6. Parser tests are hand-written only | Improved | Real fixtures for video renderer, watch lockup, Shorts lockup and channel renderer; 60 to 78 tests |
+| 6. Parser tests are hand-written only | Improved | Real fixtures for video renderer, watch lockup, Shorts lockup and channel renderer; 60 to 81 tests |
 | 4. MCP command not on PATH | Mitigated | `bin/ytlab` and `bin/ytlab-mcp` wrappers; `.mcp.json` points at `bin/ytlab-mcp` |
 | Skills installed only under `~/.agents` | Mitigated | `scripts/install-skills.sh --claude` installs to `~/.claude/skills` |
 
@@ -94,9 +99,21 @@ numbers:
 - Shorts: 0 search hits and 0 scan rows, to 11 and 8.
 - Transcript: 12,618 to 2,717 bytes.
 - Cache: 2.35 MB to 140 KB.
-- Tests: 60 to 78.
+- Tests: 60 to 81.
 - Cold outlier run: 23 s to 31 s because it reads more candidates; warm run 0.32 s
   to 0.29 s.
+
+## Post-verification fixes
+
+The independent verifier found two small gaps. Both are closed:
+
+- The comments output now lists `items[].comments[].text` and
+  `items[].comments[].authorText` in `_meta.untrusted`, not the video fields.
+- A dedicated `channel-id:<ref>` resolution-reuse test was added, plus a pending-queue
+  scan-resume test. The suite is now 81 passed, 2 skipped.
+
+The verifier's report remains the snapshot at commit `3f1aa43`; these are the only
+changes after it.
 
 ## How to reproduce
 

@@ -1,0 +1,391 @@
+{
+  "ids": [
+    "dQw4w9WgXcQ"
+  ],
+  "_meta": {
+    "untrusted": [
+      "transcript",
+      "events"
+    ]
+  },
+  "items": [
+    {
+      "id": "dQw4w9WgXcQ",
+      "language": "en",
+      "videoLanguage": "en",
+      "translated": false,
+      "source": "manual",
+      "eventCount": 61,
+      "durationMs": 211320,
+      "transcript": "[♪♪♪] ♪ We're no strangers to love ♪ ♪ You know the rules\nand so do I ♪ ♪ A full commitment's\nwhat I'm thinking of ♪ ♪ You wouldn't get this\nfrom any other guy ♪ ♪ I just wanna tell you\nhow I'm feeling ♪ ♪ Gotta make you understand ♪ ♪ Never gonna give you up ♪ ♪ Never gonna let you down ♪ ♪ Never gonna run around\nand desert you ♪ ♪ Never gonna make you cry ♪ ♪ Never gonna say goodbye ♪ ♪ Never gonna tell a lie\nand hurt you ♪ ♪ We've known each other\nfor so long ♪ ♪ Your heart's been aching\nbut you're too shy to say it ♪ ♪ Inside we both know\nwhat's been going ♪ ♪ We know the game\nand we're gonna play it ♪ ♪ And if you ask me\nhow I'm feeling ♪ ♪ Don't tell me\nyou're too blind to see ♪ ♪ Never gonna give you up ♪ ♪ Never gonna let you down ♪ ♪ Never gonna run around\nand desert you ♪ ♪ Never gonna make you cry ♪ ♪ Never gonna say goodbye ♪ ♪ Never gonna tell a lie\nand hurt you ♪ ♪ Never gonna give you up ♪ ♪ Never gonna let you down ♪ ♪ Never gonna run around\nand desert you ♪ ♪ Never gonna make you cry ♪ ♪ Never gonna say goodbye ♪ ♪ Never gonna tell a lie\nand hurt you ♪ ♪ (Ooh, give you up) ♪ ♪ (Ooh, give you up) ♪ ♪ Never gonna give,\nnever gonna give ♪ ♪ (Give you up) ♪ ♪ Never gonna give,\nnever gonna give ♪ ♪ (Give you up) ♪ ♪ We've known each other\nfor so long ♪ ♪ Your heart's been aching\nbut you're too shy to say it ♪ ♪ Inside we both know\nwhat's been going ♪ ♪ We know the game\nand we're gonna play it ♪ ♪ I just wanna tell you\nhow I'm feeling ♪ ♪ Gotta make you understand ♪ ♪ Never gonna give you up ♪ ♪ Never gonna let you down ♪ ♪ Never gonna run around\nand desert you ♪ ♪ Never gonna make you cry ♪ ♪ Never gonna say goodbye ♪ ♪ Never gonna tell a lie\nand hurt you ♪ ♪ Never gonna give you up ♪ ♪ Never gonna let you down ♪ ♪ Never gonna run around\nand desert you ♪ ♪ Never gonna make you cry ♪ ♪ Never gonna say goodbye ♪ ♪ Never gonna tell a lie\nand hurt you ♪ ♪ Never gonna give you up ♪ ♪ Never gonna let you down ♪ ♪ Never gonna run around\nand desert you ♪ ♪ Never gonna make you cry ♪ ♪ Never gonna say goodbye ♪ ♪ Never gonna tell a lie\nand hurt you ♪",
+      "events": [
+        {
+          "startMs": 1360,
+          "durationMs": 1680,
+          "endMs": 3040,
+          "text": "[♪♪♪]"
+        },
+        {
+          "startMs": 18640,
+          "durationMs": 3240,
+          "endMs": 21880,
+          "text": "♪ We're no strangers to love ♪"
+        },
+        {
+          "startMs": 22640,
+          "durationMs": 4320,
+          "endMs": 26960,
+          "text": "♪ You know the rules\nand so do I ♪"
+        },
+        {
+          "startMs": 27040,
+          "durationMs": 4000,
+          "endMs": 31040,
+          "text": "♪ A full commitment's\nwhat I'm thinking of ♪"
+        },
+        {
+          "startMs": 31120,
+          "durationMs": 3960,
+          "endMs": 35080,
+          "text": "♪ You wouldn't get this\nfrom any other guy ♪"
+        },
+        {
+          "startMs": 35160,
+          "durationMs": 4360,
+          "endMs": 39520,
+          "text": "♪ I just wanna tell you\nhow I'm feeling ♪"
+        },
+        {
+          "startMs": 40520,
+          "durationMs": 2400,
+          "endMs": 42920,
+          "text": "♪ Gotta make you understand ♪"
+        },
+        {
+          "startMs": 43000,
+          "durationMs": 2120,
+          "endMs": 45120,
+          "text": "♪ Never gonna give you up ♪"
+        },
+        {
+          "startMs": 45200,
+          "durationMs": 1880,
+          "endMs": 47080,
+          "text": "♪ Never gonna let you down ♪"
+        },
+        {
+          "startMs": 47320,
+          "durationMs": 3800,
+          "endMs": 51120,
+          "text": "♪ Never gonna run around\nand desert you ♪"
+        },
+        {
+          "startMs": 51480,
+          "durationMs": 2000,
+          "endMs": 53480,
+          "text": "♪ Never gonna make you cry ♪"
+        },
+        {
+          "startMs": 53600,
+          "durationMs": 1920,
+          "endMs": 55520,
+          "text": "♪ Never gonna say goodbye ♪"
+        },
+        {
+          "startMs": 55720,
+          "durationMs": 3640,
+          "endMs": 59360,
+          "text": "♪ Never gonna tell a lie\nand hurt you ♪"
+        },
+        {
+          "startMs": 60800,
+          "durationMs": 4000,
+          "endMs": 64800,
+          "text": "♪ We've known each other\nfor so long ♪"
+        },
+        {
+          "startMs": 64880,
+          "durationMs": 4160,
+          "endMs": 69040,
+          "text": "♪ Your heart's been aching\nbut you're too shy to say it ♪"
+        },
+        {
+          "startMs": 69120,
+          "durationMs": 3840,
+          "endMs": 72960,
+          "text": "♪ Inside we both know\nwhat's been going ♪"
+        },
+        {
+          "startMs": 73360,
+          "durationMs": 3840,
+          "endMs": 77200,
+          "text": "♪ We know the game\nand we're gonna play it ♪"
+        },
+        {
+          "startMs": 77400,
+          "durationMs": 4640,
+          "endMs": 82040,
+          "text": "♪ And if you ask me\nhow I'm feeling ♪"
+        },
+        {
+          "startMs": 82400,
+          "durationMs": 2840,
+          "endMs": 85240,
+          "text": "♪ Don't tell me\nyou're too blind to see ♪"
+        },
+        {
+          "startMs": 85320,
+          "durationMs": 1960,
+          "endMs": 87280,
+          "text": "♪ Never gonna give you up ♪"
+        },
+        {
+          "startMs": 87360,
+          "durationMs": 1960,
+          "endMs": 89320,
+          "text": "♪ Never gonna let you down ♪"
+        },
+        {
+          "startMs": 89440,
+          "durationMs": 4280,
+          "endMs": 93720,
+          "text": "♪ Never gonna run around\nand desert you ♪"
+        },
+        {
+          "startMs": 93800,
+          "durationMs": 1800,
+          "endMs": 95600,
+          "text": "♪ Never gonna make you cry ♪"
+        },
+        {
+          "startMs": 95760,
+          "durationMs": 2240,
+          "endMs": 98000,
+          "text": "♪ Never gonna say goodbye ♪"
+        },
+        {
+          "startMs": 98080,
+          "durationMs": 3960,
+          "endMs": 102040,
+          "text": "♪ Never gonna tell a lie\nand hurt you ♪"
+        },
+        {
+          "startMs": 102200,
+          "durationMs": 1920,
+          "endMs": 104120,
+          "text": "♪ Never gonna give you up ♪"
+        },
+        {
+          "startMs": 104280,
+          "durationMs": 2080,
+          "endMs": 106360,
+          "text": "♪ Never gonna let you down ♪"
+        },
+        {
+          "startMs": 106480,
+          "durationMs": 3600,
+          "endMs": 110080,
+          "text": "♪ Never gonna run around\nand desert you ♪"
+        },
+        {
+          "startMs": 110760,
+          "durationMs": 1960,
+          "endMs": 112720,
+          "text": "♪ Never gonna make you cry ♪"
+        },
+        {
+          "startMs": 112800,
+          "durationMs": 1880,
+          "endMs": 114680,
+          "text": "♪ Never gonna say goodbye ♪"
+        },
+        {
+          "startMs": 114960,
+          "durationMs": 3800,
+          "endMs": 118760,
+          "text": "♪ Never gonna tell a lie\nand hurt you ♪"
+        },
+        {
+          "startMs": 119840,
+          "durationMs": 3120,
+          "endMs": 122960,
+          "text": "♪ (Ooh, give you up) ♪"
+        },
+        {
+          "startMs": 123720,
+          "durationMs": 3640,
+          "endMs": 127360,
+          "text": "♪ (Ooh, give you up) ♪"
+        },
+        {
+          "startMs": 128480,
+          "durationMs": 1640,
+          "endMs": 130120,
+          "text": "♪ Never gonna give,\nnever gonna give ♪"
+        },
+        {
+          "startMs": 130240,
+          "durationMs": 1320,
+          "endMs": 131560,
+          "text": "♪ (Give you up) ♪"
+        },
+        {
+          "startMs": 132480,
+          "durationMs": 1760,
+          "endMs": 134240,
+          "text": "♪ Never gonna give,\nnever gonna give ♪"
+        },
+        {
+          "startMs": 134360,
+          "durationMs": 1560,
+          "endMs": 135920,
+          "text": "♪ (Give you up) ♪"
+        },
+        {
+          "startMs": 136760,
+          "durationMs": 4320,
+          "endMs": 141080,
+          "text": "♪ We've known each other\nfor so long ♪"
+        },
+        {
+          "startMs": 141200,
+          "durationMs": 4000,
+          "endMs": 145200,
+          "text": "♪ Your heart's been aching\nbut you're too shy to say it ♪"
+        },
+        {
+          "startMs": 145280,
+          "durationMs": 3840,
+          "endMs": 149120,
+          "text": "♪ Inside we both know\nwhat's been going ♪"
+        },
+        {
+          "startMs": 149520,
+          "durationMs": 3680,
+          "endMs": 153200,
+          "text": "♪ We know the game\nand we're gonna play it ♪"
+        },
+        {
+          "startMs": 153360,
+          "durationMs": 4680,
+          "endMs": 158040,
+          "text": "♪ I just wanna tell you\nhow I'm feeling ♪"
+        },
+        {
+          "startMs": 158640,
+          "durationMs": 2680,
+          "endMs": 161320,
+          "text": "♪ Gotta make you understand ♪"
+        },
+        {
+          "startMs": 161400,
+          "durationMs": 1960,
+          "endMs": 163360,
+          "text": "♪ Never gonna give you up ♪"
+        },
+        {
+          "startMs": 163440,
+          "durationMs": 2200,
+          "endMs": 165640,
+          "text": "♪ Never gonna let you down ♪"
+        },
+        {
+          "startMs": 165720,
+          "durationMs": 4000,
+          "endMs": 169720,
+          "text": "♪ Never gonna run around\nand desert you ♪"
+        },
+        {
+          "startMs": 169800,
+          "durationMs": 1840,
+          "endMs": 171640,
+          "text": "♪ Never gonna make you cry ♪"
+        },
+        {
+          "startMs": 171800,
+          "durationMs": 2160,
+          "endMs": 173960,
+          "text": "♪ Never gonna say goodbye ♪"
+        },
+        {
+          "startMs": 174040,
+          "durationMs": 3560,
+          "endMs": 177600,
+          "text": "♪ Never gonna tell a lie\nand hurt you ♪"
+        },
+        {
+          "startMs": 178200,
+          "durationMs": 2040,
+          "endMs": 180240,
+          "text": "♪ Never gonna give you up ♪"
+        },
+        {
+          "startMs": 180320,
+          "durationMs": 2120,
+          "endMs": 182440,
+          "text": "♪ Never gonna let you down ♪"
+        },
+        {
+          "startMs": 182520,
+          "durationMs": 4120,
+          "endMs": 186640,
+          "text": "♪ Never gonna run around\nand desert you ♪"
+        },
+        {
+          "startMs": 186720,
+          "durationMs": 2000,
+          "endMs": 188720,
+          "text": "♪ Never gonna make you cry ♪"
+        },
+        {
+          "startMs": 188840,
+          "durationMs": 1880,
+          "endMs": 190720,
+          "text": "♪ Never gonna say goodbye ♪"
+        },
+        {
+          "startMs": 190840,
+          "durationMs": 4360,
+          "endMs": 195200,
+          "text": "♪ Never gonna tell a lie\nand hurt you ♪"
+        },
+        {
+          "startMs": 195280,
+          "durationMs": 1840,
+          "endMs": 197120,
+          "text": "♪ Never gonna give you up ♪"
+        },
+        {
+          "startMs": 197200,
+          "durationMs": 2040,
+          "endMs": 199240,
+          "text": "♪ Never gonna let you down ♪"
+        },
+        {
+          "startMs": 199400,
+          "durationMs": 3720,
+          "endMs": 203120,
+          "text": "♪ Never gonna run around\nand desert you ♪"
+        },
+        {
+          "startMs": 203360,
+          "durationMs": 2240,
+          "endMs": 205600,
+          "text": "♪ Never gonna make you cry ♪"
+        },
+        {
+          "startMs": 205680,
+          "durationMs": 2160,
+          "endMs": 207840,
+          "text": "♪ Never gonna say goodbye ♪"
+        },
+        {
+          "startMs": 207920,
+          "durationMs": 3400,
+          "endMs": 211320,
+          "text": "♪ Never gonna tell a lie\nand hurt you ♪"
+        }
+      ]
+    }
+  ]
+}

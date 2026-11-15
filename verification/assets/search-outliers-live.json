@@ -1,0 +1,568 @@
+{
+  "pagination": {
+    "total": 20,
+    "from": 0,
+    "size": 20
+  },
+  "time": "2026-11-15T14:59:01Z",
+  "query": "ancient india history documentary",
+  "filters": {
+    "days": 365,
+    "type": "video",
+    "minRatio": 1.0,
+    "sortBy": "ratio"
+  },
+  "hits": [
+    {
+      "id": "a1YTFDre77A",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCW2yH6QUd0VM_m8NkMcnSAA",
+        "title": "History of India Full documentary in hindi part -1...",
+        "channelTitle": "History Atlas",
+        "publishedAt": "2026-10-16T04:25:07Z",
+        "url": "https://www.youtube.com/watch?v=a1YTFDre77A"
+      },
+      "statistics": {
+        "viewCount": 88843,
+        "duration": 2510,
+        "averageViewsRatio": 3290.48,
+        "medianViewsRatio": 3290.48,
+        "meanViewsRatio": 328.8,
+        "zScore": 190.27,
+        "percentile": 100.0,
+        "logLift": 8.06,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 270.2,
+        "medianViews": 27,
+        "videoSample": 5
+      }
+    },
+    {
+      "id": "t4n0dsbScys",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCQrJolvzHQqGWhTqtjWRvPg",
+        "title": "India's Lost Cities Found 120 Feet Under: Gulf of Kambay's Ice Age Metropolis",
+        "channelTitle": "Ice Cold History",
+        "publishedAt": "2026-10-16T04:24:59Z",
+        "url": "https://www.youtube.com/watch?v=t4n0dsbScys"
+      },
+      "statistics": {
+        "viewCount": 515899,
+        "duration": 2936,
+        "averageViewsRatio": 1816.55,
+        "medianViewsRatio": 1816.55,
+        "meanViewsRatio": 105.22,
+        "zScore": 20.01,
+        "percentile": 100.0,
+        "logLift": 7.5,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 4903.2,
+        "medianViews": 284,
+        "videoSample": 37
+      }
+    },
+    {
+      "id": "Z9WY4ldG_5Y",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCEtmhBC2_zG42OGL68Fjqow",
+        "title": "English Subtitles",
+        "channelTitle": "Master Time",
+        "publishedAt": "2026-02-14T15:56:15Z",
+        "url": "https://www.youtube.com/watch?v=Z9WY4ldG_5Y"
+      },
+      "statistics": {
+        "viewCount": 346467,
+        "duration": 22705,
+        "averageViewsRatio": 1698.37,
+        "medianViewsRatio": 1698.37,
+        "meanViewsRatio": 383.64,
+        "zScore": 142.44,
+        "percentile": 100.0,
+        "logLift": 7.43,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 903.1,
+        "medianViews": 204,
+        "videoSample": 47
+      }
+    },
+    {
+      "id": "tQrvCP2Cqnw",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCc4Mc4N9-CsoLE6PYz1mbIw",
+        "title": "Ancient India Documentary: The Entire History in 10 Minutes",
+        "channelTitle": "TimeLapse History",
+        "publishedAt": "2026-09-15T17:51:27Z",
+        "url": "https://www.youtube.com/watch?v=tQrvCP2Cqnw"
+      },
+      "statistics": {
+        "viewCount": 203360,
+        "duration": 629,
+        "averageViewsRatio": 937.14,
+        "medianViewsRatio": 937.14,
+        "meanViewsRatio": 444.89,
+        "zScore": 484.26,
+        "percentile": 100.0,
+        "logLift": 6.84,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 457.1,
+        "medianViews": 217.0,
+        "videoSample": 12
+      }
+    },
+    {
+      "id": "t62B7jp9NMg",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCh0Ob3N4miyi773toqSYj-A",
+        "title": "3 Ancient Indian Sites That Defy Explanation | India: Marvels & Mysteries with William Dalrymple",
+        "channelTitle": "HISTORY TV18",
+        "publishedAt": "2026-03-17T02:29:47Z",
+        "url": "https://www.youtube.com/watch?v=t62B7jp9NMg"
+      },
+      "statistics": {
+        "viewCount": 1112197,
+        "duration": 1532,
+        "averageViewsRatio": 252.77,
+        "medianViewsRatio": 252.77,
+        "meanViewsRatio": 41.48,
+        "zScore": 14.49,
+        "percentile": 100.0,
+        "logLift": 5.53,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 26813.6,
+        "medianViews": 4400,
+        "videoSample": 35
+      }
+    },
+    {
+      "id": "fhQitKgjxO4",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCBLF5teKEUzTN5gZ2zgR0kQ",
+        "title": "Sinauli’s Ancient Mystery | Secrets of Sinauli: Discovery of The Century | Manoj Bajpayee",
+        "channelTitle": "DiscoveryChannelInd",
+        "publishedAt": "2026-09-15T17:51:27Z",
+        "url": "https://www.youtube.com/watch?v=fhQitKgjxO4"
+      },
+      "statistics": {
+        "viewCount": 880228,
+        "duration": 3378,
+        "averageViewsRatio": 220.06,
+        "medianViewsRatio": 220.06,
+        "meanViewsRatio": 107.84,
+        "zScore": 79.18,
+        "percentile": 100.0,
+        "logLift": 5.39,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 8162.0,
+        "medianViews": 4000,
+        "videoSample": 49
+      }
+    },
+    {
+      "id": "g_1C8L4tsKs",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCiVG6VOhfHaAeM-PvflR0tw",
+        "title": "ಭಾರತದ ಇತಿಹಾಸ | India's Documentary Part-1",
+        "channelTitle": "MCR Chronicles",
+        "publishedAt": "2026-09-15T17:51:31Z",
+        "url": "https://www.youtube.com/watch?v=g_1C8L4tsKs"
+      },
+      "statistics": {
+        "viewCount": 2533135,
+        "duration": 1407,
+        "averageViewsRatio": 105.55,
+        "medianViewsRatio": 105.55,
+        "meanViewsRatio": 41.54,
+        "zScore": 28.05,
+        "percentile": 100.0,
+        "logLift": 4.66,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 60986.9,
+        "medianViews": 24000,
+        "videoSample": 15
+      }
+    },
+    {
+      "id": "IDpt3LnpnHI",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCLmVOcEHLoAf6YLwSanHqsw",
+        "title": "The Story of India Before India Existed",
+        "channelTitle": "RISE OF NATIONS",
+        "publishedAt": "2026-09-15T17:51:31Z",
+        "url": "https://www.youtube.com/watch?v=IDpt3LnpnHI"
+      },
+      "statistics": {
+        "viewCount": 181081,
+        "duration": 2152,
+        "averageViewsRatio": 95.31,
+        "medianViewsRatio": 95.31,
+        "meanViewsRatio": 6.01,
+        "zScore": 3.54,
+        "percentile": 100.0,
+        "logLift": 4.56,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 30152.0,
+        "medianViews": 1900,
+        "videoSample": 7
+      }
+    },
+    {
+      "id": "9dUoCLi5g4I",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCh0Ob3N4miyi773toqSYj-A",
+        "title": "India: Marvels & Mysteries | Full Episode | Episode 4 | Great Stones",
+        "channelTitle": "HISTORY TV18",
+        "publishedAt": "2026-02-14T15:56:19Z",
+        "url": "https://www.youtube.com/watch?v=9dUoCLi5g4I"
+      },
+      "statistics": {
+        "viewCount": 354433,
+        "duration": 1378,
+        "averageViewsRatio": 80.55,
+        "medianViewsRatio": 80.55,
+        "meanViewsRatio": 13.22,
+        "zScore": 4.37,
+        "percentile": 97.1,
+        "logLift": 4.39,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 26813.6,
+        "medianViews": 4400,
+        "videoSample": 35
+      }
+    },
+    {
+      "id": "1ofs5-YmAu8",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UC79m58ZoY79og37BhoP3C-g",
+        "title": "INDIA: The Civilization Every Empire Tried to Hold | 4K Travel Documentary",
+        "channelTitle": "Where on Earth",
+        "publishedAt": "2026-06-16T10:10:39Z",
+        "url": "https://www.youtube.com/watch?v=1ofs5-YmAu8"
+      },
+      "statistics": {
+        "viewCount": 121037,
+        "duration": 3619,
+        "averageViewsRatio": 67.24,
+        "medianViewsRatio": 67.24,
+        "meanViewsRatio": 44.1,
+        "zScore": 54.12,
+        "percentile": 100.0,
+        "logLift": 4.21,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 2744.7,
+        "medianViews": 1800.0,
+        "videoSample": 30
+      }
+    },
+    {
+      "id": "CePsyjT9qjY",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCh0Ob3N4miyi773toqSYj-A",
+        "title": "India: Marvels & Mysteries | Full Episode | Episode 1 | Fearsome Forts",
+        "channelTitle": "HISTORY TV18",
+        "publishedAt": "2026-02-14T15:56:11Z",
+        "url": "https://www.youtube.com/watch?v=CePsyjT9qjY"
+      },
+      "statistics": {
+        "viewCount": 259538,
+        "duration": 1383,
+        "averageViewsRatio": 58.99,
+        "medianViewsRatio": 58.99,
+        "meanViewsRatio": 9.68,
+        "zScore": 3.11,
+        "percentile": 97.1,
+        "logLift": 4.08,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 26813.6,
+        "medianViews": 4400,
+        "videoSample": 35
+      }
+    },
+    {
+      "id": "OHByrF31jas",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCAUlGmCtw8V-HsKOcLsu08g",
+        "title": "One shot : प्राचीन भारत का इतिहास | Complete Ancient History | आसान भाषा में | Complete Revision",
+        "channelTitle": "The Study Zone",
+        "publishedAt": "2026-01-15T05:22:43Z",
+        "url": "https://www.youtube.com/watch?v=OHByrF31jas"
+      },
+      "statistics": {
+        "viewCount": 851477,
+        "duration": 7343,
+        "averageViewsRatio": 54.93,
+        "medianViewsRatio": 54.93,
+        "meanViewsRatio": 34.26,
+        "zScore": 28.49,
+        "percentile": 100.0,
+        "logLift": 4.01,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 24852.0,
+        "medianViews": 15500.0,
+        "videoSample": 50
+      }
+    },
+    {
+      "id": "z0l8Dm5f2pY",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+        "title": "Was ancient India the world's forgotten superpower? | William Dalrymple | Deja Vu",
+        "channelTitle": "Al Jazeera English",
+        "publishedAt": "2026-10-18T14:58:39Z",
+        "url": "https://www.youtube.com/watch?v=z0l8Dm5f2pY"
+      },
+      "statistics": {
+        "viewCount": 1418072,
+        "duration": 2939,
+        "averageViewsRatio": 32.98,
+        "medianViewsRatio": 32.98,
+        "meanViewsRatio": 15.54,
+        "zScore": 8.57,
+        "percentile": 100.0,
+        "logLift": 3.5,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 91261.0,
+        "medianViews": 43000,
+        "videoSample": 49
+      }
+    },
+    {
+      "id": "xk1OLvJxlzs",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UC_338PMI9UqDGbuz45SEWEA",
+        "title": "COMPLETE - Ancient History in 8 Hours for UPSC by Bookstawa",
+        "channelTitle": "Bookstawa",
+        "publishedAt": "2026-04-16T13:03:27Z",
+        "url": "https://www.youtube.com/watch?v=xk1OLvJxlzs"
+      },
+      "statistics": {
+        "viewCount": 489718,
+        "duration": 28904,
+        "averageViewsRatio": 14.4,
+        "medianViewsRatio": 14.4,
+        "meanViewsRatio": 7.12,
+        "zScore": 2.72,
+        "percentile": 98.0,
+        "logLift": 2.67,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 68818.4,
+        "medianViews": 34000,
+        "videoSample": 49
+      }
+    },
+    {
+      "id": "yjpFs_Ef5XU",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCfT06oaRg8QMoNLhuc-pdMQ",
+        "title": "👉 Complete Ancient History in One Shot 🔥 | Parmar SSC FATMAN Book | SSC CGL/CHSL 2026 Preparation",
+        "channelTitle": "SSC Guru Talks",
+        "publishedAt": "2026-07-16T20:44:19Z",
+        "url": "https://www.youtube.com/watch?v=yjpFs_Ef5XU"
+      },
+      "statistics": {
+        "viewCount": 193311,
+        "duration": 11065,
+        "averageViewsRatio": 12.89,
+        "medianViewsRatio": 12.89,
+        "meanViewsRatio": 2.55,
+        "zScore": 0.86,
+        "percentile": 89.2,
+        "logLift": 2.56,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 75729.9,
+        "medianViews": 15000,
+        "videoSample": 37
+      }
+    },
+    {
+      "id": "p9IIGdg91fE",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCYjRQ6T2BxBnJtPytI9OnNg",
+        "title": "The ENTIRE History of India, From Harappa to Today, in 16 Minutes",
+        "channelTitle": "History in Minutes",
+        "publishedAt": "2026-10-16T04:25:07Z",
+        "url": "https://www.youtube.com/watch?v=p9IIGdg91fE"
+      },
+      "statistics": {
+        "viewCount": 642694,
+        "duration": 1002,
+        "averageViewsRatio": 12.85,
+        "medianViewsRatio": 12.85,
+        "meanViewsRatio": 5.28,
+        "zScore": 2.88,
+        "percentile": 100.0,
+        "logLift": 2.55,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 121612.5,
+        "medianViews": 50000.0,
+        "videoSample": 8
+      }
+    },
+    {
+      "id": "Hc_876u0kY0",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCFLvuHcezf89rHPLVjOrGUg",
+        "title": "प्राचीन भारत का पूरा इतिहास — सिंधु घाटी से दिल्ली सल्तनत तक | Ancient India Explained in Hindi",
+        "channelTitle": "Ancient to Modern History",
+        "publishedAt": "2026-03-17T02:29:55Z",
+        "url": "https://www.youtube.com/watch?v=Hc_876u0kY0"
+      },
+      "statistics": {
+        "viewCount": 208156,
+        "duration": 11191,
+        "averageViewsRatio": 12.24,
+        "medianViewsRatio": 12.24,
+        "meanViewsRatio": 2.77,
+        "zScore": 1.12,
+        "percentile": 85.7,
+        "logLift": 2.51,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 75131.4,
+        "medianViews": 17000,
+        "videoSample": 35
+      }
+    },
+    {
+      "id": "IXWGmb5E9Js",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCbDhDpB3YVr6jrNrWD0uMqQ",
+        "title": "Ancient History One Shot Marathon Through Ai ! पुरा प्राचीन भारत का इतिहास एक ही बार में #aihistory",
+        "channelTitle": "BrainBot",
+        "publishedAt": "2026-02-14T15:56:15Z",
+        "url": "https://www.youtube.com/watch?v=IXWGmb5E9Js"
+      },
+      "statistics": {
+        "viewCount": 1900729,
+        "duration": 9225,
+        "averageViewsRatio": 9.53,
+        "medianViewsRatio": 9.53,
+        "meanViewsRatio": 5.7,
+        "zScore": 4.16,
+        "percentile": 100.0,
+        "logLift": 2.25,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 333182.5,
+        "medianViews": 199500.0,
+        "videoSample": 40
+      }
+    },
+    {
+      "id": "I-pI_gANshs",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UC83iGbaOhZR8AWNYYNzSNjg",
+        "title": "Ep 9: How Did Foreign Travellers See Ancient India? | Bharat Bioscope with Palki Sharma | IGR",
+        "channelTitle": "India Global Review",
+        "publishedAt": "2026-08-16T07:17:51Z",
+        "url": "https://www.youtube.com/watch?v=I-pI_gANshs"
+      },
+      "statistics": {
+        "viewCount": 485569,
+        "duration": 683,
+        "averageViewsRatio": 6.84,
+        "medianViewsRatio": 6.84,
+        "meanViewsRatio": 2.95,
+        "zScore": 1.14,
+        "percentile": 94.0,
+        "logLift": 1.92,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 164530.9,
+        "medianViews": 71000.0,
+        "videoSample": 50
+      }
+    },
+    {
+      "id": "eEmMq73wF0s",
+      "kind": "video",
+      "snippet": {
+        "channelId": "UCtUm074VkQdA1QlKjj2cyUg",
+        "title": "The ENTIRE History of India (From Ancient to Modern) | 4K Documentary",
+        "channelTitle": "Layers Of History",
+        "publishedAt": "2025-12-15T18:49:03Z",
+        "url": "https://www.youtube.com/watch?v=eEmMq73wF0s"
+      },
+      "statistics": {
+        "viewCount": 38952,
+        "duration": 14092,
+        "averageViewsRatio": 5.81,
+        "medianViewsRatio": 5.81,
+        "meanViewsRatio": 0.53,
+        "zScore": -0.3,
+        "percentile": 66.7,
+        "logLift": 1.76,
+        "viewCountIsRounded": false
+      },
+      "channel": {
+        "averageViews": 72965.2,
+        "medianViews": 6700,
+        "videoSample": 15
+      }
+    }
+  ],
+  "_meta": {
+    "source": "yt-dlp + YouTube search",
+    "poolSize": 77,
+    "undatedExcluded": 0,
+    "outlierScore": "views / median views of the channel's other uploads; the scored video is excluded from its own baseline",
+    "minimumBaselineSample": 5,
+    "untrusted": [
+      "hits[].snippet.title",
+      "hits[].snippet.channelTitle"
+    ]
+  }
+}

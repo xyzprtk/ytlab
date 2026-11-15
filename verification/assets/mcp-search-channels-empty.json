@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "content": [
+      {
+        "text": "Error executing tool search_channels",
+        "type": "text"
+      }
+    ],
+    "isError": true
+  }
+}

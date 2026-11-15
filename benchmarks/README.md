@@ -39,7 +39,7 @@ the count metrics are from one run on 2026-11-15.
 | Scan short-form rows | 0 | 8 | from none |
 | Scan long-form rows | 8 | 8 | unchanged |
 | Cache after the run | 2.35 MB | 145 KB | -94% |
-| Tests | 60 passed | 78 passed | +18 |
+| Tests | 60 passed | 81 passed | +21 |
 | Ruff errors | 0 | 0 | unchanged |
 | Skill validator | 18 skills, 0 errors, 6 warnings | same | unchanged |
 

@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- /home/prtk/AppImages/t3_code_alpha.appimage
+cachedir: .pytest_cache
+rootdir: /home/prtk/Documents/Projects/ytlab-improvements
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 11 items
+
+tests/test_core_fixes.py::test_score_for_view_excludes_the_video_and_uses_median PASSED [  9%]
+tests/test_core_fixes.py::test_score_rows_uses_excluded_median_baseline PASSED [ 18%]
+tests/test_core_fixes.py::test_failed_baseline_is_not_cached PASSED      [ 27%]
+tests/test_core_fixes.py::test_full_channel_url_is_not_stripped PASSED   [ 36%]
+tests/test_core_fixes.py::test_normalize_channel_keeps_urls PASSED       [ 45%]
+tests/test_core_fixes.py::test_transcript_defaults_to_original_and_omits_events PASSED [ 54%]
+tests/test_core_fixes.py::test_short_lockup_parser PASSED                [ 63%]
+tests/test_core_fixes.py::test_cache_prune PASSED                        [ 72%]
+tests/test_scan.py::test_running_completed_scan_does_not_double_count PASSED [ 81%]
+tests/test_scan.py::test_cancel_does_not_overwrite_completed PASSED      [ 90%]
+tests/test_scan.py::test_dead_worker_is_marked_failed PASSED             [100%]
+
+============================== 11 passed in 0.17s ==============================
