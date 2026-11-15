@@ -23,7 +23,7 @@ One channel taken apart into formulas the user can reuse. A formula is a pattern
 5. Group the videos into formats. A format is a video idea that can be remade with a twist, whatever its title or thumbnail, even if used once. Count how many of its videos beat their neighbours, meaning the median of their own block, because older videos had longer to collect views. Rank videos the same way.
 6. Find what does not work: the formats, topics and habits of the weakest videos. Leave out last month's uploads and channel updates such as Q&As.
 7. Read the first 30 seconds of the five best videos and two weak ones. Name each opening's beats in words that fit any video, such as setup, stakes or twist. A hook formula is an order of beats that two or more strong openings share.
-8. Read the full transcripts of three of the best videos, from different formats. Mark each beat and its time, named the same way, and keep the layout they share.
+8. Read the full transcripts of three of the best videos, from different formats. Call `get_video_transcript` with `includeEvents: true`. Mark each beat and its time, named the same way, and keep the layout they share.
 9. Find how the channel earns publicly, from its description, the descriptions of the ten best and five newest videos, and sponsor reads in the transcripts. ytlab cannot see AdSense, RPM or sponsorship flags; report only offers and reads you can link.
 10. Write five learnings to copy, best first. Each names the skill that runs it, such as `title-formulas`, `thumbnail-concepts`, `script-breakdown` or `monetization-research`, and a prompt to paste. Add two or three things not to copy, because they need this channel's fame, budget or access.
 

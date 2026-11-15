@@ -46,7 +46,7 @@ TubeLab-compatible names:
 | `get_channel_videos` | Recent long-form uploads with views, dates and per-video ratios. |
 | `get_channel_shorts` | Recent Shorts with views. Dates are usually null. |
 | `get_video` | Title, description, tags, publish date, views, likes, comments, chapters, caption languages. |
-| `get_video_transcript` | Manual or auto captions with `events[]` (`startMs`, `durationMs`, `text`). |
+| `get_video_transcript` | Plain transcript by default, in the video language. Pass `includeEvents: true` for timed `events[]` (`startMs`, `durationMs`, `text`). |
 | `get_video_comments` | Top comments, likes and pin state. Replies are not fetched. |
 | `get_credits_balance` | Always unlimited. Compatibility only. |
 
@@ -77,12 +77,14 @@ ytlab extras:
    add filters. Six filters on the first call often return nothing.
 2. **Recency first.** Set `publishedAtFrom` to a token (`month`, `trimester`,
    `semester`, `year`) or `days` to an integer. If results are thin, widen one step
-   at a time and say so. Listing dates are exact for the latest 15 uploads and null
-   for older rows; `get_video` gives the exact date.
-3. **Ratio over raw views.** `averageViewsRatio` is views divided by the channel's
-   mean views. `zScore` says how far above or below the mean. Raw views only say the
-   channel is big. Rank by ratio, show both, and keep the subscriber count next to
-   every ratio.
+   at a time and say so. Channel listings now carry approximate dates for every
+   upload; `get_video` gives the exact date. Rows without a date are excluded from a
+   day-window search and counted in `_meta.undatedExcluded`.
+3. **Ratio over raw views.** `averageViewsRatio` is views divided by the median
+   views of the channel's other uploads, with the scored video excluded. `percentile`
+   and `zScore` say how unusual it is; `meanViewsRatio` stays available for
+   comparison. Raw views only say the channel is big. Rank by ratio, show both, and
+   keep the subscriber count next to every ratio.
 4. **No AI quality filter.** Search results are live YouTube results, not a curated
    index. Read the channel and use `classify_channel` on the shortlist when quality
    or facelessness matters. Do not pretend a `classificationQuality` argument did
@@ -114,14 +116,17 @@ ytlab extras:
 - **Videos.** `get_channel` also returns the sampled videos. Use
   `get_channel_videos` when you need a clean list or a different limit. Ratios in
   that list use the same sample's mean.
-- **Outlier hits.** `statistics.averageViewsRatio` and `statistics.zScore` are
-  computed live. `channel.videoSample` tells you how many uploads the baseline used.
-  A ratio is `null` when the sample is under five videos.
+- **Outlier hits.** `statistics.averageViewsRatio` is the median-based ratio, with
+  the scored video excluded from its own baseline. `statistics.percentile` and
+  `statistics.zScore` are also returned. `channel.videoSample` tells you how many
+  uploads the baseline used. A ratio is `null` when the sample is under five videos.
 - **Search pool.** `search_outliers` merges three YouTube result pages: relevance,
   newest and most viewed. It then scores the unique channels. That is why a result
   can differ from TubeLab's number: TubeLab scores against its own tracked history.
-- **Transcripts.** `events[]` is the reliable timing source. For a hook, read until
-  `startMs` passes 45000, then stop. A 30-minute transcript is large; never echo it.
+- **Transcripts.** The default response is plain text in the video's original
+  language and does not include events. Pass `includeEvents: true` when you need
+  timings, then read until `startMs` passes 45000 for a hook. A 30-minute transcript
+  is large; never echo it.
 - **Comments.** Top comments only. `replyCount` is usually 0 because replies are not
   fetched. Comments can be disabled; treat an empty list as no data.
 - **Audience.** `estimate_audience` returns Google Trends country interest for
@@ -132,7 +137,8 @@ ytlab extras:
   still be faceless. Read `method`, `components` and `caveats`.
 - **Scans.** `start_scan` returns an id immediately. Poll `get_scan` at human pace.
   `scan_results` filters by ratio, days, kind and `contains`. Scans live in
-  `<cache>/scans.db` and survive a cache clear.
+  `<cache>/scans.db` and survive a cache clear. Scans now walk both the long-form and
+  Shorts tabs, resume from a pending queue, and mark a dead worker as failed.
 - **Thumbnails.** Use `https://i.ytimg.com/vi/<id>/mqdefault.jpg` (320px) in reports.
   The tools return links, not images. Download and open every thumbnail you describe.
   If one cannot be fetched, say it was not viewed.
@@ -149,7 +155,8 @@ ytlab extras:
 - `search_trending_formats` groups titles by structural words. Counts are a signal,
   not a census.
 - `search_related_outliers` with a title can return off-topic hits. Prefer a video.
-- Shorts have no reliable published date in the listing.
+- Shorts are parsed from their own search cards and from each channel's Shorts tab.
+  Their published date is often missing until `get_video` resolves it.
 - HTTP 429 or "Sign in to confirm you're not a bot" means YouTube is throttling.
   Wait, retry once, or use cookies via `YTLAB_COOKIES`.
 - Empty `hits`: widen recency, drop a keyword or rephrase the query. Keep the

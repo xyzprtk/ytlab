@@ -85,15 +85,19 @@ sample, not a census.
 2. Return the scan id to the user. Do not block waiting for completion.
 3. Poll `get_scan` at human pace, not in a tight loop.
 4. When `Completed`, call `scan_results` with `minRatio: 2`, a day window and
-   `contains` to keep only titles relevant to the niche.
+   `contains` to keep only titles relevant to the niche. Scans include Shorts and
+   resume from their pending queue if the worker restarts.
 5. Scans can be resumed by reading `get_scan`; they are stored in SQLite.
 
 ## Rules
 
 - **One transcript is expensive; ten are wasteful.** Pull a transcript only when the
-  question is about what was said, not what performed.
+  question is about what was said, not what performed. The default is plain text;
+  pass `includeEvents: true` only when timestamps matter.
 - **Ratios are per channel.** A 3x video on a 2K-view channel is not comparable to a
   3x video on a 2M-view channel. Always report absolute views next to the ratio.
+  `averageViewsRatio` is median-based and excludes the scored video from its own
+  baseline; `percentile` is often easier to explain than a huge ratio.
 - **A ratio of `null` means "not enough baseline", not zero.** Channels with fewer
   than five usable uploads are not scored.
 - **Listings have approximate dates.** The latest 15 uploads get exact RSS dates;

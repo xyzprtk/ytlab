@@ -274,6 +274,13 @@ The network tests are skipped by default. Run them with:
 YTLAB_NETWORK=1 pytest tests/test_network.py
 ```
 
+## Audit work
+
+The response to the Fable 5.2 audit is in
+[docs/audit-improvements.md](docs/audit-improvements.md). Before/after numbers are
+in [benchmarks/README.md](benchmarks/README.md), with raw runs in
+`benchmarks/baseline.json` and `benchmarks/improved.json`.
+
 ## Limits
 
 ytlab reads public YouTube pages and uses yt-dlp. It is not affiliated with YouTube

@@ -12,7 +12,8 @@ metadata:
 
 ## Overview
 
-How a video holds attention, mapped from its transcript into a structure the user can reuse. Strong videos cycle through promise, stakes, re-hooks and small payoffs before the final payoff. Showing where each one lands is the point. The hook is the exact first 30 seconds, quoted. Transcripts are free to read.
+How a video holds attention, mapped from its transcript into a structure the user can reuse. Strong videos cycle through promise, stakes, re-hooks and small payoffs before the final payoff. Showing where each one lands is the point. The hook is the exact first 30 seconds, quoted. Reads are cached and cheap. Call
+`get_video_transcript` with `includeEvents: true` so the timestamps are present.
 
 ## Workflow
 

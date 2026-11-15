@@ -1,0 +1,48 @@
+{
+  "channel": {
+    "ok": true,
+    "seconds": 12.4,
+    "bytes": 16172,
+    "videos": 49,
+    "dated": 49,
+    "dateCoverage": 1.0
+  },
+  "transcript": {
+    "ok": true,
+    "seconds": 3.2,
+    "bytes": 2717,
+    "events": 0,
+    "textChars": 2089,
+    "includeEventsDefault": false
+  },
+  "outliers": {
+    "ok": true,
+    "seconds": 34.9,
+    "bytes": 17266,
+    "hits": 20,
+    "poolSize": 77,
+    "undatedExcluded": 0
+  },
+  "shortsSearch": {
+    "ok": true,
+    "seconds": 22.7,
+    "hits": 12
+  },
+  "scan": {
+    "ok": true,
+    "seconds": 2.2,
+    "status": "Completed",
+    "shortRows": 8,
+    "videoRows": 8
+  },
+  "cache": {
+    "path": "/tmp/opencode/ytlab-bench-final",
+    "files": 70,
+    "bytes": 140640,
+    "oldest": "2026-11-15T14:51:42Z",
+    "newest": "2026-11-15T14:52:55Z"
+  },
+  "repo": "/home/prtk/Documents/Projects/ytlab-improvements",
+  "commit": "509d249",
+  "notes": "ft/audit-improvements working tree, cold cache, 2026-11-15. Pool from _meta.poolSize."
+}

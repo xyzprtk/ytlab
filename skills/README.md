@@ -48,16 +48,15 @@ measure.
 
    Endpoint: `http://127.0.0.1:8765/mcp`.
 
-3. Install the skills. Copy each skill folder into your agent's skills directory.
-   For Claude Code, that is usually `~/.claude/skills/`; for agents that read the
-   `~/.agents/skills/` convention, use that directory.
+3. Install the skills. From the repository root:
 
    ```bash
-   mkdir -p ~/.claude/skills
-   for d in skills/*/; do
-     [ -f "$d/SKILL.md" ] && cp -r "$d" ~/.claude/skills/
-   done
+   scripts/install-skills.sh              # ~/.agents/skills
+   scripts/install-skills.sh --claude     # ~/.claude/skills
+   scripts/install-skills.sh /custom/path
    ```
+
+   The script symlinks only folders that contain a `SKILL.md`.
 
    Do not copy `agents/`, `playbooks/` or this README as skills. Only folders with a
    `SKILL.md` are skills.
