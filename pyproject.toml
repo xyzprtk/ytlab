@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ytlab"
+version = "0.1.0"
+description = "Free YouTube research for agents, backed by yt-dlp."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "ytlab contributors" }]
+keywords = ["youtube", "yt-dlp", "mcp", "research", "agents"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+  "yt-dlp>=2025.1.1",
+  "mcp>=2.3,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8",
+  "pytest-cov>=5",
+  "ruff>=0.8",
+  "build>=1.2",
+]
+
+[project.scripts]
+ytlab = "ytlab.cli:main"
+ytlab-mcp = "ytlab.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ytlab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "network: hits YouTube; enable with YTLAB_NETWORK=1",
+]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+exclude = [".deps", ".installed", "dist", "build"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.coverage.run]
+source = ["ytlab"]
