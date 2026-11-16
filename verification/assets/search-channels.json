@@ -1,0 +1,56 @@
+{
+  "pagination": {
+    "total": 3,
+    "from": 0,
+    "size": 3
+  },
+  "time": "2026-11-15T15:03:02Z",
+  "query": "history documentary",
+  "_meta": {
+    "untrusted": [
+      "hits[].snippet.title",
+      "hits[].snippet.description"
+    ]
+  },
+  "hits": [
+    {
+      "id": "UCvPXiKxH-eH9xq-80vpgmKQ",
+      "kind": "channel",
+      "snippet": {
+        "title": "Epic History",
+        "handle": "@EpichistoryTv",
+        "description": "Epic History makes videos about the most dramatic and important stories from our past, from the rise and fall of empires to global ...",
+        "url": "https://www.youtube.com/channel/UCvPXiKxH-eH9xq-80vpgmKQ"
+      },
+      "statistics": {
+        "subscribers": 3200000
+      }
+    },
+    {
+      "id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "kind": "channel",
+      "snippet": {
+        "title": "HISTORY",
+        "handle": "@HISTORY",
+        "description": "The HISTORY® Channel, a division of A+E Global Media, is the premier destination for historical storytelling. From best-in-class ...",
+        "url": "https://www.youtube.com/channel/UC9MAhZQQd9egwWCxrwSIsJQ"
+      },
+      "statistics": {
+        "subscribers": 15500000
+      }
+    },
+    {
+      "id": "UC88lvyJe7aHZmcvzvubDFRg",
+      "kind": "channel",
+      "snippet": {
+        "title": "Timeline - World History Documentaries",
+        "handle": "@TimelineChannel",
+        "description": "Welcome to Timeline - the home of world history. Every week we'll be bringing you one-off documentaries and series from the ...",
+        "url": "https://www.youtube.com/channel/UC88lvyJe7aHZmcvzvubDFRg"
+      },
+      "statistics": {
+        "subscribers": 5910000
+      }
+    }
+  ]
+}

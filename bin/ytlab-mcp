@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Prefer an installed ytlab-mcp; otherwise run from this checkout with local deps.
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+if command -v ytlab-mcp >/dev/null 2>&1; then
+  exec ytlab-mcp "$@"
+fi
+export PYTHONPATH="$ROOT/src:$ROOT/.deps${PYTHONPATH:+:$PYTHONPATH}"
+exec "${YTLAB_PYTHON:-python3}" -m ytlab.mcp_server "$@"

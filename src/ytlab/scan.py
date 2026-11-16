@@ -17,7 +17,7 @@ from contextlib import contextmanager
 from datetime import timedelta
 from pathlib import Path
 
-from .core import Ytlab, iso, now
+from .core import SEARCH_UPLOAD_FILTERS, Ytlab, iso, now, score_for_view
 
 SCHEMA = """
 PRAGMA journal_mode=WAL;
@@ -68,6 +68,13 @@ CREATE TABLE IF NOT EXISTS scan_videos (
 );
 CREATE INDEX IF NOT EXISTS idx_scan_videos_ratio
     ON scan_videos(scan_id, ratio DESC);
+CREATE TABLE IF NOT EXISTS scan_queue (
+    scan_id TEXT,
+    channel_id TEXT,
+    via TEXT,
+    added_at TEXT,
+    PRIMARY KEY (scan_id, channel_id)
+);
 """
 
 MODES = {
@@ -172,12 +179,41 @@ class ScanStore:
             )
         return self.get(scan_id)
 
+    @staticmethod
+    def _pid_alive(pid: int | None) -> bool:
+        if not pid:
+            return False
+        try:
+            os.kill(int(pid), 0)
+            return True
+        except OSError:
+            return False
+
     def get(self, scan_id: str) -> dict | None:
         with self._cursor() as connection:
             row = connection.execute(
                 "SELECT * FROM scans WHERE id = ?", (scan_id,)
             ).fetchone()
-        return self._row(row)
+        data = self._row(row)
+        if (
+            data
+            and data.get("status") == "Running"
+            and data.get("pid")
+            and data["pid"] != os.getpid()
+            and not self._pid_alive(data.get("pid"))
+        ):
+            self.update(
+                scan_id,
+                status="Failed",
+                ended_at=iso(now()),
+                error="worker process exited before the scan completed",
+            )
+            with self._cursor() as connection:
+                row = connection.execute(
+                    "SELECT * FROM scans WHERE id = ?", (scan_id,)
+                ).fetchone()
+            data = self._row(row)
+        return data
 
     def list(self, limit: int = 20) -> list[dict]:
         with self._cursor() as connection:
@@ -226,6 +262,7 @@ class ScanStore:
         channel_id: str,
         ratio: float | None,
         zscore: float | None,
+        is_short: bool | None = None,
     ) -> None:
         with self._cursor() as connection:
             connection.execute(
@@ -245,8 +282,14 @@ class ScanStore:
                     video.get("publishedAt"),
                     ratio,
                     zscore,
-                    1 if (video.get("duration") or 0) <= 65 else 0,
-                    video.get("url"),
+                    1
+                    if (
+                        is_short
+                        if is_short is not None
+                        else (video.get("duration") or 0) <= 65
+                    )
+                    else 0,
+                    video.get("url") or f"https://www.youtube.com/watch?v={video['id']}",
                     iso(now()),
                 ),
             )
@@ -330,8 +373,45 @@ class ScanStore:
             "hits": hits,
         }
 
+    def queue_add(self, scan_id: str, channel_id: str, via: str) -> None:
+        if not channel_id:
+            return
+        with self._cursor() as connection:
+            connection.execute(
+                """
+                INSERT OR IGNORE INTO scan_queue
+                (scan_id, channel_id, via, added_at) VALUES (?, ?, ?, ?)
+                """,
+                (scan_id, channel_id, via, iso(now())),
+            )
+
+    def queue_pending(self, scan_id: str) -> list[tuple[str, str]]:
+        with self._cursor() as connection:
+            rows = connection.execute(
+                """
+                SELECT q.channel_id, q.via FROM scan_queue q
+                LEFT JOIN scan_channels c
+                  ON c.scan_id = q.scan_id AND c.channel_id = q.channel_id
+                WHERE q.scan_id = ? AND c.channel_id IS NULL
+                ORDER BY q.added_at
+                """,
+                (scan_id,),
+            ).fetchall()
+        return [(row["channel_id"], row["via"]) for row in rows]
+
+    def processed_ids(self, scan_id: str) -> set[str]:
+        with self._cursor() as connection:
+            rows = connection.execute(
+                "SELECT channel_id FROM scan_channels WHERE scan_id = ?", (scan_id,)
+            ).fetchall()
+        return {row["channel_id"] for row in rows}
+
     def cancel(self, scan_id: str) -> dict | None:
-        self.update(scan_id, status="Canceled", ended_at=iso(now()))
+        scan = self.get(scan_id)
+        if not scan:
+            return None
+        if scan["status"] in {"Queued", "Running"}:
+            self.update(scan_id, status="Canceled", ended_at=iso(now()))
         return self.get(scan_id)
 
 
@@ -352,7 +432,7 @@ def run_scan(
     scan = store.get(scan_id)
     if not scan:
         raise ValueError(f"scan not found: {scan_id}")
-    if scan["status"] == "Canceled":
+    if scan["status"] in {"Canceled", "Completed"}:
         return scan
     input_data = scan.get("input") or {}
     threshold = threshold if threshold is not None else scan.get("threshold") or 2.0
@@ -367,21 +447,29 @@ def run_scan(
         "outliersFound": 0,
         "current": None,
     }
+    counts = store.counts(scan_id)
+    progress["channelsDone"] = max(progress.get("channelsDone", 0), counts["channels"])
+    progress["videosSeen"] = max(progress.get("videosSeen", 0), counts["videos"])
     store.update(scan_id, status="Running", pid=os.getpid(), error=None)
 
-    queue: list[tuple[str, str]] = []
-    seen: set[str] = set()
-    if input_data.get("findBy") == "channels":
-        for channel in input_data.get("channels") or input_data.get("query") or []:
-            _queue_add(queue, seen, channel, "seed channel")
-    else:
-        for query in input_data.get("query") or []:
-            for sp in ("", "CAI%3D", "CAMSAhAB"):
-                try:
-                    for row in client.search_videos(query, sp, limit=30):
-                        _queue_add(queue, seen, row.get("channelId"), f"query:{query}")
-                except Exception:  # noqa: BLE001
-                    continue
+    queue = store.queue_pending(scan_id)
+    if not queue:
+        if input_data.get("findBy") == "channels":
+            for channel in input_data.get("channels") or input_data.get("query") or []:
+                store.queue_add(scan_id, channel, "seed channel")
+        else:
+            for query in input_data.get("query") or []:
+                for sp in ("", SEARCH_UPLOAD_FILTERS["year"], "CAMSAhAB"):
+                    try:
+                        for row in client.search_videos(
+                            query, sp, limit=30, pages=2
+                        ):
+                            store.queue_add(
+                                scan_id, row.get("channelId"), f"query:{query}"
+                            )
+                    except Exception:  # noqa: BLE001
+                        continue
+        queue = store.queue_pending(scan_id)
 
     if not queue:
         store.update(
@@ -392,17 +480,21 @@ def run_scan(
         )
         return store.get(scan_id)
 
+    processed = store.processed_ids(scan_id)
     try:
-        while queue and progress["channelsDone"] < max_channels:
+        while progress["channelsDone"] < max_channels:
             current = store.get(scan_id)
             if not current or current["status"] == "Canceled":
                 break
-            channel_id, via = queue.pop(0)
-            if channel_id in seen:
-                continue
-            seen.add(channel_id)
+            pending = [
+                item for item in store.queue_pending(scan_id)
+                if item[0] not in processed
+            ]
+            if not pending:
+                break
+            channel_id, via = pending[0]
             progress["current"] = channel_id
-            progress["channelsQueued"] = len(queue)
+            progress["channelsQueued"] = len(pending)
             store.update(scan_id, progress=progress)
             try:
                 listing = client.get_channel_videos(channel_id, limit=video_limit)
@@ -413,37 +505,59 @@ def run_scan(
                     "statistics": item["statistics"],
                 }
                 store.add_channel(scan_id, channel, via)
-                mean = item["statistics"].get("averageViews") or 0
-                stdev = item["statistics"].get("stdevViews") or 0
-                videos = item.get("videos") or []
-                for video in videos:
-                    views = video.get("viewCount") or 0
-                    ratio = round(views / mean, 2) if mean else None
-                    zscore = round((views - mean) / stdev, 2) if stdev else None
-                    store.add_video(scan_id, video, channel_id, ratio, zscore)
-                    progress["videosSeen"] += 1
-                    if ratio is not None and ratio >= threshold:
-                        progress["outliersFound"] += 1
-                progress["channelsDone"] += 1
+                videos = list(item.get("videos") or [])
+                shorts_listing = client.get_channel_shorts(
+                    channel_id, limit=video_limit
+                )
+                shorts = list(shorts_listing["item"].get("shorts") or [])
+                for group, is_short in ((videos, False), (shorts, True)):
+                    views = [v.get("viewCount") or 0 for v in group]
+                    ids = [v["id"] for v in group]
+                    for video in group:
+                        scored = score_for_view(
+                            video.get("viewCount") or 0,
+                            views,
+                            video.get("id"),
+                            ids,
+                        )
+                        ratio = scored["medianViewsRatio"]
+                        zscore = scored["zScore"]
+                        store.add_video(
+                            scan_id,
+                            video,
+                            channel_id,
+                            ratio,
+                            zscore,
+                            is_short=is_short,
+                        )
+                        progress["videosSeen"] += 1
+                        if ratio is not None and ratio >= threshold:
+                            progress["outliersFound"] += 1
+                processed.add(channel_id)
+                progress["channelsDone"] = len(processed)
                 store.update(scan_id, progress=progress)
+                combined = videos + shorts
                 if (
                     progress["channelsDone"] <= expand_top
-                    and videos
-                    and len(queue) + progress["channelsDone"] < max_channels
+                    and combined
+                    and len(pending) + progress["channelsDone"] < max_channels
                 ):
-                    top = max(videos, key=lambda video: video.get("viewCount") or 0)
+                    top = max(combined, key=lambda video: video.get("viewCount") or 0)
                     title = (top.get("title") or "").split("|")[0].strip()
                     if title:
                         try:
                             for row in client.search_videos(title, limit=10):
-                                _queue_add(queue, seen, row.get("channelId"), "expansion")
+                                store.queue_add(
+                                    scan_id, row.get("channelId"), "expansion"
+                                )
                         except Exception:  # noqa: BLE001
                             pass
                 if progress["outliersFound"] >= max_outliers:
                     break
             except Exception as exc:  # noqa: BLE001 - keep the scan alive
                 progress["lastError"] = f"{channel_id}: {type(exc).__name__}: {exc}"
-                progress["channelsDone"] += 1
+                processed.add(channel_id)
+                progress["channelsDone"] = len(processed)
                 store.update(scan_id, progress=progress)
         current = (store.get(scan_id) or {}).get("status")
         final_status = "Canceled" if current == "Canceled" else "Completed"

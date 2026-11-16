@@ -1,0 +1,209 @@
+{
+  "scan": {
+    "id": "679d6048e398",
+    "name": "audit-verify",
+    "status": "Completed",
+    "mode": "fast",
+    "created_at": "2026-11-15T15:00:21Z",
+    "updated_at": "2026-11-15T15:00:23Z",
+    "ended_at": "2026-11-15T15:00:23Z",
+    "error": null,
+    "pid": 1361372,
+    "max_channels": 1,
+    "max_outliers": 1000,
+    "video_limit": 8,
+    "expand_top": 10,
+    "threshold": 2.0,
+    "input": {
+      "findBy": "channels",
+      "query": [
+        "@DhruvRathee"
+      ],
+      "channels": [
+        "@DhruvRathee"
+      ]
+    },
+    "progress": {
+      "channelsDone": 1,
+      "channelsQueued": 1,
+      "videosSeen": 16,
+      "outliersFound": 0,
+      "current": "@DhruvRathee"
+    }
+  },
+  "pagination": {
+    "total": 8,
+    "from": 0,
+    "size": 100
+  },
+  "hits": [
+    {
+      "id": "Q3FcCNXUoU8",
+      "kind": "short",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "Don't Buy the New iPhone Duo! ⚠️",
+        "channelTitle": null,
+        "publishedAt": null,
+        "url": "https://www.youtube.com/watch?v=Q3FcCNXUoU8"
+      },
+      "statistics": {
+        "viewCount": 23000000,
+        "duration": null,
+        "averageViewsRatio": 1.77,
+        "zScore": 2.92
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "2wyw7bpmhtg",
+      "kind": "short",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "Friends.. Modi is Fooling you Again!",
+        "channelTitle": null,
+        "publishedAt": null,
+        "url": "https://www.youtube.com/watch?v=2wyw7bpmhtg"
+      },
+      "statistics": {
+        "viewCount": 15000000,
+        "duration": null,
+        "averageViewsRatio": 1.15,
+        "zScore": 0.52
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "lxS2okIpsy8",
+      "kind": "short",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "VICTORY! Dharmendra Pradhan has Resigned!",
+        "channelTitle": null,
+        "publishedAt": null,
+        "url": "https://www.youtube.com/watch?v=lxS2okIpsy8"
+      },
+      "statistics": {
+        "viewCount": 14000000,
+        "duration": null,
+        "averageViewsRatio": 1.08,
+        "zScore": 0.32
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "il_-TXfqDVg",
+      "kind": "short",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "Thank You PM Modi! #GaaliFromFrand",
+        "channelTitle": null,
+        "publishedAt": null,
+        "url": "https://www.youtube.com/watch?v=il_-TXfqDVg"
+      },
+      "statistics": {
+        "viewCount": 13000000,
+        "duration": null,
+        "averageViewsRatio": 1.0,
+        "zScore": 0.13
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "-Fpf6ljKma8",
+      "kind": "short",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "Delhi Police Brutally EXPOSED by Students",
+        "channelTitle": null,
+        "publishedAt": null,
+        "url": "https://www.youtube.com/watch?v=-Fpf6ljKma8"
+      },
+      "statistics": {
+        "viewCount": 13000000,
+        "duration": null,
+        "averageViewsRatio": 1.0,
+        "zScore": 0.13
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "aZJVNgtUK_8",
+      "kind": "short",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "FlyDubai Hijacking Incident 3D | Capt Smit Machchhar",
+        "channelTitle": null,
+        "publishedAt": null,
+        "url": "https://www.youtube.com/watch?v=aZJVNgtUK_8"
+      },
+      "statistics": {
+        "viewCount": 10000000,
+        "duration": null,
+        "averageViewsRatio": 0.77,
+        "zScore": -0.44
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "EjDr-xx6Tks",
+      "kind": "short",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "Reality of Flipkart Big Billion Days & Amazon Sales (Real or Fake?)",
+        "channelTitle": null,
+        "publishedAt": null,
+        "url": "https://www.youtube.com/watch?v=EjDr-xx6Tks"
+      },
+      "statistics": {
+        "viewCount": 8500000,
+        "duration": null,
+        "averageViewsRatio": 0.65,
+        "zScore": -0.75
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "ByvdT-CDfoE",
+      "kind": "short",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "Best App to Book Cheapest flight tickets online",
+        "channelTitle": null,
+        "publishedAt": null,
+        "url": "https://www.youtube.com/watch?v=ByvdT-CDfoE"
+      },
+      "statistics": {
+        "viewCount": 1900000,
+        "duration": null,
+        "averageViewsRatio": 0.15,
+        "zScore": -2.76
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    }
+  ]
+}

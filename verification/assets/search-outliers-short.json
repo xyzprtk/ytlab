@@ -1,0 +1,325 @@
+{
+  "pagination": {
+    "total": 11,
+    "from": 0,
+    "size": 20
+  },
+  "time": "2026-11-15T15:00:08Z",
+  "query": "ancient india history documentary",
+  "filters": {
+    "days": 365,
+    "type": "short",
+    "minRatio": 1.0,
+    "sortBy": "ratio"
+  },
+  "hits": [
+    {
+      "id": "C7Hr8tKiDRk",
+      "kind": "short",
+      "snippet": {
+        "channelId": "UCFz_pS9Mt-Bp9aGTvoHVjSQ",
+        "title": "How is it possible?🤯😱 #ancient #temple #technology #history #hindugod #shorts #shortsfeed #india",
+        "channelTitle": "World's Mysterious Facts",
+        "publishedAt": "2025-09-01T00:00:00Z",
+        "url": "https://www.youtube.com/watch?v=C7Hr8tKiDRk"
+      },
+      "statistics": {
+        "viewCount": 17641366,
+        "duration": 21,
+        "averageViewsRatio": 490.04,
+        "medianViewsRatio": 490.04,
+        "meanViewsRatio": 57.07,
+        "zScore": 12.88,
+        "percentile": 100.0,
+        "logLift": 6.19,
+        "viewCountIsRounded": true
+      },
+      "channel": {
+        "averageViews": 309124.0,
+        "medianViews": 36000.0,
+        "videoSample": 50
+      }
+    },
+    {
+      "id": "II4DPgmuJ2k",
+      "kind": "short",
+      "snippet": {
+        "channelId": "UCe3OmUXohXrXnNZSRl5Z9kA",
+        "title": "Ancient Indian Science - Very Advanced?😲",
+        "channelTitle": "PraveenMohan",
+        "publishedAt": "2024-10-26T00:00:00Z",
+        "url": "https://www.youtube.com/watch?v=II4DPgmuJ2k"
+      },
+      "statistics": {
+        "viewCount": 6711095,
+        "duration": 55,
+        "averageViewsRatio": 120.92,
+        "medianViewsRatio": 120.92,
+        "meanViewsRatio": 70.19,
+        "zScore": 58.33,
+        "percentile": 100.0,
+        "logLift": 4.8,
+        "viewCountIsRounded": true
+      },
+      "channel": {
+        "averageViews": 95619.0,
+        "medianViews": 55500.0,
+        "videoSample": 42
+      }
+    },
+    {
+      "id": "dtcoybylGrc",
+      "kind": "short",
+      "snippet": {
+        "channelId": "UCSWp_-p49l5-g0NofuRRpoQ",
+        "title": "The Incredible Secret of Ajanta Caves 😱 | Ancient Indian History That Will Shock You!",
+        "channelTitle": "youbuild3Dcity",
+        "publishedAt": "2026-11-08T00:00:00Z",
+        "url": "https://www.youtube.com/watch?v=dtcoybylGrc"
+      },
+      "statistics": {
+        "viewCount": 400092,
+        "duration": 66,
+        "averageViewsRatio": 60.62,
+        "medianViewsRatio": 60.62,
+        "meanViewsRatio": 1.57,
+        "zScore": 0.3,
+        "percentile": 88.9,
+        "logLift": 4.1,
+        "viewCountIsRounded": true
+      },
+      "channel": {
+        "averageViews": 254166.7,
+        "medianViews": 6600,
+        "videoSample": 9
+      }
+    },
+    {
+      "id": "b-V3b6kHPdg",
+      "kind": "short",
+      "snippet": {
+        "channelId": "UCPys4pjDBWFTeYGvY9Edteg",
+        "title": "The Dark History Of INDIA!",
+        "channelTitle": "Shawn Ryan Shorts",
+        "publishedAt": "2025-07-11T00:00:00Z",
+        "url": "https://www.youtube.com/watch?v=b-V3b6kHPdg"
+      },
+      "statistics": {
+        "viewCount": 3555437,
+        "duration": 56,
+        "averageViewsRatio": 40.4,
+        "medianViewsRatio": 40.4,
+        "meanViewsRatio": 3.13,
+        "zScore": 0.73,
+        "percentile": 94.0,
+        "logLift": 3.7,
+        "viewCountIsRounded": true
+      },
+      "channel": {
+        "averageViews": 1137544.0,
+        "medianViews": 88000.0,
+        "videoSample": 50
+      }
+    },
+    {
+      "id": "45QbUP1G_0Q",
+      "kind": "short",
+      "snippet": {
+        "channelId": "UCFIWUqnyVjeYUJVBW-1F5bg",
+        "title": "The Surprising History of the Indus Valley Civilization - The Ancient Roots of Breathing Practices",
+        "channelTitle": "Eye Opener",
+        "publishedAt": "2023-03-12T00:00:00Z",
+        "url": "https://www.youtube.com/watch?v=45QbUP1G_0Q"
+      },
+      "statistics": {
+        "viewCount": 773146,
+        "duration": 52,
+        "averageViewsRatio": 16.11,
+        "medianViewsRatio": 16.11,
+        "meanViewsRatio": 5.08,
+        "zScore": 1.83,
+        "percentile": 96.0,
+        "logLift": 2.78,
+        "viewCountIsRounded": true
+      },
+      "channel": {
+        "averageViews": 152191.7,
+        "medianViews": 48000.0,
+        "videoSample": 50
+      }
+    },
+    {
+      "id": "KMB8aJt5Gz8",
+      "kind": "short",
+      "snippet": {
+        "channelId": "UC8F0ggP_n9vu-mw-J3UW3hQ",
+        "title": "Immortal civilization in ancient India? 😱🤯",
+        "channelTitle": "Beyond Truth",
+        "publishedAt": "2024-08-30T00:00:00Z",
+        "url": "https://www.youtube.com/watch?v=KMB8aJt5Gz8"
+      },
+      "statistics": {
+        "viewCount": 675854,
+        "duration": 44,
+        "averageViewsRatio": 15.19,
+        "medianViewsRatio": 15.19,
+        "meanViewsRatio": 3.27,
+        "zScore": 1.08,
+        "percentile": 92.0,
+        "logLift": 2.72,
+        "viewCountIsRounded": true
+      },
+      "channel": {
+        "averageViews": 206642.0,
+        "medianViews": 44500.0,
+        "videoSample": 50
+      }
+    },
+    {
+      "id": "6gszt1X474Y",
+      "kind": "short",
+      "snippet": {
+        "channelId": "UCWOEom1F3YkozQb5e_e28CA",
+        "title": "Why is Ancient India Forgotten? 🤔",
+        "channelTitle": "Desi Motivation",
+        "publishedAt": "2026-10-30T00:00:00Z",
+        "url": "https://www.youtube.com/watch?v=6gszt1X474Y"
+      },
+      "statistics": {
+        "viewCount": 673132,
+        "duration": 43,
+        "averageViewsRatio": 10.05,
+        "medianViewsRatio": 10.05,
+        "meanViewsRatio": 0.29,
+        "zScore": -0.2,
+        "percentile": 79.6,
+        "logLift": 2.31,
+        "viewCountIsRounded": true
+      },
+      "channel": {
+        "averageViews": 2289632.7,
+        "medianViews": 67000,
+        "videoSample": 49
+      }
+    },
+    {
+      "id": "vN_FGzxzIaY",
+      "kind": "short",
+      "snippet": {
+        "channelId": "UCb_vMiO7yUgaK-RIJ77g1rw",
+        "title": "Europeans Couldn’t Believe What Ancient Indian Women Could Do! 🤯 #history #art  #IndianHistory #fyp",
+        "channelTitle": "History by Nisha ",
+        "publishedAt": "2026-10-20T00:00:00Z",
+        "url": "https://www.youtube.com/watch?v=vN_FGzxzIaY"
+      },
+      "statistics": {
+        "viewCount": 77801,
+        "duration": 13,
+        "averageViewsRatio": 8.28,
+        "medianViewsRatio": 8.28,
+        "meanViewsRatio": 1.43,
+        "zScore": 0.14,
+        "percentile": 93.8,
+        "logLift": 2.11,
+        "viewCountIsRounded": true
+      },
+      "channel": {
+        "averageViews": 54312.5,
+        "medianViews": 9400.0,
+        "videoSample": 16
+      }
+    },
+    {
+      "id": "MinT9Jkmcp4",
+      "kind": "short",
+      "snippet": {
+        "channelId": "UCK-HHyVCfKYzhxVOJgBt73w",
+        "title": "Story Of Ashoka Was Taught Wrong | Keerthi History         #india #history #ashoka",
+        "channelTitle": "Keerthi",
+        "publishedAt": "2024-04-29T00:00:00Z",
+        "url": "https://www.youtube.com/watch?v=MinT9Jkmcp4"
+      },
+      "statistics": {
+        "viewCount": 4135832,
+        "duration": 53,
+        "averageViewsRatio": 5.99,
+        "medianViewsRatio": 5.99,
+        "meanViewsRatio": 3.41,
+        "zScore": 2.7,
+        "percentile": 98.0,
+        "logLift": 1.79,
+        "viewCountIsRounded": true
+      },
+      "channel": {
+        "averageViews": 1212480.0,
+        "medianViews": 691000.0,
+        "videoSample": 50
+      }
+    },
+    {
+      "id": "vWsmTvx_xFI",
+      "kind": "short",
+      "snippet": {
+        "channelId": "UCwSQpTlVkDetOTKH9cio5dQ",
+        "title": "India has at least a 10,000-year-old civilization - Greeks 😲 #history",
+        "channelTitle": "Life is karma",
+        "publishedAt": "2023-10-03T00:00:00Z",
+        "url": "https://www.youtube.com/watch?v=vWsmTvx_xFI"
+      },
+      "statistics": {
+        "viewCount": 266461,
+        "duration": 50,
+        "averageViewsRatio": 3.37,
+        "medianViewsRatio": 3.37,
+        "meanViewsRatio": 0.23,
+        "zScore": -0.26,
+        "percentile": 72.0,
+        "logLift": 1.22,
+        "viewCountIsRounded": true
+      },
+      "channel": {
+        "averageViews": 1144346.0,
+        "medianViews": 79000.0,
+        "videoSample": 50
+      }
+    },
+    {
+      "id": "WACU5tWSv7c",
+      "kind": "short",
+      "snippet": {
+        "channelId": "UCy2-KM70SWCFUVk8mlq1Qow",
+        "title": "The “Perfect Woman” in Ancient India Looked Like THIS #history #india",
+        "channelTitle": "historique",
+        "publishedAt": "2026-08-20T00:00:00Z",
+        "url": "https://www.youtube.com/watch?v=WACU5tWSv7c"
+      },
+      "statistics": {
+        "viewCount": 450898,
+        "duration": 31,
+        "averageViewsRatio": 2.77,
+        "medianViewsRatio": 2.77,
+        "meanViewsRatio": 0.74,
+        "zScore": -0.11,
+        "percentile": 71.7,
+        "logLift": 1.02,
+        "viewCountIsRounded": true
+      },
+      "channel": {
+        "averageViews": 611865.2,
+        "medianViews": 163000.0,
+        "videoSample": 46
+      }
+    }
+  ],
+  "_meta": {
+    "source": "yt-dlp + YouTube search",
+    "poolSize": 77,
+    "undatedExcluded": 9,
+    "outlierScore": "views / median views of the channel's other uploads; the scored video is excluded from its own baseline",
+    "minimumBaselineSample": 5,
+    "untrusted": [
+      "hits[].snippet.title",
+      "hits[].snippet.channelTitle"
+    ]
+  }
+}

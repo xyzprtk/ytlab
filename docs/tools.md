@@ -58,17 +58,19 @@ outlier count, and the sampled videos themselves.
 
 Arguments: `channel`, `size` / `limit` (default 50).
 
-Returns the channel's recent long-form uploads with views, duration, published date
-and per-video `averageViewsRatio` and `zScore`. Dates are exact for the latest 15
-uploads (from the channel RSS feed) and `null` for older rows where YouTube only
-shows a relative date.
+Returns the channel's recent long-form uploads with views, duration, published date,
+`averageViewsRatio`, `zScore` and `percentile`. Dates come from yt-dlp's
+`approximate_date` for the whole listing and are exact for the latest 15 uploads;
+`get_video` gives the exact date. View counts from listings are marked
+`viewCountsRounded`.
 
 ### `get_channel_shorts`
 
 Arguments: `channel`, `size` / `limit` (default 30).
 
-Returns recent Shorts with view counts. Shorts do not expose published dates in the
-listing, so `publishedAt` is usually `null`.
+Returns recent Shorts with view counts and the same robust scores, using the
+channel's Shorts baseline rather than its long-form baseline. `publishedAt` is
+usually `null` until `get_video` resolves it.
 
 ## Video data
 
@@ -81,7 +83,8 @@ comment count, duration and chapters.
 
 ### `get_video_transcript`
 
-Arguments: `video`, `lang` (default `en`), `maxChars` (MCP only, 0 means full).
+Arguments: `video`, `lang` (default: the video's original language),
+`includeEvents` (default false; pass true for timed events), `maxChars` (MCP only).
 
 Returns:
 
@@ -100,8 +103,10 @@ Returns:
 }
 ```
 
-Manual captions are preferred over auto captions. json3 timings are used when
-available, with a VTT fallback.
+Manual captions are preferred over auto captions. The default response is plain
+text without events; `includeEvents: true` adds `events[]`. json3 timings are used
+when available, with a VTT fallback. `language`, `videoLanguage` and `translated`
+say which track was used.
 
 ### `get_video_comments`
 
@@ -154,7 +159,9 @@ Output hit:
 }
 ```
 
-The score is computed live. It is not TubeLab's number.
+The score is computed live. `averageViewsRatio` is views divided by the median of
+the channel's other uploads; the scored video is excluded from its own baseline.
+`percentile` and `zScore` show how unusual it is. It is not TubeLab's number.
 
 ### `search_related_outliers`
 
@@ -263,10 +270,12 @@ outliers found, current channel, last error.
 ### `scan_results`
 
 Arguments: `id`, `minRatio` (default 1.5), `days`, `type`, `limit`, `contains`
-(title text filter).
+(title text filter). Use `minRatio: 0` to count every stored row, including normal
+videos; the default hides rows below 1.5x.
 
 Returns scored videos from the scan, ordered by ratio, with channel title,
-subscribers and handle.
+subscribers and handle. Scans now include both the long-form and Shorts tabs, and a
+resumed scan continues from its pending queue without double-counting.
 
 ### `list_scans` and `cancel_scan`
 

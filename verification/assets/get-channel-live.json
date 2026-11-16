@@ -1,0 +1,524 @@
+{
+  "id": "UC-CSyyi47VX1lD9zyeABW3w",
+  "kind": "channel",
+  "snippet": {
+    "title": "Dhruv Rathee",
+    "handle": "@dhruvrathee",
+    "description": "I love breaking down complex issues in simple words. \n\nLearning, Awareness and Education is the purpose of this channel. Dhruv Rathee is a Youtube educator whose expertise lies in doing simplified and objective explainers of complex topics. Educate yourself on important things which matter in your life and learn how you can make the world a better place for yourself and for everyone else! \n\nBe the change you want to see. Join in by clicking the Subscribe button! :)\n\nBuyhatke link below 👇\n",
+    "url": "https://www.youtube.com/channel/UC-CSyyi47VX1lD9zyeABW3w"
+  },
+  "statistics": {
+    "subscribers": 33300000,
+    "totalViews": 6537008066,
+    "videoCount": 806,
+    "count": 49,
+    "averageViews": 13287755.1,
+    "medianViews": 12000000,
+    "stdevViews": 5216717.0,
+    "viewVariationCoefficient": 0.393,
+    "outlierCount": 3,
+    "viewCountsRounded": true
+  },
+  "about": {
+    "joinedDate": "Joined Jan 7, 2013",
+    "country": "Germany"
+  },
+  "videos": [
+    {
+      "id": "QsHQxRlBy6Y",
+      "title": "Something Weird is Happening Inside Earth | Dhruv Rathee",
+      "viewCount": 10000000,
+      "duration": 1360,
+      "publishedAt": "2026-11-13T12:40:48+00:00",
+      "averageViewsRatio": 0.83,
+      "zScore": -0.64,
+      "percentile": 43.8
+    },
+    {
+      "id": "Y7xBrVl82rA",
+      "title": "Am I CLOSING My Startup? | Dhruv Rathee",
+      "viewCount": 5700000,
+      "duration": 1273,
+      "publishedAt": "2026-11-04T13:20:59+00:00",
+      "averageViewsRatio": 0.47,
+      "zScore": -1.5,
+      "percentile": 0.0
+    },
+    {
+      "id": "V2fgXzoj0xg",
+      "title": "Reality of Indian Police | What They Told Me in DETENTION | Dhruv Rathee",
+      "viewCount": 14000000,
+      "duration": 1291,
+      "publishedAt": "2026-11-01T03:30:05+00:00",
+      "averageViewsRatio": 1.17,
+      "zScore": 0.14,
+      "percentile": 66.7
+    },
+    {
+      "id": "qWjfDow0xGQ",
+      "title": "How Indian Media BRAINWASHES You! | Dhruv Rathee",
+      "viewCount": 18000000,
+      "duration": 1203,
+      "publishedAt": "2026-10-24T03:30:29+00:00",
+      "averageViewsRatio": 1.5,
+      "zScore": 0.92,
+      "percentile": 81.2
+    },
+    {
+      "id": "foEYL-ElhTc",
+      "title": "Dhruv Rathee Interviews Former Chief Election Commissioner | Dr. S.Y. Quraishi",
+      "viewCount": 12000000,
+      "duration": 4622,
+      "publishedAt": "2026-10-22T17:44:17+00:00",
+      "averageViewsRatio": 1.0,
+      "zScore": -0.25,
+      "percentile": 52.1
+    },
+    {
+      "id": "9t5NOKVUTZo",
+      "title": "My First Press Conference | Open Challenge to Modi | Dhruv Rathee",
+      "viewCount": 20000000,
+      "duration": 1358,
+      "publishedAt": "2026-10-12T15:18:58+00:00",
+      "averageViewsRatio": 1.67,
+      "zScore": 1.32,
+      "percentile": 87.5
+    },
+    {
+      "id": "tZ7lsQV95yo",
+      "title": "I was not arrested, I was KIDNAPPED!",
+      "viewCount": 10000000,
+      "duration": 343,
+      "publishedAt": "2026-10-11T05:59:06+00:00",
+      "averageViewsRatio": 0.83,
+      "zScore": -0.64,
+      "percentile": 43.8
+    },
+    {
+      "id": "I6O_v-cYh20",
+      "title": "Why did I Protest against Gyanesh Kumar? | My Request to all Indians 🇮🇳",
+      "viewCount": 11000000,
+      "duration": 531,
+      "publishedAt": "2026-10-09T12:50:25+00:00",
+      "averageViewsRatio": 0.92,
+      "zScore": -0.44,
+      "percentile": 45.8
+    },
+    {
+      "id": "vzlK59IG5K4",
+      "title": "Why Are You ALWAYS Tired? | India's Vitamin D & B12 Crisis | Jaago Grahak Jaago | Dhruv Rathee",
+      "viewCount": 25000000,
+      "duration": 1145,
+      "publishedAt": "2026-10-08T15:19:35+00:00",
+      "averageViewsRatio": 2.08,
+      "zScore": 2.4,
+      "percentile": 97.9
+    },
+    {
+      "id": "KVI8MKzDnZI",
+      "title": "How Long Is Your LIFELINE? | Reality of Palmistry | Dhruv Rathee",
+      "viewCount": 13000000,
+      "duration": 1195,
+      "publishedAt": "2026-10-04T13:36:53+00:00",
+      "averageViewsRatio": 1.08,
+      "zScore": -0.06,
+      "percentile": 62.5
+    },
+    {
+      "id": "_phJIm8mUT8",
+      "title": "Gyanesh Kumar EXPOSED | Dhruv Rathee",
+      "viewCount": 21000000,
+      "duration": 1060,
+      "publishedAt": "2026-09-28T15:26:29+00:00",
+      "averageViewsRatio": 1.75,
+      "zScore": 1.53,
+      "percentile": 91.7
+    },
+    {
+      "id": "va4GOYAAu2A",
+      "title": "India's Worst Himalayan Disaster | Kedarnath 2013 True Story | Dhruv Rathee",
+      "viewCount": 18000000,
+      "duration": 1378,
+      "publishedAt": "2026-09-25T16:13:12+00:00",
+      "averageViewsRatio": 1.5,
+      "zScore": 0.92,
+      "percentile": 81.2
+    },
+    {
+      "id": "q678XLOueN8",
+      "title": "Deep Sea Mysteries That Science Can't Explain! | Dhruv Rathee",
+      "viewCount": 19000000,
+      "duration": 1737,
+      "publishedAt": "2026-10-16T00:00:00Z",
+      "averageViewsRatio": 1.58,
+      "zScore": 1.12,
+      "percentile": 83.3
+    },
+    {
+      "id": "xQ3lxbRGgLY",
+      "title": "A TSUNAMI in the Himalayas | How Nepal's Worst Disaster Happened? | Dhruv Rathee",
+      "viewCount": 16000000,
+      "duration": 881,
+      "publishedAt": "2026-09-16T00:00:00Z",
+      "averageViewsRatio": 1.33,
+      "zScore": 0.53,
+      "percentile": 75.0
+    },
+    {
+      "id": "mF1Th5E9KUg",
+      "title": "Cockroach Janta Party has started a REVOLUTION! | Dhruv Rathee",
+      "viewCount": 13000000,
+      "duration": 1069,
+      "publishedAt": "2026-09-16T00:00:00Z",
+      "averageViewsRatio": 1.08,
+      "zScore": -0.06,
+      "percentile": 62.5
+    },
+    {
+      "id": "Clzax3wVBtg",
+      "title": "How Japan Became a SUPERPOWER? | World's Greatest Comeback | Dhruv Rathee",
+      "viewCount": 27000000,
+      "duration": 1708,
+      "publishedAt": "2026-09-16T00:00:00Z",
+      "averageViewsRatio": 2.25,
+      "zScore": 2.87,
+      "percentile": 100.0
+    },
+    {
+      "id": "85CPkmVriec",
+      "title": "The Power of YOUR Subconscious Mind! | Dhruv Rathee",
+      "viewCount": 8000000,
+      "duration": 1608,
+      "publishedAt": "2026-09-16T00:00:00Z",
+      "averageViewsRatio": 0.67,
+      "zScore": -1.04,
+      "percentile": 10.4
+    },
+    {
+      "id": "kPxtIB5z-mI",
+      "title": "How Fashion Industry is DESTROYING the World? | Microplastics in Your Clothes | Dhruv Rathee",
+      "viewCount": 12000000,
+      "duration": 1371,
+      "publishedAt": "2026-09-16T00:00:00Z",
+      "averageViewsRatio": 1.0,
+      "zScore": -0.25,
+      "percentile": 52.1
+    },
+    {
+      "id": "qt6YoGmksCc",
+      "title": "The Indian King Who INVADED Malaysia | Dhruv Rathee",
+      "viewCount": 9000000,
+      "duration": 1578,
+      "publishedAt": "2026-08-16T00:00:00Z",
+      "averageViewsRatio": 0.75,
+      "zScore": -0.84,
+      "percentile": 18.8
+    },
+    {
+      "id": "Zgdn_lDRUew",
+      "title": "Why is Assam DROWNING? | Media Ignoring Floods | Dhruv Rathee",
+      "viewCount": 8100000,
+      "duration": 808,
+      "publishedAt": "2026-08-16T00:00:00Z",
+      "averageViewsRatio": 0.68,
+      "zScore": -1.02,
+      "percentile": 12.5
+    },
+    {
+      "id": "l-6Pm-112io",
+      "title": "How CJP defeated BJP at Jantar Mantar Protests? | Full Story of 20th July | Dhruv Rathee",
+      "viewCount": 10000000,
+      "duration": 1071,
+      "publishedAt": "2026-08-16T00:00:00Z",
+      "averageViewsRatio": 0.83,
+      "zScore": -0.64,
+      "percentile": 43.8
+    },
+    {
+      "id": "fFMcolWgD3w",
+      "title": "What Happens After Death? | Does Aatma really Exist? | Dhruv Rathee",
+      "viewCount": 15000000,
+      "duration": 1491,
+      "publishedAt": "2026-08-16T00:00:00Z",
+      "averageViewsRatio": 1.25,
+      "zScore": 0.33,
+      "percentile": 68.8
+    },
+    {
+      "id": "TYTIY7azQ4s",
+      "title": "India's Economy is in DANGER | Rupee is Collapsing | Dhruv Rathee",
+      "viewCount": 10000000,
+      "duration": 1337,
+      "publishedAt": "2026-07-16T00:00:00Z",
+      "averageViewsRatio": 0.83,
+      "zScore": -0.64,
+      "percentile": 43.8
+    },
+    {
+      "id": "oeH0fOSJuX8",
+      "title": "Ram Mandir Scam is WORSE Than You Think | Dhruv Rathee",
+      "viewCount": 10000000,
+      "duration": 986,
+      "publishedAt": "2026-07-16T00:00:00Z",
+      "averageViewsRatio": 0.83,
+      "zScore": -0.64,
+      "percentile": 43.8
+    },
+    {
+      "id": "xlRBdUUJ8yc",
+      "title": "Reality of Elon Musk | How he FOOLED Everyone! | Dhruv Rathee",
+      "viewCount": 9700000,
+      "duration": 1292,
+      "publishedAt": "2026-07-16T00:00:00Z",
+      "averageViewsRatio": 0.81,
+      "zScore": -0.7,
+      "percentile": 27.1
+    },
+    {
+      "id": "9_LUmTU84tU",
+      "title": "The Plane Crash That Changed India's Future | Mystery of Homi Bhabha | Dhruv Rathee",
+      "viewCount": 8400000,
+      "duration": 1447,
+      "publishedAt": "2026-07-16T00:00:00Z",
+      "averageViewsRatio": 0.7,
+      "zScore": -0.96,
+      "percentile": 14.6
+    },
+    {
+      "id": "loNItAs7AxQ",
+      "title": "The DARK Reality of Strict Parents | Dhruv Rathee",
+      "viewCount": 6700000,
+      "duration": 1495,
+      "publishedAt": "2026-07-16T00:00:00Z",
+      "averageViewsRatio": 0.56,
+      "zScore": -1.3,
+      "percentile": 2.1
+    },
+    {
+      "id": "nx-mGN2Fz5M",
+      "title": "Reality of Khan Sir | Who is Really After Him? | Dhruv Rathee",
+      "viewCount": 20000000,
+      "duration": 913,
+      "publishedAt": "2026-06-16T00:00:00Z",
+      "averageViewsRatio": 1.67,
+      "zScore": 1.32,
+      "percentile": 87.5
+    },
+    {
+      "id": "_8djYqYTPeE",
+      "title": "India's GHOST Village | How 80,000 People Vanished in Kuldhara? | Dhruv Rathee",
+      "viewCount": 16000000,
+      "duration": 1409,
+      "publishedAt": "2026-06-16T00:00:00Z",
+      "averageViewsRatio": 1.33,
+      "zScore": 0.53,
+      "percentile": 75.0
+    },
+    {
+      "id": "8TtKl742Fkw",
+      "title": "Why Modi Govt is SCARED of Cockroach Party? | The Joke That Shook India | Dhruv Rathee",
+      "viewCount": 13000000,
+      "duration": 1029,
+      "publishedAt": "2026-06-16T00:00:00Z",
+      "averageViewsRatio": 1.08,
+      "zScore": -0.06,
+      "percentile": 62.5
+    },
+    {
+      "id": "7nGN11DW-b0",
+      "title": "Aliens CONFIRMED? | America releases UFO Files after 89 years | Dhruv Rathee",
+      "viewCount": 16000000,
+      "duration": 1350,
+      "publishedAt": "2026-06-16T00:00:00Z",
+      "averageViewsRatio": 1.33,
+      "zScore": 0.53,
+      "percentile": 75.0
+    },
+    {
+      "id": "lstCjVoCRmM",
+      "title": "Inside Sri Lanka's Mysterious Jungle | That Hides 40 Unknown Species | Dhruv Rathee",
+      "viewCount": 10000000,
+      "duration": 1506,
+      "publishedAt": "2026-06-16T00:00:00Z",
+      "averageViewsRatio": 0.83,
+      "zScore": -0.64,
+      "percentile": 43.8
+    },
+    {
+      "id": "TlppYYh-Gwc",
+      "title": "India's BIGGEST Exam Fraud | How NEET was Leaked! | Dhruv Rathee",
+      "viewCount": 9100000,
+      "duration": 755,
+      "publishedAt": "2026-06-16T00:00:00Z",
+      "averageViewsRatio": 0.76,
+      "zScore": -0.82,
+      "percentile": 20.8
+    },
+    {
+      "id": "XL8jKNKbzss",
+      "title": "Hantavirus is Coming..  | Reality of GHOST Cruise Ship | Dhruv Rathee",
+      "viewCount": 9500000,
+      "duration": 829,
+      "publishedAt": "2026-05-16T00:00:00Z",
+      "averageViewsRatio": 0.79,
+      "zScore": -0.74,
+      "percentile": 25.0
+    },
+    {
+      "id": "6MHoxuPFv9Y",
+      "title": "The Great Nicobar Project | India's BIGGEST Environmental Disaster | Dhruv Rathee",
+      "viewCount": 7200000,
+      "duration": 1188,
+      "publishedAt": "2026-05-16T00:00:00Z",
+      "averageViewsRatio": 0.6,
+      "zScore": -1.2,
+      "percentile": 4.2
+    },
+    {
+      "id": "xP0SQHXVHjQ",
+      "title": "India's Most HAUNTED Fort | Reality of Bhangarh | Dhruv Rathee",
+      "viewCount": 24000000,
+      "duration": 1476,
+      "publishedAt": "2026-05-16T00:00:00Z",
+      "averageViewsRatio": 2.0,
+      "zScore": 2.17,
+      "percentile": 95.8
+    },
+    {
+      "id": "UQr0wGqvfe4",
+      "title": "2026 will be India's Hottest Year | SUPER El Niño is Coming | Dhruv Rathee",
+      "viewCount": 14000000,
+      "duration": 1159,
+      "publishedAt": "2026-05-16T00:00:00Z",
+      "averageViewsRatio": 1.17,
+      "zScore": 0.14,
+      "percentile": 66.7
+    },
+    {
+      "id": "mnr4UL20H6s",
+      "title": "Iran War is Out of CONTROL | Trump gives Final Warning | Dhruv Rathee",
+      "viewCount": 9400000,
+      "duration": 950,
+      "publishedAt": "2026-05-16T00:00:00Z",
+      "averageViewsRatio": 0.78,
+      "zScore": -0.76,
+      "percentile": 22.9
+    },
+    {
+      "id": "D7Y-nJ8uiEA",
+      "title": "The Middle Class TRAP | Why You'll Work Till You Die | Dhruv Rathee",
+      "viewCount": 10000000,
+      "duration": 1726,
+      "publishedAt": "2026-05-16T00:00:00Z",
+      "averageViewsRatio": 0.83,
+      "zScore": -0.64,
+      "percentile": 43.8
+    },
+    {
+      "id": "uO7psbj2uio",
+      "title": "91 Lakh Voters DELETED! | Reality of West Bengal Elections | Dhruv Rathee",
+      "viewCount": 8600000,
+      "duration": 1095,
+      "publishedAt": "2026-04-16T00:00:00Z",
+      "averageViewsRatio": 0.72,
+      "zScore": -0.92,
+      "percentile": 16.7
+    },
+    {
+      "id": "QM41T1Lvxfg",
+      "title": "Pakistan vs Taliban OPEN WAR | Why is it Happening? | Dhruv Rathee",
+      "viewCount": 8000000,
+      "duration": 813,
+      "publishedAt": "2026-04-16T00:00:00Z",
+      "averageViewsRatio": 0.67,
+      "zScore": -1.04,
+      "percentile": 10.4
+    },
+    {
+      "id": "C4nxQpSEIyc",
+      "title": "Real Story of Mummy's CURSE | 22 Deaths That Shocked the World | Dhruv Rathee",
+      "viewCount": 13000000,
+      "duration": 1278,
+      "publishedAt": "2026-04-16T00:00:00Z",
+      "averageViewsRatio": 1.08,
+      "zScore": -0.06,
+      "percentile": 62.5
+    },
+    {
+      "id": "SflzVl2UjMM",
+      "title": "Every LIE in Dhurandhar 2 EXPOSED | Dhruv Rathee",
+      "viewCount": 21000000,
+      "duration": 1182,
+      "publishedAt": "2026-04-16T00:00:00Z",
+      "averageViewsRatio": 1.75,
+      "zScore": 1.53,
+      "percentile": 91.7
+    },
+    {
+      "id": "StcJAcP0wfQ",
+      "title": "India Has Only 22 Days of Gas Left | What Happens Next? | Dhruv Rathee",
+      "viewCount": 10000000,
+      "duration": 778,
+      "publishedAt": "2026-04-16T00:00:00Z",
+      "averageViewsRatio": 0.83,
+      "zScore": -0.64,
+      "percentile": 43.8
+    },
+    {
+      "id": "XHaKy1gnvQc",
+      "title": "India's BIGGEST Conspiracy | Reality of Delhi Liquor Scam | Dhruv Rathee",
+      "viewCount": 12000000,
+      "duration": 1642,
+      "publishedAt": "2026-03-16T00:00:00Z",
+      "averageViewsRatio": 1.0,
+      "zScore": -0.25,
+      "percentile": 52.1
+    },
+    {
+      "id": "gIJ-OCGRdhg",
+      "title": "Gas Shortage, Oil Crisis | Iran War is DANGER For India | Dhruv Rathee",
+      "viewCount": 17000000,
+      "duration": 966,
+      "publishedAt": "2026-03-16T00:00:00Z",
+      "averageViewsRatio": 1.42,
+      "zScore": 0.72,
+      "percentile": 77.1
+    },
+    {
+      "id": "yTV22sMVHPQ",
+      "title": "Iran Israel War | Why is ENTIRE Middle East under Attack? | Dhruv Rathee",
+      "viewCount": 23000000,
+      "duration": 516,
+      "publishedAt": "2026-03-16T00:00:00Z",
+      "averageViewsRatio": 1.92,
+      "zScore": 1.95,
+      "percentile": 93.8
+    },
+    {
+      "id": "Ng_9Yjd-gPo",
+      "title": "Inside the Most Dangerous Cartel You’ve Never Seen | Dhruv Rathee",
+      "viewCount": 7700000,
+      "duration": 1342,
+      "publishedAt": "2026-03-16T00:00:00Z",
+      "averageViewsRatio": 0.64,
+      "zScore": -1.1,
+      "percentile": 6.2
+    },
+    {
+      "id": "lyMTD1eAZAw",
+      "title": "The Terrifying Story of Flight 236 | Dhruv Rathee",
+      "viewCount": 13000000,
+      "duration": 1413,
+      "publishedAt": "2026-03-16T00:00:00Z",
+      "averageViewsRatio": 1.08,
+      "zScore": -0.06,
+      "percentile": 62.5
+    }
+  ],
+  "_meta": {
+    "untrusted": [
+      "snippet.description",
+      "videos[].title"
+    ]
+  }
+}

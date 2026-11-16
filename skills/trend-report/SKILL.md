@@ -18,7 +18,7 @@ A dated report on what is winning in a niche right now. Rank winners by ratio, b
 
 1. Clarify scope only if needed. Default to the last month. If given a channel, use its own videos as the baseline for the top finding, not as winners.
 2. Search for outliers. Keep at most 2 winners per channel. Two or three searches are enough.
-3. Quote each top winner's opening from its transcript, word for word. If there is no transcript, give no hook. Fetch and view each winner's thumbnail, and say so if one fails to load.
+3. Quote each top winner's opening from its transcript, word for word. Call `get_video_transcript` with `includeEvents: true` when you need the 0:00 to 0:45 window. If there is no transcript, give no hook. Fetch and view each winner's thumbnail, and say so if one fails to load.
 4. Work out the winning patterns: the topics, the title formulas written with bracketed slots, how the hooks open, and the emotional triggers, each with what shows it.
 5. If given a channel, say in one or two sentences what it should lean into and what to add, citing a winner. Then write about six video ideas, each with one line on what it does and a suggested opening line.
 

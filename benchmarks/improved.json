@@ -1,0 +1,48 @@
+{
+  "channel": {
+    "ok": true,
+    "seconds": 12.4,
+    "bytes": 16177,
+    "videos": 49,
+    "dated": 49,
+    "dateCoverage": 1.0
+  },
+  "transcript": {
+    "ok": true,
+    "seconds": 8.4,
+    "bytes": 2717,
+    "events": 0,
+    "textChars": 2089,
+    "includeEventsDefault": false
+  },
+  "outliers": {
+    "ok": true,
+    "seconds": 30.9,
+    "bytes": 17280,
+    "hits": 20,
+    "poolSize": 75,
+    "undatedExcluded": 0
+  },
+  "shortsSearch": {
+    "ok": true,
+    "seconds": 21.8,
+    "hits": 11
+  },
+  "scan": {
+    "ok": true,
+    "seconds": 4.0,
+    "status": "Completed",
+    "shortRows": 8,
+    "videoRows": 8
+  },
+  "cache": {
+    "path": "/tmp/opencode/ytlab-bench-final2",
+    "files": 72,
+    "bytes": 144674,
+    "oldest": "2026-11-15T14:53:48Z",
+    "newest": "2026-11-15T14:55:04Z"
+  },
+  "repo": "/home/prtk/Documents/Projects/ytlab-improvements",
+  "commit": "1305158",
+  "notes": "ft/audit-improvements at commit 1305158, cold cache, 2026-11-15. Network results vary by a few rows."
+}

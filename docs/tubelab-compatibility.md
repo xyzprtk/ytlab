@@ -60,12 +60,17 @@ subscriber count and the computed outlier ratio, or keep it for a TubeLab run.
 ## Output differences
 
 - **Outlier score.** TubeLab scores against its own tracked history. ytlab scores
-  against the channel's last ~50 long-form uploads at request time. Ratios can differ
-  substantially, especially for channels that changed format recently.
-- **`publishedAt`.** Exact on `get_video`; exact for the latest 15 channel uploads;
-  approximate on search results; `null` on older channel rows and Shorts.
+  against the median of the channel's other recent uploads, excluding the scored
+  video, and also returns `percentile` and `zScore`. Ratios can differ substantially,
+  especially for channels that changed format recently.
+- **`publishedAt`.** Exact on `get_video`; approximate across the whole channel
+  listing (yt-dlp `approximate_date`) and exact for the latest 15 uploads;
+  approximate on search results; often missing on Shorts until `get_video` resolves
+  them.
 - **`commentCount` / comments.** ytlab reads top comments, not replies. `replyCount`
   is usually `0`.
+- **Transcripts.** ytlab returns plain text in the original language by default.
+  Pass `includeEvents: true` for timed events; TubeLab returned both by default.
 - **Trending formats.** ytlab groups the current search pool by structural words. It
   is a useful signal, not an 18+ video curated formula.
 - **Related channels.** No public YouTube endpoint exists. ytlab counts co-occurrence

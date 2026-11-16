@@ -1,0 +1,271 @@
+{
+ "entityId": "shorts-shelf-item-KNUUsvSWNfo",
+ "accessibilityText": "INDIA BEFORE 5000 B.C. | Edit | #shortsfeed #shorts #viralshort #bharat  #trending #india, 5 million views - play Short",
+ "onTap": {
+  "innertubeCommand": {
+   "clickTrackingParams": "CJYBEIf2BBgAIhMI8fGAg5qKmAMVYj-3AB07bxLvUhxhbmNpZW50IGluZGlhIGhpc3Rvcnkgc2hvcnRzmgEFCDIQ9CTKAQTTOzka",
+   "commandMetadata": {
+    "webCommandMetadata": {
+     "url": "/shorts/KNUUsvSWNfo",
+     "webPageType": "WEB_PAGE_TYPE_SHORTS",
+     "rootVe": 37414
+    }
+   },
+   "reelWatchEndpoint": {
+    "videoId": "KNUUsvSWNfo",
+    "playerParams": "8AEBoAMIyAMyuAQUogYVAQMpuov5521AeHgAiJdmn8pRGJ8FkAcC",
+    "thumbnail": {
+     "thumbnails": [
+      {
+       "url": "https://i.ytimg.com/vi/KNUUsvSWNfo/frame0.jpg",
+       "width": 1080,
+       "height": 1080
+      }
+     ],
+     "isOriginalAspectRatio": true
+    },
+    "overlay": {
+     "reelPlayerOverlayRenderer": {
+      "style": "REEL_PLAYER_OVERLAY_STYLE_SHORTS",
+      "trackingParams": "CJgBELC1BCITCPHxgIOaipgDFWI_twAdO28S7w==",
+      "reelPlayerNavigationModel": "REEL_PLAYER_NAVIGATION_MODEL_UNSPECIFIED"
+     }
+    },
+    "params": "CBQwAko-Ch4iHGFuY2llbnQgaW5kaWEgaGlzdG9yeSBzaG9ydHMSHGFuY2llbnQgaW5kaWEgaGlzdG9yeSBzaG9ydHO6ARhVQ0tyamsxeG13cEpkWVZpdUVZWG9sMmc%3D",
+    "sequenceProvider": "REEL_WATCH_SEQUENCE_PROVIDER_RPC",
+    "sequenceParams": "CgtLTlVVc3ZTV05mbyqeBQoNCgtNa0NxNG1SbGpXVQoNCgtOLVpkV0t4UExqSQoNCgtTVTJJanFOZXVCdwoNCgt2Tl9GR3p4eklhWQoNCgtDN0hyOHRLaURSawoNCgtCSzhMUzVzSjdkdwoNCgtNaW5UOUprbWNwNAoNCgt2NVdleVdQWWVSawoNCgsxUHR6NEhJQll0NAoNCgtSc3Z6WC01eHRwZwoNCgs5S0lJdkFqSlZSZwoNCgsxQ0xRWGdzQTVaSQoNCgtKZ052WDQxOGNwdwoNCgs1Ui1JTmlmMjVoMAoNCgtPUWcxd2s2QTdaVQoNCgt1XzdiOW9CTVprRQoNCgtTd003ZGpYUnFQVQoNCgt4bHhmZ1ZFZG5CNAoNCgtKWDNCMWU2bURhVQoNCgs1bUdvN3V4bFhCVQoNCgtPakFlSXBrRnFnNAoNCgtSTG5zZXR1T0RiZwoNCgtZY0FLM1p5R2dxQQoNCgs2NTRPWU5PNEpPZwoNCgtJOUpZS0NpSVA1SQoNCgtWMjQtZlpvdE40NAoNCgt5dDVMc0R0T1FkQQoNCgtIcU9PTTZhclRhcwoNCgt0Z1VFaXpJbG1rbwoNCgtOdTczRXpxakdyYwoNCgtmaGtGUmdQSzFZYwoNCgswWHU0Znh1aDA2SQoNCgs2T0EtaEpWX09KNAoNCgs3Z1NKQkV0M2lhRQoNCgtBWUJEWHJjZEtIWQoNCgtCcHhidGVySWQ1SQoNCgtMeGpzYVVQY3RDQQoNCgtFNktuWE9GRmw1MAoNCgtqcEFoeVZ2eU1fbwoNCgtXV1djQTlOT2NJURAAGBQiPgoeIhxhbmNpZW50IGluZGlhIGhpc3Rvcnkgc2hvcnRzEhxhbmNpZW50IGluZGlhIGhpc3Rvcnkgc2hvcnRzMAFwAYABAaoBBggCGgIYANoB-AsKHGFuY2llbnQgaW5kaWEgaGlzdG9yeSBzaG9ydHMSBWVuLUlOGo0ECoAEAACYvAAAgT0AAMg8AABfvQAAczwAAEE-AADavAAAArsAAIi8AADYPQAAIb0AAEs9AAA8vAAAdj0AAMk8AADDvAAAojsAAA6-AAAuvAAA5z0AAFu8AAAzvQAAQrsAAA69AACBvAAA7rsAAAW9AADbvAAAtb0AAMm9AACmvQAAvbsAAGi9AAAqPgAAnr4AAIk7AACEPQAA67wAAKo8AABCvQAAfLwAAHK9AAA2PgAAqj0AAJG7AAAAPgAAvDwAACe8AAA6PQAAzD0AAKm8AACUPQAAHD4AAEy9AACBvQAAGD0AAB89AAC9PQAAhT0AAM09AADnvAAAtjwAAFG9AAA8vQAACr0AAD28AAAGvgAAmT0AAEA9AACQvQAAzzoAAMw9AABdvAAAI70AACG-AAC9PAAAib4AAK48AAD2PAAAYD0AABa-AAALvAAAK70AAOw9AAC2OwAAUroAAI-9AACVuwAA7z0AAAk9AACFvAAAWj0AAD-9AAC8vQAAnjsAAJI9AACpOgAAAr4AALo9AACtvgAAD70AAIG9AABBPQAAIr4AANw9AAAePQAAs70AALI-AADnvAAAxzsAAAk9AABAvgAAFrwAAKq8AACfPAAAOTwAADA9AACRvQAAU70AABC9AADXPQAAML0AABS9AACqvAAAlr0AADi9AACcvAAA_7wYNyACQgQIABABIg0KC3RiSm5LRWVQeUtRIg0KC2lUdWlEMTk1eFBrIg0KCzRGZVYyc2d6QlRnIg0KCzZ2a1UxS2h3WllnIg0KC0RjTlVsclU4UVA4Ig0KC3dYSkdyaWI0QUJVIg0KC1VUSHhwM1RQNk4wIg0KC0R0Rm1pbnh5cXJJIg0KC0Q3ZHlUSVl2NGhrIg0KC3BQYUlUNjVUSFJJIg0KC2l5YkpQaXN5S0lvIg0KC3dyZk1hMnM1NDVNIg0KC1kwbXFfUXNldVFVIg0KC05vUGxrMkctUm00Ig0KC0IzSmtmZVpTbVJNIg0KC2R2U2pMQl9SS3Y0Ig0KC01BNmNOc0lmdkhRIg0KC0hBRlFRem5zVG0wIg0KC3VJYXp6ZWV1VEZ3Ig0KC2JnaHFQZU1Wd3lzIg0KCy1XY2ItdkFEOFpRIg0KC084NUFnVTNsRlpvIg0KC0VrNHpLTnJRbFBVIg0KC2NyeHhnVmRIRjE0Ig0KC2Q1N0dKaFBMd3hnIg0KCzRJTm1CamJsb2UwIg0KC0xzNE04RTB1YTJnIg0KC01SUmNzd01kaHZjIg0KC0hVSFlsRnl3S2JvKo0ECoAEAAArvQAAU70AAIA9AADdPQAAdL4AAA6-AACFPAAA2z0AAAU9AAB8vgAAtbwAAEc9AABqPgAA6z0AAKw8AAALuwAAtrwAAMO9AACdPQAAgjoAAMW8AACFvQAAnb0AABm9AACuPQAArLwAAAu9AADTPQAADz4AADC9AABOvgAA2z0AADu-AACePQAAbr0AAIw7AABmvAAAFDwAACC9AACRvQAArz0AAO68AADrvQAAXz0AAJw9AAC_vQAAf7wAAMi8AAB4PQAAkroAAH49AAAmOwAAaT0AAE4-AAA7uwAAyb0AAHm9AAA0PQAAJz4AAGC8AAArOgAAeb0AAOQ9AABFvQAAQL0AANy9AAAnPgAAED4AAM67AACZuwAAHDwAAKc9AACpugAAJD4AALs8AAAGPAAAvj0AAEI6AABrvQAAabwAAI-7AADbvQAAm7wAANA9AAAdvQAAk70AAKs9AADbPAAA3z0AAKw9AAClvQAAND0AAGc8AAAKPgAAYTwAANG9AAC5vAAAPT0AAAQ-AAB1vQAAuzwAAOK7AAApvQAAOj0AAOU9AAAlvQAAtLoAADQ-AAA6PgAAoD0AABU9AAADPQAA2z0AABg9AACkOwAAgTwAAHS-AAAkvQAAkb0AAPI8AADnOgAAJT4AAKI9AAB-vQAA_bwAAGY9AADQvAAArL0YNiACQgQIABAB",
+    "loggingContext": {
+     "vssLoggingContext": {
+      "serializedContextData": "CgIIDA%3D%3D"
+     },
+     "qoeLoggingContext": {
+      "serializedContextData": "CgIIDA%3D%3D"
+     }
+    },
+    "ustreamerConfig": "CAw="
+   }
+  }
+ },
+ "inlinePlayerData": {
+  "onVisible": {
+   "innertubeCommand": {
+    "clickTrackingParams": "CJYBEIf2BBgAIhMI8fGAg5qKmAMVYj-3AB07bxLvMgZzZWFyY2hSHGFuY2llbnQgaW5kaWEgaGlzdG9yeSBzaG9ydHOaAQUIMhD0JMoBBNM7ORo=",
+    "commandMetadata": {
+     "webCommandMetadata": {
+      "url": "/watch?v=KNUUsvSWNfo&pp=YAHIAQHwAQG6AwIYAqIGFQEDKbqL9igCwcY9tzGaHcIpAiKcuZAHAg%3D%3D",
+      "webPageType": "WEB_PAGE_TYPE_WATCH",
+      "rootVe": 3832
+     }
+    },
+    "watchEndpoint": {
+     "videoId": "KNUUsvSWNfo",
+     "playerParams": "YAHIAQHwAQG6AwIYAqIGFQEDKbqL9igCwcY9tzGaHcIpAiKcuZAHAg%3D%3D",
+     "playerExtraUrlParams": [
+      {
+       "key": "inline",
+       "value": "1"
+      }
+     ],
+     "watchEndpointSupportedOnesieConfig": {
+      "html5PlaybackOnesieConfig": {
+       "commonConfig": {
+        "url": "https://rr1---sn-xmjpuxa-cagl.googlevideo.com/initplayback?source=youtube&oeis=1&c=WEB&oad=3200&ovd=3200&oaad=11000&oavd=11000&ocs=700&oewis=1&oputc=1&epbp=1&msp=1&odepv=1&id=28d514b2f49635fa&ip=205.254.185.233&initcwndbps=2442250&mt=1794753153&oweuc="
+       }
+      }
+     }
+    }
+   }
+  },
+  "maxPlaybackLengthSec": 0,
+  "enableAudioControl": true
+ },
+ "menuOnTap": {
+  "innertubeCommand": {
+   "clickTrackingParams": "CJYBEIf2BBgAIhMI8fGAg5qKmAMVYj-3AB07bxLvygEE0zs5Gg==",
+   "showSheetCommand": {
+    "panelLoadingStrategy": {
+     "inlineContent": {
+      "sheetViewModel": {
+       "content": {
+        "listViewModel": {
+         "listItems": [
+          {
+           "listItemViewModel": {
+            "title": {
+             "content": "Add to queue"
+            },
+            "leadingImage": {
+             "sources": [
+              {
+               "clientResource": {
+                "imageName": "ADD_TO_QUEUE_TAIL"
+               }
+              }
+             ]
+            },
+            "rendererContext": {
+             "loggingContext": {
+              "loggingDirectives": {
+               "trackingParams": "CJcBEP6YBBgBIhMI8fGAg5qKmAMVYj-3AB07bxLv",
+               "visibility": {
+                "types": "12"
+               }
+              }
+             },
+             "commandContext": {
+              "onTap": {
+               "innertubeCommand": {
+                "clickTrackingParams": "CJcBEP6YBBgBIhMI8fGAg5qKmAMVYj-3AB07bxLvygEE0zs5Gg==",
+                "commandMetadata": {
+                 "webCommandMetadata": {
+                  "sendPost": true
+                 }
+                },
+                "signalServiceEndpoint": {
+                 "signal": "CLIENT_SIGNAL",
+                 "actions": [
+                  {
+                   "clickTrackingParams": "CJcBEP6YBBgBIhMI8fGAg5qKmAMVYj-3AB07bxLvygEE0zs5Gg==",
+                   "addToPlaylistCommand": {
+                    "openMiniplayer": true,
+                    "videoId": "KNUUsvSWNfo",
+                    "listType": "PLAYLIST_EDIT_LIST_TYPE_QUEUE",
+                    "onCreateListCommand": {
+                     "clickTrackingParams": "CJcBEP6YBBgBIhMI8fGAg5qKmAMVYj-3AB07bxLvygEE0zs5Gg==",
+                     "commandMetadata": {
+                      "webCommandMetadata": {
+                       "sendPost": true,
+                       "apiUrl": "/youtubei/v1/playlist/create"
+                      }
+                     },
+                     "createPlaylistServiceEndpoint": {
+                      "videoIds": [
+                       "KNUUsvSWNfo"
+                      ],
+                      "params": "CAQ%3D"
+                     }
+                    },
+                    "videoIds": [
+                     "KNUUsvSWNfo"
+                    ],
+                    "videoCommand": {
+                     "clickTrackingParams": "CJcBEP6YBBgBIhMI8fGAg5qKmAMVYj-3AB07bxLvygEE0zs5Gg==",
+                     "commandMetadata": {
+                      "webCommandMetadata": {
+                       "url": "/watch?v=KNUUsvSWNfo",
+                       "webPageType": "WEB_PAGE_TYPE_WATCH",
+                       "rootVe": 3832
+                      }
+                     },
+                     "watchEndpoint": {
+                      "videoId": "KNUUsvSWNfo",
+                      "watchEndpointSupportedOnesieConfig": {
+                       "html5PlaybackOnesieConfig": {
+                        "commonConfig": {
+                         "url": "https://rr1---sn-xmjpuxa-cagl.googlevideo.com/initplayback?source=youtube&oeis=1&c=WEB&oad=3200&ovd=3200&oaad=11000&oavd=11000&ocs=700&oewis=1&oputc=1&epbp=1&msp=1&odepv=1&id=28d514b2f49635fa&ip=205.254.185.233&initcwndbps=2442250&mt=1794753153&oweuc="
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 ]
+                }
+               }
+              }
+             }
+            }
+           }
+          },
+          {
+           "listItemViewModel": {
+            "title": {
+             "content": "Send feedback"
+            },
+            "leadingImage": {
+             "sources": [
+              {
+               "clientResource": {
+                "imageName": "FEEDBACK"
+               }
+              }
+             ]
+            },
+            "rendererContext": {
+             "commandContext": {
+              "onTap": {
+               "innertubeCommand": {
+                "clickTrackingParams": "CJYBEIf2BBgAIhMI8fGAg5qKmAMVYj-3AB07bxLvygEE0zs5Gg==",
+                "commandMetadata": {
+                 "webCommandMetadata": {
+                  "ignoreNavigation": true
+                 }
+                },
+                "userFeedbackEndpoint": {
+                 "additionalDatas": [
+                  {
+                   "userFeedbackEndpointProductSpecificValueData": {
+                    "key": "video_id",
+                    "value": "KNUUsvSWNfo"
+                   }
+                  },
+                  {
+                   "userFeedbackEndpointProductSpecificValueData": {
+                    "key": "lockup",
+                    "value": "shelf"
+                   }
+                  }
+                 ]
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "indexInCollection": 0,
+ "menuOnTapA11yLabel": "More actions",
+ "overlayMetadata": {
+  "primaryText": {
+   "content": "INDIA BEFORE 5000 B.C. | Edit | #shortsfeed #shorts #viralshort #bharat  #trending #india"
+  },
+  "secondaryText": {
+   "content": "5M views"
+  }
+ },
+ "thumbnailViewModel": {
+  "thumbnailViewModel": {
+   "image": {
+    "sources": [
+     {
+      "url": "https://i.ytimg.com/vi/KNUUsvSWNfo/oardefault.jpg?sqp=-oaymwEdCNAFENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQai85f_Aw4I9qDwxQYY4OoEIOCoAQ==&rs=AOn4CLCxfk6kVJz4IVLAqcz8Gm1A3SbPeA&usqp=CBU",
+      "width": 720,
+      "height": 720
+     }
+    ]
+   }
+  }
+ },
+ "stackedFrameData": {},
+ "titleTruncationStyle": "SHORTS_LOCKUP_TITLE_TRUNCATION_STYLE_UNKNOWN",
+ "loggingDirectives": {
+  "trackingParams": "CJYBEIf2BBgAIhMI8fGAg5qKmAMVYj-3AB07bxLv",
+  "visibility": {
+   "types": "12"
+  },
+  "gestures": {
+   "types": "2"
+  },
+  "useGreenPath": true
+ }
+}

@@ -128,3 +128,21 @@ def test_mcp_credits_tool_needs_no_network():
     payload = json.loads(response["result"]["content"][0]["text"])
     assert payload["balance"] is None
     assert "no credits" in payload["note"]
+
+
+def test_mcp_errors_are_protocol_errors():
+    process, responses = _session(
+        [
+            _initialize(),
+            {"jsonrpc": "2.0", "method": "notifications/initialized"},
+            {
+                "jsonrpc": "2.0",
+                "id": 4,
+                "method": "tools/call",
+                "params": {"name": "search_channels", "arguments": {"query": ""}},
+            },
+        ]
+    )
+    response = responses.get(4)
+    assert response is not None, process.stderr.read()
+    assert response["result"]["isError"] is True

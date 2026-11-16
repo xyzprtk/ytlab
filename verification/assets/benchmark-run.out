@@ -1,0 +1,47 @@
+{
+  "channel": {
+    "ok": true,
+    "seconds": 12.5,
+    "bytes": 16172,
+    "videos": 49,
+    "dated": 49,
+    "dateCoverage": 1.0
+  },
+  "transcript": {
+    "ok": true,
+    "seconds": 4.9,
+    "bytes": 2717,
+    "events": 0,
+    "textChars": 2089,
+    "includeEventsDefault": false
+  },
+  "outliers": {
+    "ok": true,
+    "seconds": 40.6,
+    "bytes": 17169,
+    "hits": 20,
+    "poolSize": 77,
+    "undatedExcluded": 0
+  },
+  "shortsSearch": {
+    "ok": true,
+    "seconds": 19.6,
+    "hits": 11
+  },
+  "scan": {
+    "ok": true,
+    "seconds": 4.5,
+    "status": "Completed",
+    "shortRows": 8,
+    "videoRows": 8
+  },
+  "cache": {
+    "path": "/tmp/opencode/ytlab-bench-verify",
+    "files": 70,
+    "bytes": 141797,
+    "oldest": "2026-11-15T15:03:10Z",
+    "newest": "2026-11-15T15:04:28Z"
+  },
+  "repo": "/home/prtk/Documents/Projects/ytlab-improvements",
+  "commit": "3f1aa43"
+}

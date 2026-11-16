@@ -1,0 +1,209 @@
+{
+  "scan": {
+    "id": "679d6048e398",
+    "name": "audit-verify",
+    "status": "Completed",
+    "mode": "fast",
+    "created_at": "2026-11-15T15:00:21Z",
+    "updated_at": "2026-11-15T15:00:23Z",
+    "ended_at": "2026-11-15T15:00:23Z",
+    "error": null,
+    "pid": 1361372,
+    "max_channels": 1,
+    "max_outliers": 1000,
+    "video_limit": 8,
+    "expand_top": 10,
+    "threshold": 2.0,
+    "input": {
+      "findBy": "channels",
+      "query": [
+        "@DhruvRathee"
+      ],
+      "channels": [
+        "@DhruvRathee"
+      ]
+    },
+    "progress": {
+      "channelsDone": 1,
+      "channelsQueued": 1,
+      "videosSeen": 16,
+      "outliersFound": 0,
+      "current": "@DhruvRathee"
+    }
+  },
+  "pagination": {
+    "total": 8,
+    "from": 0,
+    "size": 100
+  },
+  "hits": [
+    {
+      "id": "9t5NOKVUTZo",
+      "kind": "video",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "My First Press Conference | Open Challenge to Modi | Dhruv Rathee",
+        "channelTitle": null,
+        "publishedAt": "2026-10-12T15:18:58+00:00",
+        "url": "https://www.youtube.com/watch?v=9t5NOKVUTZo"
+      },
+      "statistics": {
+        "viewCount": 20000000,
+        "duration": 1358,
+        "averageViewsRatio": 1.82,
+        "zScore": 2.4
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "qWjfDow0xGQ",
+      "kind": "video",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "How Indian Media BRAINWASHES You! | Dhruv Rathee",
+        "channelTitle": null,
+        "publishedAt": "2026-10-24T03:30:29+00:00",
+        "url": "https://www.youtube.com/watch?v=qWjfDow0xGQ"
+      },
+      "statistics": {
+        "viewCount": 18000000,
+        "duration": 1203,
+        "averageViewsRatio": 1.64,
+        "zScore": 1.52
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "V2fgXzoj0xg",
+      "kind": "video",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "Reality of Indian Police | What They Told Me in DETENTION | Dhruv Rathee",
+        "channelTitle": null,
+        "publishedAt": "2026-11-01T03:30:05+00:00",
+        "url": "https://www.youtube.com/watch?v=V2fgXzoj0xg"
+      },
+      "statistics": {
+        "viewCount": 14000000,
+        "duration": 1291,
+        "averageViewsRatio": 1.27,
+        "zScore": 0.35
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "foEYL-ElhTc",
+      "kind": "video",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "Dhruv Rathee Interviews Former Chief Election Commissioner | Dr. S.Y. Quraishi",
+        "channelTitle": null,
+        "publishedAt": "2026-10-22T17:44:17+00:00",
+        "url": "https://www.youtube.com/watch?v=foEYL-ElhTc"
+      },
+      "statistics": {
+        "viewCount": 12000000,
+        "duration": 4622,
+        "averageViewsRatio": 1.09,
+        "zScore": -0.15
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "I6O_v-cYh20",
+      "kind": "video",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "Why did I Protest against Gyanesh Kumar? | My Request to all Indians 🇮🇳",
+        "channelTitle": null,
+        "publishedAt": "2026-10-09T12:50:25+00:00",
+        "url": "https://www.youtube.com/watch?v=I6O_v-cYh20"
+      },
+      "statistics": {
+        "viewCount": 11000000,
+        "duration": 531,
+        "averageViewsRatio": 0.92,
+        "zScore": -0.4
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "QsHQxRlBy6Y",
+      "kind": "video",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "Something Weird is Happening Inside Earth | Dhruv Rathee",
+        "channelTitle": null,
+        "publishedAt": "2026-11-13T12:40:48+00:00",
+        "url": "https://www.youtube.com/watch?v=QsHQxRlBy6Y"
+      },
+      "statistics": {
+        "viewCount": 10000000,
+        "duration": 1360,
+        "averageViewsRatio": 0.83,
+        "zScore": -0.66
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "tZ7lsQV95yo",
+      "kind": "video",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "I was not arrested, I was KIDNAPPED!",
+        "channelTitle": null,
+        "publishedAt": "2026-10-11T05:59:06+00:00",
+        "url": "https://www.youtube.com/watch?v=tZ7lsQV95yo"
+      },
+      "statistics": {
+        "viewCount": 10000000,
+        "duration": 343,
+        "averageViewsRatio": 0.83,
+        "zScore": -0.66
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    },
+    {
+      "id": "Y7xBrVl82rA",
+      "kind": "video",
+      "snippet": {
+        "channelId": "@DhruvRathee",
+        "title": "Am I CLOSING My Startup? | Dhruv Rathee",
+        "channelTitle": null,
+        "publishedAt": "2026-11-04T13:20:59+00:00",
+        "url": "https://www.youtube.com/watch?v=Y7xBrVl82rA"
+      },
+      "statistics": {
+        "viewCount": 5700000,
+        "duration": 1273,
+        "averageViewsRatio": 0.47,
+        "zScore": -2.13
+      },
+      "channel": {
+        "subscribers": null,
+        "handle": null
+      }
+    }
+  ]
+}

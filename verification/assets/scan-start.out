@@ -1,0 +1,32 @@
+{
+  "id": "679d6048e398",
+  "name": "audit-verify",
+  "status": "Completed",
+  "mode": "fast",
+  "created_at": "2026-11-15T15:00:21Z",
+  "updated_at": "2026-11-15T15:00:23Z",
+  "ended_at": "2026-11-15T15:00:23Z",
+  "error": null,
+  "pid": 1361372,
+  "max_channels": 1,
+  "max_outliers": 1000,
+  "video_limit": 8,
+  "expand_top": 10,
+  "threshold": 2.0,
+  "input": {
+    "findBy": "channels",
+    "query": [
+      "@DhruvRathee"
+    ],
+    "channels": [
+      "@DhruvRathee"
+    ]
+  },
+  "progress": {
+    "channelsDone": 1,
+    "channelsQueued": 1,
+    "videosSeen": 16,
+    "outliersFound": 0,
+    "current": "@DhruvRathee"
+  }
+}

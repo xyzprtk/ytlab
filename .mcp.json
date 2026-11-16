@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "ytlab": {
-      "command": "ytlab-mcp"
+      "command": "bin/ytlab-mcp"
     }
   }
 }

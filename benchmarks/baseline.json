@@ -1,0 +1,49 @@
+{
+  "channel": {
+    "ok": true,
+    "seconds": 11.9,
+    "bytes": 18079,
+    "videos": 49,
+    "dated": 12,
+    "dateCoverage": 0.245
+  },
+  "transcript": {
+    "ok": true,
+    "seconds": 3.6,
+    "bytes": 12618,
+    "events": 61,
+    "textChars": 2089,
+    "includeEventsDefault": true
+  },
+  "outliers": {
+    "ok": true,
+    "seconds": 23.0,
+    "bytes": 4502,
+    "hits": 6,
+    "poolSize": 43,
+    "undatedExcluded": null,
+    "inWindow": 9
+  },
+  "shortsSearch": {
+    "ok": true,
+    "seconds": 0.3,
+    "hits": 0
+  },
+  "scan": {
+    "ok": true,
+    "seconds": 3.7,
+    "status": "Completed",
+    "shortRows": 0,
+    "videoRows": 8
+  },
+  "cache": {
+    "path": "/tmp/opencode/ytlab-bench-base2",
+    "files": 17,
+    "bytes": 2349730,
+    "oldest": "2026-11-15T14:48:52Z",
+    "newest": "2026-11-15T14:49:29Z"
+  },
+  "repo": "/home/prtk/Documents/Projects/ytlab",
+  "commit": "509d249",
+  "notes": "Baseline commit 509d249, cold cache, 2026-11-15. Pool measured with the baseline 3-mode search; the baseline CLI does not report it."
+}
